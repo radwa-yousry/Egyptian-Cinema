@@ -25,7 +25,7 @@ allowed_domains:
   - wikimedia.org
   - en.wikipedia.org
 
-user_agent: "EgyptianCinemaCourseProject/1.0 (https://github.com/radwa-yousry/Egyptian-Cinema; noursayed2005.2.25@gmail.com)"
+user_agent: "EgyptianCinemaCourseProject/1.0 (https://github.com/radwa-yousry/Egyptian-Cinema)"
 
 personal_twist:
   label: "1990s"
