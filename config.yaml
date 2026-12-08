@@ -7,6 +7,13 @@ paths:
   data_quality_report: reports/data_quality_report.md
   log_file: logs/pipeline.log
   cleaned_data_file: data/interim/films_cleaned.csv
+  interim_folder: data/interim
+  final_folder: data/final
+  wikipedia_cleaned_file: data/interim/wikipedia_films_cleaned.csv
+  title_match_review_file: data/interim/title_match_review.csv
+  integrated_films_file: data/interim/integrated_films.csv
+  pageviews_file: data/final/page_views.csv
+  integration_report: reports/integration_report.md
 
 source_urls:
   wikipedia_films: "https://en.wikipedia.org/wiki/List_of_Egyptian_films_of_{year}"
@@ -15,11 +22,25 @@ source_urls:
 
 allowed_domains:
   - query.wikidata.org
+  - wikimedia.org
+  - en.wikipedia.org
 
-user_agent: "EgyptianCinemaCourseProject/1.0 (Project 11 Files and Profiling Lead)"
+user_agent: "EgyptianCinemaCourseProject/1.0 (https://github.com/radwa-yousry/Egyptian-Cinema; noursayed2005.2.25@gmail.com)"
 
 personal_twist:
   label: "1990s"
   year_start: 1990
   year_end: 1999
 
+pageviews_api:
+  project: en.wikipedia
+  access: all-access
+  agent: all-agents
+  granularity: monthly
+  start_date: "20150701"
+  end_date: "20261201"
+  years_per_page: 4
+  timeout_seconds: 15.0
+  max_retries: 5
+  backoff_factor: 2.0
+  rate_limit_seconds: 0.2
