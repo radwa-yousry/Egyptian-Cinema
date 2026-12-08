@@ -1,0 +1,103 @@
+2026-12-08T11:43:46 UTC INFO Added wikidata_query.sparql to the manifest
+2026-12-08T11:43:46 UTC INFO Submitting the saved SPARQL query once to https://query.wikidata.org/sparql.
+2026-12-08T11:43:47 UTC ERROR Wikidata SPARQL request failed.
+Traceback (most recent call last):
+  File "F:\Faculty\Level4\Data wrangling\Egyptian Cinema\download_raw.py", line 174, in query_wikidata
+    status, content, _ = request_bytes(
+                         ~~~~~~~~~~~~~^
+        url,
+        ^^^^
+        user_agent,
+        ^^^^^^^^^^^
+        headers={"Accept": "text/csv"},
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "F:\Faculty\Level4\Data wrangling\Egyptian Cinema\download_raw.py", line 69, in request_bytes
+    with urlopen(request, timeout=REQUEST_TIMEOUT_SECONDS) as response:
+         ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python314\Lib\urllib\request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python314\Lib\urllib\request.py", line 493, in open
+    response = meth(req, response)
+  File "D:\Python314\Lib\urllib\request.py", line 602, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "D:\Python314\Lib\urllib\request.py", line 531, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "D:\Python314\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "D:\Python314\Lib\urllib\request.py", line 611, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)
+2026-12-08T11:45:23 UTC INFO Submitting the saved SPARQL query once to https://query.wikidata.org/sparql.
+2026-12-08T11:45:23 UTC ERROR Wikidata SPARQL request failed.
+Traceback (most recent call last):
+  File "F:\Faculty\Level4\Data wrangling\Egyptian Cinema\download_raw.py", line 174, in query_wikidata
+    status, content, _ = request_bytes(
+                         ~~~~~~~~~~~~~^
+        url,
+        ^^^^
+        user_agent,
+        ^^^^^^^^^^^
+        headers={"Accept": "text/csv"},
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "F:\Faculty\Level4\Data wrangling\Egyptian Cinema\download_raw.py", line 69, in request_bytes
+    with urlopen(request, timeout=REQUEST_TIMEOUT_SECONDS) as response:
+         ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python314\Lib\urllib\request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python314\Lib\urllib\request.py", line 493, in open
+    response = meth(req, response)
+  File "D:\Python314\Lib\urllib\request.py", line 602, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "D:\Python314\Lib\urllib\request.py", line 531, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "D:\Python314\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "D:\Python314\Lib\urllib\request.py", line 611, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)
+2026-12-08T11:45:52 UTC INFO Wrote source evaluation: F:\Faculty\Level4\Data wrangling\Egyptian Cinema\reports\source_evaluation.md
+2026-12-08T11:45:52 UTC INFO Hash verified: F:\Faculty\Level4\Data wrangling\Egyptian Cinema\data\raw\wikidata_query.sparql
+2026-12-08T11:46:11 UTC INFO Recording both rate-limited Wikidata query attempts in the query-file manifest row.
+2026-12-08T11:46:11 UTC INFO Hash verified: F:\Faculty\Level4\Data wrangling\Egyptian Cinema\data\raw\wikidata_query.sparql
+2026-12-08T11:49:08 UTC INFO Submitting the saved SPARQL query once to https://query.wikidata.org/sparql.
+2026-12-08T11:49:30 UTC INFO Added wikidata_films_2026-12-08.csv to the manifest
+2026-12-08T11:49:30 UTC INFO Saved the one Wikidata CSV result to F:\Faculty\Level4\Data wrangling\Egyptian Cinema\data\raw\wikidata_films_2026-12-08.csv.
+2026-12-08T11:49:30 UTC INFO Hash verified: F:\Faculty\Level4\Data wrangling\Egyptian Cinema\data\raw\wikidata_query.sparql
+2026-12-08T11:49:30 UTC INFO Hash verified: F:\Faculty\Level4\Data wrangling\Egyptian Cinema\data\raw\wikidata_films_2026-12-08.csv
+2026-12-08T11:50:16 UTC INFO Starting the offline files stage.
+2026-12-08T11:50:16 UTC INFO Hash verified: F:\Faculty\Level4\Data wrangling\Egyptian Cinema\data\raw\wikidata_query.sparql
+2026-12-08T11:50:16 UTC INFO Hash verified: F:\Faculty\Level4\Data wrangling\Egyptian Cinema\data\raw\wikidata_films_2026-12-08.csv
+2026-12-08T11:50:16 UTC INFO Wrote source profile CSV: F:\Faculty\Level4\Data wrangling\Egyptian Cinema\reports\profiling\wikidata_profile.csv
+2026-12-08T11:50:20 UTC INFO Saved missingness figure: F:\Faculty\Level4\Data wrangling\Egyptian Cinema\reports\figures\missing_values_before_after.png
+2026-12-08T11:50:20 UTC INFO Saved numeric figure: F:\Faculty\Level4\Data wrangling\Egyptian Cinema\reports\figures\release_year_before_after.png
+2026-12-08T11:50:20 UTC INFO Updated source URLs without replacing judgments: F:\Faculty\Level4\Data wrangling\Egyptian Cinema\reports\source_evaluation.md
+2026-12-08T11:50:20 UTC INFO Wrote data quality report: F:\Faculty\Level4\Data wrangling\Egyptian Cinema\reports\data_quality_report.md
+2026-12-08T11:50:20 UTC INFO Files stage completed.
+2026-12-08T13:12:49 UTC INFO Starting the offline files stage.
+2026-12-08T13:12:49 UTC INFO Hash verified: D:\LastFirstTerm\Data Wrangling\Project\Egyptian Cinema\Egyptian Cinema\data\raw\wikidata_query.sparql
+2026-12-08T13:12:49 UTC INFO Hash verified: D:\LastFirstTerm\Data Wrangling\Project\Egyptian Cinema\Egyptian Cinema\data\raw\wikidata_films_2026-12-08.csv
+2026-12-08T13:12:49 UTC INFO Wrote source profile CSV: D:\LastFirstTerm\Data Wrangling\Project\Egyptian Cinema\Egyptian Cinema\reports\profiling\wikidata_profile.csv
+2026-12-08T13:12:51 UTC INFO Saved missingness figure: D:\LastFirstTerm\Data Wrangling\Project\Egyptian Cinema\Egyptian Cinema\reports\figures\missing_values_before_after.png
+2026-12-08T13:12:51 UTC INFO Saved numeric figure: D:\LastFirstTerm\Data Wrangling\Project\Egyptian Cinema\Egyptian Cinema\reports\figures\release_year_before_after.png
+2026-12-08T13:12:51 UTC INFO Updated source URLs without replacing judgments: D:\LastFirstTerm\Data Wrangling\Project\Egyptian Cinema\Egyptian Cinema\reports\source_evaluation.md
+2026-12-08T13:12:51 UTC INFO Wrote data quality report: D:\LastFirstTerm\Data Wrangling\Project\Egyptian Cinema\Egyptian Cinema\reports\data_quality_report.md
+2026-12-08T13:12:51 UTC INFO Files stage completed.
+2026-12-08T13:20:25 UTC INFO Starting the offline files stage.
+2026-12-08T13:20:25 UTC INFO Hash verified: D:\LastFirstTerm\Data Wrangling\Project\Egyptian Cinema\Egyptian Cinema\data\raw\wikidata_query.sparql
+2026-12-08T13:20:25 UTC INFO Hash verified: D:\LastFirstTerm\Data Wrangling\Project\Egyptian Cinema\Egyptian Cinema\data\raw\wikidata_films_2026-12-08.csv
+2026-12-08T13:20:25 UTC INFO Wrote source profile CSV: D:\LastFirstTerm\Data Wrangling\Project\Egyptian Cinema\Egyptian Cinema\reports\profiling\wikidata_profile.csv
+2026-12-08T13:20:27 UTC INFO Saved missingness figure: D:\LastFirstTerm\Data Wrangling\Project\Egyptian Cinema\Egyptian Cinema\reports\figures\missing_values_before_after.png
+2026-12-08T13:20:27 UTC INFO Saved numeric figure: D:\LastFirstTerm\Data Wrangling\Project\Egyptian Cinema\Egyptian Cinema\reports\figures\release_year_before_after.png
+2026-12-08T13:20:27 UTC INFO Updated source URLs without replacing judgments: D:\LastFirstTerm\Data Wrangling\Project\Egyptian Cinema\Egyptian Cinema\reports\source_evaluation.md
+2026-12-08T13:20:27 UTC INFO Wrote data quality report: D:\LastFirstTerm\Data Wrangling\Project\Egyptian Cinema\Egyptian Cinema\reports\data_quality_report.md
+2026-12-08T13:20:27 UTC INFO Files stage completed.

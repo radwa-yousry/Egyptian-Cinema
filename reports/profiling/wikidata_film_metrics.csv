@@ -1,0 +1,11 @@
+metric,value
+Unique films,3139
+Films with more than one row,292
+Maximum rows for one film,100
+Release date range,1923-01-01 to 2026-11-25
+Valid release dates,3526
+Year-only dates (January 1 at midnight),1419 of 3526 (40.24%)
+Distinct titles that are only a Q-number,27
+Rows with a Q-number-only title,30
+Q-number-only titles,"Q100265111, Q100265346, Q106719358, Q125927264, Q13141939, Q131746548, Q131752905, Q132775118, Q132819843, Q132820587, Q132860927, Q134435032, Q135293768, Q136644016, Q137809979, Q140298557, Q15271047, Q18070506, Q20495010, Q25633377, Q3324474, Q56419261, Q71421636, Q88874318, Q94838258, Q95160818, Q99981768"
+Cleaned comparison file,not found; after-cleaning figures are pending

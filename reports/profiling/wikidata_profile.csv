@@ -1,0 +1,8 @@
+source,row_count,column_count,duplicate_rows,id_column,duplicate_id_values,column,missing_count,missing_percent,unique_count,numeric_min,numeric_max,numeric_mean
+wikidata,3840,7,0,,,film,0,0.0,3139,,,
+wikidata,3840,7,0,,,filmLabel,0,0.0,3118,,,
+wikidata,3840,7,0,,,releaseDate,314,8.177083333333334,1512,,,
+wikidata,3840,7,0,,,genre,2166,56.40625,64,,,
+wikidata,3840,7,0,,,genreLabel,2166,56.40625,64,,,
+wikidata,3840,7,0,,,director,742,19.322916666666668,446,,,
+wikidata,3840,7,0,,,directorLabel,742,19.322916666666668,445,,,
