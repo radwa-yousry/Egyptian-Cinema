@@ -1,0 +1,3 @@
+file,source_url,retrieved_at_utc,sha256,rows,notes
+wikidata_query.sparql,https://query.wikidata.org/sparql,2026-12-08T11:49:08Z,934c3febdb41c05033137b6b69f23eb685bc79c3875b55ba075f8b2667344c49,12,SPARQL query used for the Wikidata CSV. Query run 2026-12-08T11:49:30Z UTC via GET https://query.wikidata.org/sparql with Accept: text/csv and configured User-Agent.
+wikidata_films_2026-12-08.csv,https://query.wikidata.org/sparql,2026-12-08T11:49:30Z,3e459ab97a61e50d73a4ff8be477a31fc1d070669b66c4db04d16261976b5ef3,3840,Query run 2026-12-08T11:49:30Z UTC via GET https://query.wikidata.org/sparql with Accept: text/csv and configured User-Agent.
