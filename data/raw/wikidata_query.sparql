@@ -1,0 +1,12 @@
+# Run this query once manually in the Wikidata Query Service, then download CSV.
+# Review the film scope and available Egyptian-cinema identifiers with the team.
+SELECT DISTINCT ?film ?filmLabel ?releaseDate ?genre ?genreLabel ?director ?directorLabel
+WHERE {
+  ?film wdt:P31 wd:Q11424;
+        wdt:P495 wd:Q79.
+  OPTIONAL { ?film wdt:P577 ?releaseDate. }
+  OPTIONAL { ?film wdt:P136 ?genre. }
+  OPTIONAL { ?film wdt:P57 ?director. }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en,ar". }
+}
+ORDER BY ?film ?genre ?director
