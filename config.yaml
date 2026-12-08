@@ -1,0 +1,25 @@
+paths:
+  raw_folder: data/raw
+  html_cache_folder: data/raw/cache
+  manifest_file: data/raw/MANIFEST.csv
+  figures_folder: reports/figures
+  source_evaluation_report: reports/source_evaluation.md
+  data_quality_report: reports/data_quality_report.md
+  log_file: logs/pipeline.log
+  cleaned_data_file: data/interim/films_cleaned.csv
+
+source_urls:
+  wikipedia_films: "https://en.wikipedia.org/wiki/List_of_Egyptian_films_of_{year}"
+  wikidata_query_service: "https://query.wikidata.org/"
+  pageviews_api: "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/"
+
+allowed_domains:
+  - query.wikidata.org
+
+user_agent: "EgyptianCinemaCourseProject/1.0 (Project 11 Files and Profiling Lead)"
+
+personal_twist:
+  label: "1990s"
+  year_start: 1990
+  year_end: 1999
+
