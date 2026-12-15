@@ -9,6 +9,8 @@ paths:
   cleaned_data_file: data/interim/films_cleaned.csv
   interim_folder: data/interim
   final_folder: data/final
+  rejected_folder: data/rejected
+  wikipedia_parsed_file: data/interim/wikipedia_parsed.csv
   wikipedia_cleaned_file: data/interim/wikipedia_films_cleaned.csv
   title_match_review_file: data/interim/title_match_review.csv
   integrated_films_file: data/interim/integrated_films.csv
@@ -25,12 +27,15 @@ allowed_domains:
   - wikimedia.org
   - en.wikipedia.org
 
-user_agent: "EgyptianCinemaCourseProject/1.0 (https://github.com/radwa-yousry/Egyptian-Cinema)"
+user_agent: "EgyptianCinemaCourseProject/1.0 (team11@university.edu; https://github.com/radwa-yousry/Egyptian-Cinema)"
 
-personal_twist:
-  label: "1990s"
-  year_start: 1990
-  year_end: 1999
+scraping:
+  years: [1990, 1999]          # team-chosen range (no twist)
+  sleep_seconds: 1.0
+  timeout_seconds: 30
+  max_retries: 3
+
+refresh: false                 # offline rerun default
 
 pageviews_api:
   project: en.wikipedia
