@@ -1,0 +1,9 @@
+step,column,rule,rows_affected,before_after_example
+deduplication,row_uid,Remove repeated source row IDs only; retain similar titles in the same year,0,
+missing_values,source_year,Keep record; exclude from decade/year analyses until year is available,0,
+missing_values,director_raw,Keep missing value; do not invent information,1,
+missing_values,genre_raw,Keep missing value; do not invent information,2,
+missing_values,cast_raw,Keep missing value; do not invent information,1,
+missing_values,article_title,Keep missing value; do not invent information,21,
+title_matching,title,Compare title variants against Wikidata candidates from the same release year,39,"Preserve best score, runner-up score, and score margin"
+title_matching,film_id,Automatically accept only high-score matches with sufficient margin and unique Wikidata ID,27,

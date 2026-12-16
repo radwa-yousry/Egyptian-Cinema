@@ -49,3 +49,7 @@ pageviews_api:
   max_retries: 5
   backoff_factor: 2.0
   rate_limit_seconds: 0.2
+
+cleaning:
+  match_accept: 90
+  match_review: 75

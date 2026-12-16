@@ -1,0 +1,22 @@
+column,total_rows,missing_rows,missing_percentage,policy
+row_uid,39,0,0.0,No missing values
+source_year,39,0,0.0,No missing values
+table_index,39,0,0.0,No missing values
+row_index,39,0,0.0,No missing values
+title_ar_raw,39,0,0.0,No missing values
+title_en_raw,39,39,100.0,Keep missing; exclude only from analyses requiring this field
+article_title,39,21,53.85,Keep missing; exclude only from analyses requiring this field
+director_raw,39,1,2.56,Keep missing; exclude only from analyses requiring this field
+cast_raw,39,1,2.56,Keep missing; exclude only from analyses requiring this field
+genre_raw,39,2,5.13,Keep missing; exclude only from analyses requiring this field
+source_url,39,0,0.0,No missing values
+cached_file,39,0,0.0,No missing values
+title_ar_norm,39,0,0.0,No missing values
+title_en_norm,39,39,100.0,Keep missing; exclude only from analyses requiring this field
+wiki_row_id,39,0,0.0,No missing values
+title,39,0,0.0,No missing values
+year,39,0,0.0,No missing values
+director,39,1,2.56,Keep missing; exclude only from analyses requiring this field
+genres,39,2,5.13,Keep missing; exclude only from analyses requiring this field
+title_norm,39,0,0.0,No missing values
+release_year,39,0,0.0,No missing values
