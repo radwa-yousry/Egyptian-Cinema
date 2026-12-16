@@ -32,6 +32,6 @@ Review and unmatched records are retained. An unmatched title does not mean the 
 - Cleaned data: `data\interim\films_cleaned.csv`
 - Match review: `data\interim\title_match_review.csv`
 - Missing-value report: `reports\missing_value_report.csv`
-- Change log: `reports\cleaning_change_log.csv`
+- Change log: `reports\cleaning_changelog.csv`
 - Rejected rows: `data\rejected\rejected_rows.csv`
 - Match review copy: `reports\title_match_review.csv`

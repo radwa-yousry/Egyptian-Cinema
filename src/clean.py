@@ -32,7 +32,7 @@ RAW_DIR = ROOT / PATHS["raw_folder"]
 REJECTED_DIR = ROOT / PATHS["rejected_folder"]
 REPORTS_DIR = ROOT / "reports"
 
-CHANGELOG_FILE = REPORTS_DIR / "cleaning_change_log.csv"
+CHANGELOG_FILE = REPORTS_DIR / "cleaning_changelog.csv"
 MISSING_FILE = REPORTS_DIR / "missing_value_report.csv"
 REJECTED_FILE = REJECTED_DIR / "rejected_rows.csv"
 REVIEW_REPORT_FILE = REPORTS_DIR / "title_match_review.csv"
@@ -457,7 +457,24 @@ def main() -> None:
     review.to_csv(REVIEW_FILE, index=False)
     review.to_csv(REVIEW_REPORT_FILE, index=False)
     missing_report.to_csv(MISSING_FILE, index=False)
-    pd.DataFrame(changes).to_csv(CHANGELOG_FILE, index=False)
+    changelog_columns = [
+        "step", "column", "rule", "rows_affected", "before_after_example"
+    ]
+    new_changes = pd.DataFrame(changes, columns=changelog_columns)
+
+    if CHANGELOG_FILE.exists():
+        old_changes = pd.read_csv(CHANGELOG_FILE)
+        old_changes = old_changes[
+            ~old_changes["step"].astype(str).isin(["4", "title_matching",
+                                                   "deduplication", "missing_values"])
+        ]
+        combined_changes = pd.concat(
+            [old_changes, new_changes], ignore_index=True
+        )
+    else:
+        combined_changes = new_changes
+
+    combined_changes.to_csv(CHANGELOG_FILE, index=False, encoding="utf-8-sig")
 
     write_cleaning_report(
         raw_count=len(wiki_raw),
