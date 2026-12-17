@@ -53,3 +53,9 @@ pageviews_api:
 cleaning:
   match_accept: 90
   match_review: 75
+
+transform:                     # Role 5: dates, reshaping, aggregation, figures
+  min_year: 1895               # release years outside this range are rejected
+  max_year: 2026
+  top_n_directors: 15
+  top_n_viewed: 5
