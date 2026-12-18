@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import argparse
 import logging
+import os
 import sys
 import time
 from pathlib import Path
@@ -227,40 +228,45 @@ def run_pipeline(
     fetch: bool = False,
     sample_size: int | None = None,
 ) -> bool:
-    cfg = load_config(config_path)
-    configure_utc_logging(_resolve(cfg["paths"]["log_file"]), fresh=(stage == "all"))
-    logger.info(
-        "Starting Egyptian Cinema pipeline (stage=%s, fetch=%s, sample=%s)",
-        stage,
-        fetch,
-        sample_size,
-    )
+    prev_cwd = Path.cwd()
+    os.chdir(PROJECT_ROOT)
+    try:
+        cfg = load_config(config_path)
+        configure_utc_logging(_resolve(cfg["paths"]["log_file"]), fresh=(stage == "all"))
+        logger.info(
+            "Starting Egyptian Cinema pipeline (stage=%s, fetch=%s, sample=%s)",
+            stage,
+            fetch,
+            sample_size,
+        )
 
-    stages_to_run = list(STAGES) if stage == "all" else [stage]
-    all_valid = True
+        stages_to_run = list(STAGES) if stage == "all" else [stage]
+        all_valid = True
 
-    for st in stages_to_run:
-        if st == "manifest":
-            stage_manifest(cfg)
-        elif st == "files":
-            stage_files(cfg)
-        elif st == "scraping":
-            stage_scraping(cfg, fetch=fetch)
-        elif st == "cleaning":
-            stage_cleaning(cfg)
-        elif st == "integration":
-            stage_integration(cfg, config_path, fetch=fetch, sample_size=sample_size)
-        elif st == "transform":
-            stage_transform(cfg, config_path)
-        elif st == "publish":
-            stage_publish(cfg)
-        elif st == "validation":
-            all_valid = stage_validation(cfg)
-        else:
-            raise ValueError(f"Unknown stage '{st}'. Choose from: all, {', '.join(STAGES)}")
+        for st in stages_to_run:
+            if st == "manifest":
+                stage_manifest(cfg)
+            elif st == "files":
+                stage_files(cfg)
+            elif st == "scraping":
+                stage_scraping(cfg, fetch=fetch)
+            elif st == "cleaning":
+                stage_cleaning(cfg)
+            elif st == "integration":
+                stage_integration(cfg, config_path, fetch=fetch, sample_size=sample_size)
+            elif st == "transform":
+                stage_transform(cfg, config_path)
+            elif st == "publish":
+                stage_publish(cfg)
+            elif st == "validation":
+                all_valid = stage_validation(cfg)
+            else:
+                raise ValueError(f"Unknown stage '{st}'. Choose from: all, {', '.join(STAGES)}")
 
-    logger.info("Pipeline finished (all_valid=%s).", all_valid)
-    return all_valid
+        logger.info("Pipeline finished (all_valid=%s).", all_valid)
+        return all_valid
+    finally:
+        os.chdir(prev_cwd)
 
 
 def main() -> None:
