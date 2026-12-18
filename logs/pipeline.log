@@ -101,3 +101,66 @@ urllib.error.HTTPError: HTTP Error 429: Aggressively rate-limiting to 1 req / mi
 2026-12-08T13:20:27 UTC INFO Updated source URLs without replacing judgments: D:\LastFirstTerm\Data Wrangling\Project\Egyptian Cinema\Egyptian Cinema\reports\source_evaluation.md
 2026-12-08T13:20:27 UTC INFO Wrote data quality report: D:\LastFirstTerm\Data Wrangling\Project\Egyptian Cinema\Egyptian Cinema\reports\data_quality_report.md
 2026-12-08T13:20:27 UTC INFO Files stage completed.
+2026-12-18T22:41:17 UTC | INFO | egyptian_cinema.pipeline | Starting Egyptian Cinema pipeline (stage=all, fetch=False, sample=None)
+2026-12-18T22:41:17 UTC | INFO | egyptian_cinema.pipeline | === Stage 1/8: Manifest SHA-256 verification (MANIFEST.csv) ===
+2026-12-18T22:41:17 UTC | INFO | root | Hash verified: D:\desktop\Egyptian-Cinema-main\_git_upload\data\raw\wikidata_query.sparql
+2026-12-18T22:41:17 UTC | INFO | root | Hash verified: D:\desktop\Egyptian-Cinema-main\_git_upload\data\raw\wikidata_films_2026-12-08.csv
+2026-12-18T22:41:17 UTC | INFO | egyptian_cinema.pipeline | Manifest check passed: Verified 2 raw snapshot entries in MANIFEST.csv (exact byte SHA-256 match).
+2026-12-18T22:41:17 UTC | INFO | egyptian_cinema.pipeline | === Stage 2/8: Files & Profiling (Role 1) ===
+2026-12-18T22:41:17 UTC INFO Starting the offline files stage.
+2026-12-18T22:41:17 UTC INFO Hash verified: D:\desktop\Egyptian-Cinema-main\_git_upload\data\raw\wikidata_query.sparql
+2026-12-18T22:41:17 UTC INFO Hash verified: D:\desktop\Egyptian-Cinema-main\_git_upload\data\raw\wikidata_films_2026-12-08.csv
+2026-12-18T22:41:18 UTC INFO Wrote source profile CSV: D:\desktop\Egyptian-Cinema-main\_git_upload\reports\profiling\wikidata_profile.csv
+2026-12-18T22:41:19 UTC INFO Saved missingness figure: D:\desktop\Egyptian-Cinema-main\_git_upload\reports\figures\missing_values_before_after.png
+2026-12-18T22:41:20 UTC INFO Saved numeric figure: D:\desktop\Egyptian-Cinema-main\_git_upload\reports\figures\release_year_before_after.png
+2026-12-18T22:41:20 UTC INFO Updated source URLs without replacing judgments: D:\desktop\Egyptian-Cinema-main\_git_upload\reports\source_evaluation.md
+2026-12-18T22:41:20 UTC INFO Wrote data quality report: D:\desktop\Egyptian-Cinema-main\_git_upload\reports\data_quality_report.md
+2026-12-18T22:41:20 UTC INFO Files stage completed.
+2026-12-18T22:41:20 UTC | INFO | egyptian_cinema.pipeline | === Stage 3/8: Scraping & Text Features (Role 3) ===
+2026-12-18T22:41:20 UTC | INFO | egyptian_cinema.pipeline | No cached Wikipedia HTML files in D:\desktop\Egyptian-Cinema-main\_git_upload\data\raw\cache (offline mode); reusing saved interim Wikipedia outputs.
+2026-12-18T22:41:20 UTC | INFO | egyptian_cinema.pipeline | === Stage 4/8: Cleaning & Fuzzy Matching (Role 4) ===
+2026-12-18T22:41:20 UTC | INFO | egyptian_cinema.pipeline | wikipedia_films_cleaned.csv not present; reusing saved cleaned Wikipedia table and title_match_review.csv.
+2026-12-18T22:41:20 UTC | INFO | egyptian_cinema.pipeline | === Stage 5/8: API & Integration (Role 2) ===
+2026-12-18T22:41:22 UTC INFO Loading Wikidata raw CSV: data\raw\wikidata_films_2026-12-08.csv
+2026-12-18T22:41:25 UTC INFO Loading Wikipedia films table: data\interim\films_cleaned.csv
+2026-12-18T22:41:25 UTC WARNING No pageviews*.json files found in data\raw
+2026-12-18T22:41:25 UTC INFO Main Merge: Wikipedia Films <-> Wikidata Films | keys=['film_id'] | cardinality=one-to-one | both=27, left_only=12, right_only=3112
+2026-12-18T22:41:25 UTC INFO Secondary Merge: Integrated Films <-> Wikimedia Pageviews | keys=['article_title'] | cardinality=many-to-one | both=0, left_only=3151, right_only=0
+2026-12-18T22:41:25 UTC INFO Wrote integration report to reports\integration_report.md
+2026-12-18T22:41:26 UTC INFO Saved Common Figure 3 to reports\figures\fig_merge_match_counts.png
+2026-12-18T22:41:26 UTC INFO Role 2 API & Integration stage completed successfully.
+2026-12-18T22:41:26 UTC | INFO | egyptian_cinema.pipeline | === Stage 6/8: Dates, Reshaping & Figures (Role 5) ===
+2026-12-18T22:41:26 UTC INFO Starting the dates and transformation stage.
+2026-12-18T22:41:26 UTC INFO Wrote films_dated.csv rows=3139
+2026-12-18T22:41:26 UTC INFO Wrote film_genre.csv rows=1396
+2026-12-18T22:41:26 UTC INFO Wrote film_director.csv rows=2492
+2026-12-18T22:41:26 UTC INFO Wrote films_per_decade.csv rows=11
+2026-12-18T22:41:26 UTC INFO Wrote films_per_decade_genre.csv rows=133
+2026-12-18T22:41:26 UTC INFO Wrote top_directors.csv rows=15
+2026-12-18T22:41:26 UTC INFO Wikidata rows=3840 films=3139 invalid_dates=0 films_without_year=299
+2026-12-18T22:41:27 UTC INFO Saved figure fig1_films_per_decade.png
+2026-12-18T22:41:28 UTC INFO Saved figure fig2_top_directors.png
+2026-12-18T22:41:28 UTC WARNING Figure 3 skipped: no page-view data in data\final\page_views.csv
+2026-12-18T22:41:29 UTC INFO Saved figure fig4_missing_before_after.png
+2026-12-18T22:41:29 UTC INFO Saved figure fig5_release_year_before_after.png
+2026-12-18T22:41:33 UTC INFO Main Merge: Wikipedia Films <-> Wikidata Films | keys=['film_id'] | cardinality=one-to-one | both=27, left_only=12, right_only=3112
+2026-12-18T22:41:33 UTC INFO Saved Common Figure 3 to reports\figures\fig6_matched_vs_one_source.png
+2026-12-18T22:41:33 UTC INFO Dates and transformation stage completed.
+2026-12-18T22:41:33 UTC | INFO | egyptian_cinema.pipeline | === Stage 7/8: Final Dataset Publishing (Role 6) ===
+2026-12-18T22:41:33 UTC | INFO | egyptian_cinema.publish | Wrote schema-valid page_views.csv with 27 explicit status rows (offline mode without API snapshot).
+2026-12-18T22:41:38 UTC | INFO | egyptian_cinema.publish | Published final dataset: films=3139, film_person=2548, page_views=27, review=39, dict_cols=48
+2026-12-18T22:41:38 UTC | INFO | egyptian_cinema.pipeline | === Stage 8/8: Automated Validation (Role 6) ===
+2026-12-18T22:41:38 UTC | INFO | root | Hash verified: D:\desktop\Egyptian-Cinema-main\_git_upload\data\raw\wikidata_query.sparql
+2026-12-18T22:41:39 UTC | INFO | root | Hash verified: D:\desktop\Egyptian-Cinema-main\_git_upload\data\raw\wikidata_films_2026-12-08.csv
+2026-12-18T22:41:39 UTC | INFO | egyptian_cinema.validation | VALIDATION [PASS] manifest_sha256_integrity (failing_rows=0): Verified 2 raw snapshot entries in MANIFEST.csv (exact byte SHA-256 match).
+2026-12-18T22:41:39 UTC | INFO | egyptian_cinema.validation | VALIDATION [PASS] unique_film_ids (failing_rows=0): Checked 3,139 published films for non-null, unique Q-ID format (`^Q\d+$`).
+2026-12-18T22:41:39 UTC | INFO | egyptian_cinema.validation | VALIDATION [PASS] release_year_realistic_range (failing_rows=0): Verified all non-null release_year values fall within [1895, 2026].
+2026-12-18T22:41:39 UTC | INFO | egyptian_cinema.validation | VALIDATION [PASS] valid_date_precision_and_utc (failing_rows=0): Verified date_precision in ['day', 'unknown', 'year'] and all non-null release_date_utc parse in UTC.
+2026-12-18T22:41:39 UTC | INFO | egyptian_cinema.validation | VALIDATION [PASS] matched_films_pageview_or_reason (failing_rows=0): Verified all 27 matched films appear in page_views.csv with either views or an explicit status reason.
+2026-12-18T22:41:39 UTC | INFO | egyptian_cinema.validation | VALIDATION [PASS] raw_to_final_row_reconciliation (failing_rows=0): Wikidata unique films: raw=3139 vs final=3139 (diff=0); Wikipedia: cleaned(39) + rejected(0) vs review(39) (diff=0).
+2026-12-18T22:41:39 UTC | INFO | egyptian_cinema.validation | VALIDATION [PASS] film_person_referential_integrity (failing_rows=0): Verified all 2,548 film-person links reference valid film_id, role in {director, cast}, and non-empty names.
+2026-12-18T22:41:39 UTC | INFO | egyptian_cinema.validation | VALIDATION [PASS] title_match_review_validity (failing_rows=0): Verified 39 review rows have valid match_status, score in [0, 100], and unique accepted film_id.
+2026-12-18T22:41:39 UTC | INFO | egyptian_cinema.validation | VALIDATION [PASS] published_tables_and_data_dictionary (failing_rows=0): Verified all 4 published CSVs exist and all 48 columns are documented in data_dictionary.csv.
+2026-12-18T22:41:39 UTC | INFO | egyptian_cinema.validation | VALIDATION [PASS] required_reports_and_figures (failing_rows=0): Found 6 numbered pipeline figures (min=5) and 4/4 required reports.
+2026-12-18T22:41:39 UTC | INFO | egyptian_cinema.validation | Wrote validation report to D:\desktop\Egyptian-Cinema-main\_git_upload\reports\validation_report.md (10/10 passed).
+2026-12-18T22:41:39 UTC | INFO | egyptian_cinema.pipeline | Pipeline finished (all_valid=True).
