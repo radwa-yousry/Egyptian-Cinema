@@ -1,5 +1,7 @@
 # Egyptian Cinema Dataset (Project 11)
 
+> **Submission folder mapping:** This repository (`Egyptian-Cinema`) corresponds to `team_11_egyptian_cinema/` in the course submission skeleton.
+
 ## 1. Question
 
 How has Egyptian film production evolved across decades, directors, and genres, and how does historical output compare with present-day public interest measured by English Wikipedia page views?  
@@ -46,7 +48,7 @@ No API keys are required. All three sources are public; the Wikimedia Pageviews 
 
 ### One-Command Offline Run (Default)
 
-Verifies `data/raw/MANIFEST.csv` SHA-256 hashes, runs all available offline stages from saved snapshots, publishes `data/final/`, and executes all 10 validation checks:
+Verifies `data/raw/MANIFEST.csv` SHA-256 hashes, runs all available offline stages from saved snapshots, publishes `data/final/`, and executes all 13 validation checks:
 
 ```bash
 python -m src.pipeline
@@ -71,7 +73,7 @@ python -m src.pipeline
 | **Film–Person Link Table** | — | 2,492 directors + 56 matched cast | 0 | **2,548** (`data/final/film_person.csv`) | Tidy long table (`director` from Wikidata + `cast` from matched Wikipedia rows). |
 | **Wikimedia Pageviews** | 0 (offline snapshot pending) | 0 fetched months | 0 | **27** status rows (`data/final/page_views.csv`) | One explicit status row per accepted matched film (`pending_api_snapshot` or `missing_article_title`) until `--fetch` is run. |
 
-All reconciliation checks are verified automatically in [`reports/validation_report.md`](reports/validation_report.md) (10/10 passing).
+All reconciliation checks are verified automatically in [`reports/validation_report.md`](reports/validation_report.md) (13/13 passing).
 
 ---
 

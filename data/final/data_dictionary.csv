@@ -30,7 +30,7 @@ page_views.csv,year_month,object,True,Calendar month of the page-view count in Y
 page_views.csv,timestamp_utc,object,True,Wikimedia Pageviews API timestamp in YYYYMMDD00 UTC format.,
 page_views.csv,views,object,True,Monthly page-view count returned by the Wikimedia Pageviews API.,
 page_views.csv,status,object,False,"Record status (e.g., 'ok', 'not_found_404', 'missing_article_title', 'pending_api_snapshot').",pending_api_snapshot
-page_views.csv,retrieved_at_utc,object,False,UTC timestamp when the page-view record or status row was produced.,2026-12-18T22:41:33Z
+page_views.csv,retrieved_at_utc,object,False,UTC timestamp when the page-view record or status row was produced.,2026-12-18T23:00:10Z
 title_match_review.csv,wiki_row_id,object,False,Unique identifier of the scraped Wikipedia list row.,wiki_1990_0_1
 title_match_review.csv,wiki_title,object,False,Raw film title from the Wikipedia list table.,Al-raqissa wa-l-siyasi (The Belly Dancer and the Politician)
 title_match_review.csv,article_title,object,True,"Linked Wikipedia article title, if present.",The Belly Dancer and the Politician (film)

@@ -54,26 +54,57 @@ def load_config(config_path: Path | str = "config.yaml") -> dict[str, Any]:
         return yaml.safe_load(f) or {}
 
 
-def configure_utc_logging(log_path: Path) -> None:
-    """Configure root logging with UTC timestamps to both file and stdout."""
+class _RelativePathFilter(logging.Filter):
+    """Strip local machine-specific project root prefix from log messages."""
+
+    def __init__(self, root: Path) -> None:
+        super().__init__()
+        self._prefixes = (
+            str(root) + "\\",
+            str(root) + "/",
+            root.as_posix() + "/",
+        )
+
+    def filter(self, record: logging.LogRecord) -> bool:
+        msg = record.getMessage()
+        cleaned = msg
+        for prefix in self._prefixes:
+            if prefix in cleaned:
+                cleaned = cleaned.replace(prefix, "")
+        if cleaned != msg:
+            record.msg = cleaned
+            record.args = ()
+        return True
+
+
+def configure_utc_logging(log_path: Path, *, fresh: bool = False) -> None:
+    """Configure root logging with one unified UTC format and relative paths."""
     log_path.parent.mkdir(parents=True, exist_ok=True)
     formatter = logging.Formatter(
         "%(asctime)s UTC | %(levelname)s | %(name)s | %(message)s",
         datefmt="%Y-%m-%dT%H:%M:%S",
     )
     formatter.converter = time.gmtime
+    rel_filter = _RelativePathFilter(PROJECT_ROOT)
 
-    file_handler = logging.FileHandler(log_path, encoding="utf-8")
+    file_handler = logging.FileHandler(log_path, mode="w" if fresh else "a", encoding="utf-8")
     file_handler.setFormatter(formatter)
+    file_handler.addFilter(rel_filter)
 
     stream_handler = logging.StreamHandler(sys.stdout)
     stream_handler.setFormatter(formatter)
+    stream_handler.addFilter(rel_filter)
 
     root = logging.getLogger()
     root.setLevel(logging.INFO)
     root.handlers.clear()
     root.addHandler(file_handler)
     root.addHandler(stream_handler)
+
+    # Keep teammate stage runners on the same unified UTC formatter without modifying their files
+    import src.raw_snapshot as raw_snapshot
+
+    raw_snapshot.setup_logging = lambda _p=None: logging.getLogger()
 
 
 def _resolve(relative_path: str) -> Path:
@@ -94,6 +125,7 @@ def stage_files(cfg: dict[str, Any]) -> None:
     logger.info("=== Stage 2/8: Files & Profiling (Role 1) ===")
     import run_files_stage
 
+    run_files_stage.setup_logging = lambda _p=None: logging.getLogger()
     try:
         run_files_stage.run_stage()
     except RuntimeError as exc:
@@ -109,7 +141,6 @@ def stage_files(cfg: dict[str, Any]) -> None:
                 raise
         else:
             raise
-    configure_utc_logging(_resolve(cfg["paths"]["log_file"]))
 
 
 def stage_scraping(cfg: dict[str, Any], *, fetch: bool = False) -> None:
@@ -155,20 +186,20 @@ def stage_integration(
     logger.info("=== Stage 5/8: API & Integration (Role 2) ===")
     import run_api_integration_stage
 
+    run_api_integration_stage.setup_logging = lambda _p=None: logging.getLogger()
     run_api_integration_stage.run_stage(
         config_path=str(_resolve(str(config_path))),
         fetch=fetch,
         sample_size=sample_size,
     )
-    configure_utc_logging(_resolve(cfg["paths"]["log_file"]))
 
 
 def stage_transform(cfg: dict[str, Any], config_path: Path | str) -> None:
     logger.info("=== Stage 6/8: Dates, Reshaping & Figures (Role 5) ===")
     import run_dates_transform_stage
 
+    run_dates_transform_stage.setup_logging = lambda _p=None: logging.getLogger()
     run_dates_transform_stage.run_stage(config_path=str(_resolve(str(config_path))))
-    configure_utc_logging(_resolve(cfg["paths"]["log_file"]))
 
 
 def stage_publish(cfg: dict[str, Any]) -> dict[str, Any]:
@@ -197,7 +228,7 @@ def run_pipeline(
     sample_size: int | None = None,
 ) -> bool:
     cfg = load_config(config_path)
-    configure_utc_logging(_resolve(cfg["paths"]["log_file"]))
+    configure_utc_logging(_resolve(cfg["paths"]["log_file"]), fresh=(stage == "all"))
     logger.info(
         "Starting Egyptian Cinema pipeline (stage=%s, fetch=%s, sample=%s)",
         stage,
