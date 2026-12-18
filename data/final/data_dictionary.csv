@@ -1,0 +1,49 @@
+table,column,dtype,nullable,description,example_value
+films.csv,film_id,object,False,Unique Wikidata entity identifier (Q-ID) for the film.,Q100257861
+films.csv,title,object,False,Primary film title from Wikidata (filmLabel).,Ayoub
+films.csv,release_date_utc,object,True,Earliest valid release date normalized to UTC ISO-8601 format.,1960-01-01 00:00:00+00:00
+films.csv,release_year,Int64,True,Four-digit release year extracted from release_date_utc (nullable integer).,1960
+films.csv,decade,Int64,True,"Release decade (e.g., 1980, 1990) derived from release_year.",1960
+films.csv,date_precision,object,False,"Precision of release_date_utc: 'day', 'year', or 'unknown'.",unknown
+films.csv,genres,object,True,Pipe-separated canonical genre names mapped to the fixed genre vocabulary.,comedy
+films.csv,genre_count,int64,False,Number of distinct canonical genres associated with the film.,0
+films.csv,directors,object,True,Pipe-separated director names from Wikidata.,Hany Lasheen
+films.csv,director_count,int64,False,Number of distinct directors associated with the film.,1
+films.csv,wiki_matched,bool,False,Boolean flag indicating whether the film matched a scraped Wikipedia list row.,False
+films.csv,wiki_row_id,object,True,Source row identifier from the scraped Wikipedia table (if matched).,wiki_1990_0_6
+films.csv,wiki_title,object,True,Film title as listed on the Wikipedia year page (if matched).,The Scorpion
+films.csv,article_title,object,True,Linked English Wikipedia article title used for Pageviews API queries.,Destiny (1997 film)
+films.csv,total_pageviews,Int64,True,Sum of monthly Wikipedia page views across available months (nullable).,
+films.csv,pageview_months,int64,False,Number of monthly page-view observations recorded for the film.,0
+films.csv,pageview_status,object,False,Page-view coverage status or explicit reason when views are absent.,not_applicable_unmatched
+film_person.csv,film_id,object,False,Foreign key referencing films.csv (Wikidata Q-ID).,Q100257861
+film_person.csv,person_id,object,True,Wikidata Q-ID for the person when available (directors from Wikidata).,Q114795107
+film_person.csv,person_name,object,False,Person's display name (director or cast member).,Hany Lasheen
+film_person.csv,person_name_norm,object,False,Normalized name (Arabic/punctuation normalized) for matching.,Hany Lasheen
+film_person.csv,role,object,False,Person's role on the film: 'director' or 'cast'.,director
+film_person.csv,source,object,False,Originating source for the link: 'wikidata' or 'wikipedia'.,wikidata
+page_views.csv,film_id,object,False,Foreign key referencing films.csv (Wikidata Q-ID).,Q7716477
+page_views.csv,article_title,object,True,Queried English Wikipedia article title.,The Belly Dancer and the Politician (film)
+page_views.csv,resolved_title,object,True,Final article title after following Wikipedia redirects.,
+page_views.csv,was_redirected,bool,False,Whether the article title redirected to another page.,False
+page_views.csv,year_month,object,True,Calendar month of the page-view count in YYYY-MM format (UTC).,
+page_views.csv,timestamp_utc,object,True,Wikimedia Pageviews API timestamp in YYYYMMDD00 UTC format.,
+page_views.csv,views,object,True,Monthly page-view count returned by the Wikimedia Pageviews API.,
+page_views.csv,status,object,False,"Record status (e.g., 'ok', 'not_found_404', 'missing_article_title', 'pending_api_snapshot').",pending_api_snapshot
+page_views.csv,retrieved_at_utc,object,False,UTC timestamp when the page-view record or status row was produced.,2026-12-18T22:41:33Z
+title_match_review.csv,wiki_row_id,object,False,Unique identifier of the scraped Wikipedia list row.,wiki_1990_0_1
+title_match_review.csv,wiki_title,object,False,Raw film title from the Wikipedia list table.,Al-raqissa wa-l-siyasi (The Belly Dancer and the Politician)
+title_match_review.csv,article_title,object,True,"Linked Wikipedia article title, if present.",The Belly Dancer and the Politician (film)
+title_match_review.csv,release_year,object,False,Release year from the Wikipedia list page.,1990
+title_match_review.csv,candidate_film_id,object,False,Top-scoring Wikidata candidate Q-ID within the same year.,Q7716477
+title_match_review.csv,film_id,object,True,Accepted Wikidata Q-ID (blank unless match_status is 'accepted').,Q7716477
+title_match_review.csv,best_wikidata_title,object,False,Wikidata title of the top-scoring candidate.,The Belly Dancer and the Politician
+title_match_review.csv,best_score,object,False,Title similarity score (0–100) of the top candidate.,100.0
+title_match_review.csv,runner_up_title,object,False,Wikidata title of the second-best candidate.,Hanafy the Wonderful
+title_match_review.csv,runner_up_score,object,False,Title similarity score (0–100) of the second-best candidate.,40.0
+title_match_review.csv,score_margin,object,False,Difference between best_score and runner_up_score.,60.0
+title_match_review.csv,candidate_directors,object,True,Director(s) of the top Wikidata candidate for manual review context.,Samir Seif
+title_match_review.csv,candidate_genres,object,True,Genre(s) of the top Wikidata candidate for manual review context.,action film
+title_match_review.csv,candidate_count,object,False,Number of same-year Wikidata candidates evaluated.,40
+title_match_review.csv,match_status,object,False,"Fuzzy-matching decision: 'accepted', 'review', or 'unmatched'.",accepted
+title_match_review.csv,decision_reason,object,False,Human-readable explanation for the match_status decision.,High title similarity and sufficient margin

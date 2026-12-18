@@ -1,0 +1,2549 @@
+film_id,person_id,person_name,person_name_norm,role,source
+Q100257861,Q114795107,Hany Lasheen,Hany Lasheen,director,wikidata
+Q100257941,Q4695780,Ahmad Diyaeldin,Ahmad Diyaeldin,director,wikidata
+Q100258846,Q12240707,Mohamed Abdelaziz,Mohamed Abdelaziz,director,wikidata
+Q100259954,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q100260359,Q11037223,Inas El Dighade,Inas El Dighade,director,wikidata
+Q100260580,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q100260765,Q3743671,Kamal El Sheikh,Kamal El Sheikh,director,wikidata
+Q100261048,Q41337578,Hussein Fawzi,Hussein Fawzi,director,wikidata
+Q100261340,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q100261459,Q115079424,Mahmoud Kamel,Mahmoud Kamel,director,wikidata
+Q100261609,Q582886,Ahmed Badrakhan,Ahmed Badrakhan,director,wikidata
+Q100265111,Q3743671,Kamal El Sheikh,Kamal El Sheikh,director,wikidata
+Q100265271,Q106871732,حسن رمزي,حسن رمزي,director,wikidata
+Q100265274,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q100265275,Q3380886,Ezz El Dine Zulficar,Ezz El Dine Zulficar,director,wikidata
+Q100265278,Q3380886,Ezz El Dine Zulficar,Ezz El Dine Zulficar,director,wikidata
+Q100265324,Q109854755,Nasser Hussein,Nasser Hussein,director,wikidata
+Q100265326,Q4165393,Hussein Kamal,Hussein Kamal,director,wikidata
+Q100265334,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q100265335,Q13142066,Kamal Attia,Kamal Attia,director,wikidata
+Q100265337,Q106871732,حسن رمزي,حسن رمزي,director,wikidata
+Q100265392,Q1302044,Seif Eddine Shawkat,Seif Eddine Shawkat,director,wikidata
+Q100265402,Q60578132,Egyptian director,Egyptian director,director,wikidata
+Q100265403,Q4695780,Ahmad Diyaeldin,Ahmad Diyaeldin,director,wikidata
+Q100265442,Q2866572,Ashraf Fahmy,Ashraf Fahmy,director,wikidata
+Q100265443,Q2866572,Ashraf Fahmy,Ashraf Fahmy,director,wikidata
+Q100265445,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q100266709,Q12179142,Ahmed Yehia,Ahmed Yehia,director,wikidata
+Q100266719,Q10974443,Ali Reda,Ali Reda,director,wikidata
+Q100266726,Q79351816,Mohamed Abou-Seif,Mohamed Abou Seif,director,wikidata
+Q100266732,Q11023553,Helmy Rafla,Helmy Rafla,director,wikidata
+Q100266733,Q582886,Ahmed Badrakhan,Ahmed Badrakhan,director,wikidata
+Q100753176,Q11023553,Helmy Rafla,Helmy Rafla,director,wikidata
+Q101012390,Q101013513,Sameh Alaa,Sameh Alaa,director,wikidata
+Q101242901,Q12247381,Nader Galal,Nader Galal,director,wikidata
+Q101402987,Q4166105,Ahmad Mazhar,Ahmad Mazhar,director,wikidata
+Q101454410,Q3469510,Salah Abu Seif,Salah Abu Seif,director,wikidata
+Q102035711,Q2866572,Ashraf Fahmy,Ashraf Fahmy,director,wikidata
+Q102063816,Q16127623,Hussein Helmy El Mohandes,Hussein Helmy El Mohandes,director,wikidata
+Q102186377,Q20393511,Hassan Reda,Hassan Reda,director,wikidata
+Q102292779,Q54875372,Mohammed Shebl,Mohammed Shebl,director,wikidata
+Q104127213,Q12179122,Ahmed Nader Galal,Ahmed Nader Galal,director,wikidata
+Q104353218,Q114915591,Tamer Ezzat,Tamer Ezzat,director,wikidata
+Q104455484,Q11023553,Helmy Rafla,Helmy Rafla,director,wikidata
+Q104457208,Q4695780,Ahmad Diyaeldin,Ahmad Diyaeldin,director,wikidata
+Q104477956,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q104541848,Q2869336,Atef Salem,Atef Salem,director,wikidata
+Q104682371,Q54875372,Mohammed Shebl,Mohammed Shebl,director,wikidata
+Q104814965,Q12178530,Ahmed El Gendy,Ahmed El Gendy,director,wikidata
+Q104834653,Q125405569,Wasfi Darwish,Wasfi Darwish,director,wikidata
+Q104881711,Q11853328,Attiyat Al-Abnudi,Attiyat Al Abnudi,director,wikidata
+Q105082089,Q12250381,Wael Ehsan,Wael Ehsan,director,wikidata
+Q105091171,Q4884383,Mahmoud Zulfikar,Mahmoud Zulfikar,director,wikidata
+Q105091466,Q100258703,Khorm Farid,Khorm Farid,director,wikidata
+Q105099439,Q100258703,Khorm Farid,Khorm Farid,director,wikidata
+Q105339457,Q35367484,Adel Sadeq,Adel Sadeq,director,wikidata
+Q105736422,Q110260344,Ahmed Tharwat,Ahmed Tharwat,director,wikidata
+Q1057697,Q697834,Luciano Salce,Luciano Salce,director,wikidata
+Q105771809,Q110260344,Ahmed Tharwat,Ahmed Tharwat,director,wikidata
+Q105771880,Q116059009,Reda Meisar,Reda Meisar,director,wikidata
+Q105958327,Q10989060,Youssef Francis,Youssef Francis,director,wikidata
+Q1059914,Q137489,John Guillermin,John Guillermin,director,wikidata
+Q106085557,Q10974443,Ali Reda,Ali Reda,director,wikidata
+Q106472110,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q106486549,Q102256542,Mohammed Marzouq,Mohammed Marzouq,director,wikidata
+Q106567752,Q11023553,Helmy Rafla,Helmy Rafla,director,wikidata
+Q106603245,Q62625129,Kamal Eid,Kamal Eid,director,wikidata
+Q106677847,Q41337578,Hussein Fawzi,Hussein Fawzi,director,wikidata
+Q106719249,Q19482371,Viola Shafik,Viola Shafik,director,wikidata
+Q106719358,Q95222421,Farid Eslam,Farid Eslam,director,wikidata
+Q106879489,Q112083551,Alaa Karim,Alaa Karim,director,wikidata
+Q106937806,Q2869336,Atef Salem,Atef Salem,director,wikidata
+Q106937810,Q4884383,Mahmoud Zulfikar,Mahmoud Zulfikar,director,wikidata
+Q106937815,Q12178582,Ahmed El-Sabawy,Ahmed El Sabawy,director,wikidata
+Q106937823,Q12251552,Yassin Ismail Yassin,Yassin Ismail Yassin,director,wikidata
+Q106937831,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q106937841,Q4884383,Mahmoud Zulfikar,Mahmoud Zulfikar,director,wikidata
+Q106937851,Q10959821,Mahmoud Ismail,Mahmoud Ismail,director,wikidata
+Q106937852,Q6771605,Raʼfat Elmihi,Raʼfat Elmihi,director,wikidata
+Q106937858,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q106937859,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q106937864,Q10959821,Mahmoud Ismail,Mahmoud Ismail,director,wikidata
+Q106937867,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q106937903,Q2869336,Atef Salem,Atef Salem,director,wikidata
+Q106937904,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q106937921,Q20393511,Hassan Reda,Hassan Reda,director,wikidata
+Q106937924,Q114795107,Hany Lasheen,Hany Lasheen,director,wikidata
+Q106937928,Q312611,Youssef Chahine,Youssef Chahine,director,wikidata
+Q106937945,Q20393511,Hassan Reda,Hassan Reda,director,wikidata
+Q107261139,Q114795107,Hany Lasheen,Hany Lasheen,director,wikidata
+Q107261179,Q12178582,Ahmed El-Sabawy,Ahmed El Sabawy,director,wikidata
+Q107261270,Q41337578,Hussein Fawzi,Hussein Fawzi,director,wikidata
+Q107273911,Q72925522,Sherif Hamouda,Sherif Hamouda,director,wikidata
+Q107658378,Q12240571,Mohamed Salman,Mohamed Salman,director,wikidata
+Q107658557,Q106594504,Mohamed Abdel Gawad,Mohamed Abdel Gawad,director,wikidata
+Q107658751,Q2866572,Ashraf Fahmy,Ashraf Fahmy,director,wikidata
+Q107969386,Q113987169,Nagy Angelo,Nagy Angelo,director,wikidata
+Q108032552,Q3743671,Kamal El Sheikh,Kamal El Sheikh,director,wikidata
+Q108061020,Q11023553,Helmy Rafla,Helmy Rafla,director,wikidata
+Q108061618,Q11023553,Helmy Rafla,Helmy Rafla,director,wikidata
+Q108062035,Q11023553,Helmy Rafla,Helmy Rafla,director,wikidata
+Q108073455,Q3380886,Ezz El Dine Zulficar,Ezz El Dine Zulficar,director,wikidata
+Q108113035,Q12239544,Mehammad Amin,Mehammad Amin,director,wikidata
+Q108118252,Q11023553,Helmy Rafla,Helmy Rafla,director,wikidata
+Q108133998,Q6771605,Raʼfat Elmihi,Raʼfat Elmihi,director,wikidata
+Q10813632,Q106268546,Amir Ramses,Amir Ramses,director,wikidata
+Q108154225,Q4165417,Youssef Wahbi,Youssef Wahbi,director,wikidata
+Q108160046,Q6799478,Said Marzouk,Said Marzouk,director,wikidata
+Q108169664,Q3516313,Tewfik Saleh,Tewfik Saleh,director,wikidata
+Q108196949,Q12181806,Ibrahim Emara,Ibrahim Emara,director,wikidata
+Q108219324,Q2866572,Ashraf Fahmy,Ashraf Fahmy,director,wikidata
+Q108219642,Q113987169,Nagy Angelo,Nagy Angelo,director,wikidata
+Q108219703,Q4118661,Samir Seif,Samir Seif,director,wikidata
+Q108219763,Q12251660,Yehia El Alami,Yehia El Alami,director,wikidata
+Q108219888,Q12228129,Ali Abdel-Khalek,Ali Abdel Khalek,director,wikidata
+Q108246201,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q108250519,Q124639555,Medhaht Bakeer,Medhaht Bakeer,director,wikidata
+Q108257136,Q4884383,Mahmoud Zulfikar,Mahmoud Zulfikar,director,wikidata
+Q108293183,Q727108,Hany Abu-Assad,Hany Abu Assad,director,wikidata
+Q108296983,Q41337578,Hussein Fawzi,Hussein Fawzi,director,wikidata
+Q108305056,Q6853848,Mohamed Rady,Mohamed Rady,director,wikidata
+Q108326546,Q3380886,Ezz El Dine Zulficar,Ezz El Dine Zulficar,director,wikidata
+Q108338226,Q4695780,Ahmad Diyaeldin,Ahmad Diyaeldin,director,wikidata
+Q108370417,Q7494940,Sherif Arafa,Sherif Arafa,director,wikidata
+Q108395884,Q60577352,عبد الحميد زكي,عبد الحميد زكي,director,wikidata
+Q108397985,Q10996048,إدمون تويما,ادمون تويما,director,wikidata
+Q108526890,Q60578281,محمد كامل حسن,محمد كامل حسن,director,wikidata
+Q108549362,Q312611,Youssef Chahine,Youssef Chahine,director,wikidata
+Q108549393,Q4884383,Mahmoud Zulfikar,Mahmoud Zulfikar,director,wikidata
+Q108551454,Q4884383,Mahmoud Zulfikar,Mahmoud Zulfikar,director,wikidata
+Q108564664,Q4165417,Youssef Wahbi,Youssef Wahbi,director,wikidata
+Q108571108,Q13142066,Kamal Attia,Kamal Attia,director,wikidata
+Q108686922,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q108699637,Q3380886,Ezz El Dine Zulficar,Ezz El Dine Zulficar,director,wikidata
+Q108699735,Q106518466,El-Sayed Ziada,El Sayed Ziada,director,wikidata
+Q108710017,Q108740277,Ahmad El Khatib,Ahmad El Khatib,director,wikidata
+Q108742158,Q2869336,Atef Salem,Atef Salem,director,wikidata
+Q108769683,Q13142427,Youssef Marzouq,Youssef Marzouq,director,wikidata
+Q108806142,Q50505171,Nadia Hamza,Nadia Hamza,director,wikidata
+Q108807881,Q116059009,Reda Meisar,Reda Meisar,director,wikidata
+Q108815293,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q108815312,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q108815392,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q108829083,Q22132951,هشام أبو النصر,هشام ابو النصر,director,wikidata
+Q108858318,Q54869286,Abbas Kamel,Abbas Kamel,director,wikidata
+Q108860017,Q108797341,إسماعيل حسن,اسماعيل حسن,director,wikidata
+Q108865459,Q12228129,Ali Abdel-Khalek,Ali Abdel Khalek,director,wikidata
+Q108874449,Q106871732,حسن رمزي,حسن رمزي,director,wikidata
+Q108888369,Q11023553,Helmy Rafla,Helmy Rafla,director,wikidata
+Q108888386,Q12181806,Ibrahim Emara,Ibrahim Emara,director,wikidata
+Q108896762,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q108896908,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q108907348,Q12240468,Mohamed Diab,Mohamed Diab,director,wikidata
+Q108935459,Q60576718,Yūsuf ʿīsā,Yūsuf ʿīsā,director,wikidata
+Q108937887,Q107326507,Omar El Zohairy,Omar El Zohairy,director,wikidata
+Q109280075,Q54869286,Abbas Kamel,Abbas Kamel,director,wikidata
+Q109298082,Q3380886,Ezz El Dine Zulficar,Ezz El Dine Zulficar,director,wikidata
+Q109298138,Q12181611,Ibrahim Al Shaqanqiry,Ibrahim Al Shaqanqiry,director,wikidata
+Q109298264,Q42331593,Ahmed Khaled Musa,Ahmed Khaled Musa,director,wikidata
+Q109298265,Q12239544,Mehammad Amin,Mehammad Amin,director,wikidata
+Q109299600,Q10960958,Nour El-Demerdash,Nour El Demerdash,director,wikidata
+Q109323891,Q20393511,Hassan Reda,Hassan Reda,director,wikidata
+Q109326929,Q12240707,Mohamed Abdelaziz,Mohamed Abdelaziz,director,wikidata
+Q109343290,Q109299825,Abdulrahman Sheriff,Abdulrahman Sheriff,director,wikidata
+Q109356017,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q109363101,Q582886,Ahmed Badrakhan,Ahmed Badrakhan,director,wikidata
+Q109371138,Q106826847,Sherif Yehia,Sherif Yehia,director,wikidata
+Q109467186,Q12179034,Ahmed Fouad,Ahmed Fouad,director,wikidata
+Q10959765,Q5073156,Sandra Nashaat,Sandra Nashaat,director,wikidata
+Q10965366,Q12227843,Ali Idrees,Ali Idrees,director,wikidata
+Q10967433,Q4164801,Ahmed Mekky,Ahmed Mekky,director,wikidata
+Q109728457,Q108762115,Ahmed Yasin,Ahmed Yasin,director,wikidata
+Q10975963,Q12250381,Wael Ehsan,Wael Ehsan,director,wikidata
+Q109770085,Q109299825,Abdulrahman Sheriff,Abdulrahman Sheriff,director,wikidata
+Q109770690,Q5709857,Helmy Halim,Helmy Halim,director,wikidata
+Q109779614,Q12251552,Yassin Ismail Yassin,Yassin Ismail Yassin,director,wikidata
+Q109795663,Q109299825,Abdulrahman Sheriff,Abdulrahman Sheriff,director,wikidata
+Q109802158,Q109299825,Abdulrahman Sheriff,Abdulrahman Sheriff,director,wikidata
+Q109805443,Q109805778,كمال صلاح الدين,كمال صلاح الدين,director,wikidata
+Q109816256,Q2869336,Atef Salem,Atef Salem,director,wikidata
+Q109829621,Q11155705,Elsayyed Bedeer,Elsayyed Bedeer,director,wikidata
+Q109831022,Q12240707,Mohamed Abdelaziz,Mohamed Abdelaziz,director,wikidata
+Q110038300,Q22928578,Hadi El Bagoury,Hadi El Bagoury,director,wikidata
+Q11006506,Q12228090,Ali Ragab,Ali Ragab,director,wikidata
+Q110146645,Q114116648,Mohammed Hamdi,Mohammed Hamdi,director,wikidata
+Q11016687,Q12178530,Ahmed El Gendy,Ahmed El Gendy,director,wikidata
+Q11016734,Q12179122,Ahmed Nader Galal,Ahmed Nader Galal,director,wikidata
+Q110255091,Q110256882,Nadine Khan,Nadine Khan,director,wikidata
+Q110263999,Q117862028,Wissam Smayra,Wissam Smayra,director,wikidata
+Q110609227,Q7494940,Sherif Arafa,Sherif Arafa,director,wikidata
+Q110721755,Q12251552,Yassin Ismail Yassin,Yassin Ismail Yassin,director,wikidata
+Q110724199,Q12251552,Yassin Ismail Yassin,Yassin Ismail Yassin,director,wikidata
+Q110733595,Q12251552,Yassin Ismail Yassin,Yassin Ismail Yassin,director,wikidata
+Q110733790,Q41337578,Hussein Fawzi,Hussein Fawzi,director,wikidata
+Q110739200,Q54869286,Abbas Kamel,Abbas Kamel,director,wikidata
+Q110748362,Q108570948,Khalil Shawky,Khalil Shawky,director,wikidata
+Q110763315,Q60578132,Egyptian director,Egyptian director,director,wikidata
+Q110767408,Q12181806,Ibrahim Emara,Ibrahim Emara,director,wikidata
+Q110770536,Q28529605,Peter Mimi,Peter Mimi,director,wikidata
+Q110779054,Q11018819,Amr Salama,Amr Salama,director,wikidata
+Q110811628,Q106518466,El-Sayed Ziada,El Sayed Ziada,director,wikidata
+Q110812432,Q6853848,Mohamed Rady,Mohamed Rady,director,wikidata
+Q110833316,Q120070312,Mahmoud Karim,Mahmoud Karim,director,wikidata
+Q110887009,Q13142066,Kamal Attia,Kamal Attia,director,wikidata
+Q110887042,Q110094117,Mohamed Nabih,Mohamed Nabih,director,wikidata
+Q110887090,Q16118830,Said Al-Shiemy,Said Al Shiemy,director,wikidata
+Q110930012,Q11155705,Elsayyed Bedeer,Elsayyed Bedeer,director,wikidata
+Q110930126,Q110992192,عبد الهادي طه,عبد الهادي طه,director,wikidata
+Q110933721,Q12179034,Ahmed Fouad,Ahmed Fouad,director,wikidata
+Q110936570,Q2866572,Ashraf Fahmy,Ashraf Fahmy,director,wikidata
+Q110942506,Q108797341,إسماعيل حسن,اسماعيل حسن,director,wikidata
+Q110961779,Q12178582,Ahmed El-Sabawy,Ahmed El Sabawy,director,wikidata
+Q110962914,Q12215964,Saad Arafa,Saad Arafa,director,wikidata
+Q110964029,Q117828442,Madkour Thabit,Madkour Thabit,director,wikidata
+Q110966032,Q110833570,بهاء الدين شرف,بهاء الدين شرف,director,wikidata
+Q110968535,Q110149021,Said Tantawi,Said Tantawi,director,wikidata
+Q110968551,Q4695780,Ahmad Diyaeldin,Ahmad Diyaeldin,director,wikidata
+Q110968618,Q12215964,Saad Arafa,Saad Arafa,director,wikidata
+Q110972621,Q110992192,عبد الهادي طه,عبد الهادي طه,director,wikidata
+Q110972698,Q12247381,Nader Galal,Nader Galal,director,wikidata
+Q110977046,Q6812871,Abdul Rahman Khamisi,Abdul Rahman Khamisi,director,wikidata
+Q110979646,Q2868807,Atef El Tayeb,Atef El Tayeb,director,wikidata
+Q110984224,Q110992192,عبد الهادي طه,عبد الهادي طه,director,wikidata
+Q110984424,Q2866572,Ashraf Fahmy,Ashraf Fahmy,director,wikidata
+Q110987528,Q6853848,Mohamed Rady,Mohamed Rady,director,wikidata
+Q11098941,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q111079217,Q110260344,Ahmed Tharwat,Ahmed Tharwat,director,wikidata
+Q111080286,Q2866572,Ashraf Fahmy,Ashraf Fahmy,director,wikidata
+Q111324102,Q131093172,Karim Abouzeid,Karim Abouzeid,director,wikidata
+Q111351766,Q111333722,Mohamed Rabie,Mohamed Rabie,director,wikidata
+Q111415768,Q64681578,Abdel Latif Zaky,Abdel Latif Zaky,director,wikidata
+Q111475032,Q110260344,Ahmed Tharwat,Ahmed Tharwat,director,wikidata
+Q111515590,Q106871732,حسن رمزي,حسن رمزي,director,wikidata
+Q111518146,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q111518295,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q111522587,Q110774570,عبد المنعم شكري,عبد المنعم شكري,director,wikidata
+Q111522853,Q110710929,Hussein Emara,Hussein Emara,director,wikidata
+Q111525820,Q106805319,Hassan Ibrahim,Hassan Ibrahim,director,wikidata
+Q111525885,Q4695780,Ahmad Diyaeldin,Ahmad Diyaeldin,director,wikidata
+Q111525901,Q6818154,Ali Badrakhan,Ali Badrakhan,director,wikidata
+Q111526015,Q108570948,Khalil Shawky,Khalil Shawky,director,wikidata
+Q111535807,Q2869336,Atef Salem,Atef Salem,director,wikidata
+Q111541435,Q2866572,Ashraf Fahmy,Ashraf Fahmy,director,wikidata
+Q111541469,Q2866572,Ashraf Fahmy,Ashraf Fahmy,director,wikidata
+Q111541638,Q108598724,زكي صالح,زكي صالح,director,wikidata
+Q111547629,Q2866572,Ashraf Fahmy,Ashraf Fahmy,director,wikidata
+Q111547718,Q3318647,Mohamed Khan,Mohamed Khan,director,wikidata
+Q111547789,Q12228129,Ali Abdel-Khalek,Ali Abdel Khalek,director,wikidata
+Q111547809,Q11023553,Helmy Rafla,Helmy Rafla,director,wikidata
+Q111547877,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q111569663,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q111569668,Q2869336,Atef Salem,Atef Salem,director,wikidata
+Q111569677,Q115282529,Alaa Mahjob,Alaa Mahjob,director,wikidata
+Q111569750,Q106805319,Hassan Ibrahim,Hassan Ibrahim,director,wikidata
+Q111585265,Q125492982,Ghālib Shaʻath,Ghālib Shaʻath,director,wikidata
+Q111585320,Q12228129,Ali Abdel-Khalek,Ali Abdel Khalek,director,wikidata
+Q111589339,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q111589453,Q4695789,Ahmed El-Nahass,Ahmed El Nahass,director,wikidata
+Q111591471,Q12240881,Mohammed Fadel,Mohammed Fadel,director,wikidata
+Q111591545,Q12251660,Yehia El Alami,Yehia El Alami,director,wikidata
+Q111591684,Q4695780,Ahmad Diyaeldin,Ahmad Diyaeldin,director,wikidata
+Q111591688,Q2866572,Ashraf Fahmy,Ashraf Fahmy,director,wikidata
+Q111596791,Q109854755,Nasser Hussein,Nasser Hussein,director,wikidata
+Q111596962,Q110868260,سيد سيف,سيد سيف,director,wikidata
+Q111598870,Q12205653,Galal El-Sharkawy,Galal El Sharkawy,director,wikidata
+Q111598951,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q111598954,Q11155705,Elsayyed Bedeer,Elsayyed Bedeer,director,wikidata
+Q111601263,Q4884383,Mahmoud Zulfikar,Mahmoud Zulfikar,director,wikidata
+Q111601342,Q12251552,Yassin Ismail Yassin,Yassin Ismail Yassin,director,wikidata
+Q111601352,Q11023553,Helmy Rafla,Helmy Rafla,director,wikidata
+Q111601352,Q2869336,Atef Salem,Atef Salem,director,wikidata
+Q111601352,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q111601352,Q3469510,Salah Abu Seif,Salah Abu Seif,director,wikidata
+Q111601352,Q3743671,Kamal El Sheikh,Kamal El Sheikh,director,wikidata
+Q111604139,Q6799478,Said Marzouk,Said Marzouk,director,wikidata
+Q111604150,Q12179034,Ahmed Fouad,Ahmed Fouad,director,wikidata
+Q111608529,Q4695780,Ahmad Diyaeldin,Ahmad Diyaeldin,director,wikidata
+Q111608854,Q12251552,Yassin Ismail Yassin,Yassin Ismail Yassin,director,wikidata
+Q11161083,Q117854248,Mohammed Moustafa,Mohammed Moustafa,director,wikidata
+Q111610989,Q12228129,Ali Abdel-Khalek,Ali Abdel Khalek,director,wikidata
+Q111631118,Q114498031,Adly Khalil,Adly Khalil,director,wikidata
+Q111631166,Q117840107,Abdel Fattah Madbouly,Abdel Fattah Madbouly,director,wikidata
+Q111641113,Q111379117,سعيد محمد مرزوق,سعيد محمد مرزوق,director,wikidata
+Q111642435,Q4884383,Mahmoud Zulfikar,Mahmoud Zulfikar,director,wikidata
+Q111649134,Q12179034,Ahmed Fouad,Ahmed Fouad,director,wikidata
+Q111649227,Q2866572,Ashraf Fahmy,Ashraf Fahmy,director,wikidata
+Q111653655,Q4884383,Mahmoud Zulfikar,Mahmoud Zulfikar,director,wikidata
+Q111653841,Q12178582,Ahmed El-Sabawy,Ahmed El Sabawy,director,wikidata
+Q111653939,Q12205897,gamal omara,gamal omara,director,wikidata
+Q111665812,Q4165393,Hussein Kamal,Hussein Kamal,director,wikidata
+Q111679175,Q110710929,Hussein Emara,Hussein Emara,director,wikidata
+Q111685814,Q12228129,Ali Abdel-Khalek,Ali Abdel Khalek,director,wikidata
+Q111696279,Q11023553,Helmy Rafla,Helmy Rafla,director,wikidata
+Q111705677,Q110260344,Ahmed Tharwat,Ahmed Tharwat,director,wikidata
+Q111729648,Q109423007,عادل الأعصر,عادل الاعصر,director,wikidata
+Q111734331,Q108570948,Khalil Shawky,Khalil Shawky,director,wikidata
+Q111734400,Q12251660,Yehia El Alami,Yehia El Alami,director,wikidata
+Q111734445,Q97278894,يوسف أبو سيف,يوسف ابو سيف,director,wikidata
+Q111738286,Q12179142,Ahmed Yehia,Ahmed Yehia,director,wikidata
+Q111738342,Q110710929,Hussein Emara,Hussein Emara,director,wikidata
+Q111788809,Q108598724,زكي صالح,زكي صالح,director,wikidata
+Q11183945,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q111916222,Q109854755,Nasser Hussein,Nasser Hussein,director,wikidata
+Q111916273,Q109258463,Mahmoud Farid,Mahmoud Farid,director,wikidata
+Q111947826,Q109854755,Nasser Hussein,Nasser Hussein,director,wikidata
+Q112096065,Q3318647,Mohamed Khan,Mohamed Khan,director,wikidata
+Q112096762,Q106518466,El-Sayed Ziada,El Sayed Ziada,director,wikidata
+Q112109898,Q112031853,تيسير عبود,تيسير عبود,director,wikidata
+Q112167387,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q112208328,Q42331352,Ahmed Kamel Morsi,Ahmed Kamel Morsi,director,wikidata
+Q112209040,Q12178582,Ahmed El-Sabawy,Ahmed El Sabawy,director,wikidata
+Q112209335,Q3318647,Mohamed Khan,Mohamed Khan,director,wikidata
+Q11239220,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q112591073,Q6853848,Mohamed Rady,Mohamed Rady,director,wikidata
+Q112686289,Q2869336,Atef Salem,Atef Salem,director,wikidata
+Q112686437,Q112686603,أحمد صقر,احمد صقر,director,wikidata
+Q112686507,Q3469510,Salah Abu Seif,Salah Abu Seif,director,wikidata
+Q112750304,Q50505171,Nadia Hamza,Nadia Hamza,director,wikidata
+Q112766969,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q112767528,Q12178582,Ahmed El-Sabawy,Ahmed El Sabawy,director,wikidata
+Q112818858,Q10974443,Ali Reda,Ali Reda,director,wikidata
+Q112819310,Q12240707,Mohamed Abdelaziz,Mohamed Abdelaziz,director,wikidata
+Q112838745,Q109423013,زهير بكير,زهير بكير,director,wikidata
+Q112839098,Q109423013,زهير بكير,زهير بكير,director,wikidata
+Q112861009,Q109299825,Abdulrahman Sheriff,Abdulrahman Sheriff,director,wikidata
+Q112861239,Q112031853,تيسير عبود,تيسير عبود,director,wikidata
+Q113249247,Q10974443,Ali Reda,Ali Reda,director,wikidata
+Q113336048,Q109258463,Mahmoud Farid,Mahmoud Farid,director,wikidata
+Q113351519,Q10960958,Nour El-Demerdash,Nour El Demerdash,director,wikidata
+Q113351788,Q2866572,Ashraf Fahmy,Ashraf Fahmy,director,wikidata
+Q113352460,Q12179142,Ahmed Yehia,Ahmed Yehia,director,wikidata
+Q113357368,Q12179142,Ahmed Yehia,Ahmed Yehia,director,wikidata
+Q113377211,Q60578132,Egyptian director,Egyptian director,director,wikidata
+Q113384226,Q28923595,Omar Abdel Aziz,Omar Abdel Aziz,director,wikidata
+Q113407030,Q12240707,Mohamed Abdelaziz,Mohamed Abdelaziz,director,wikidata
+Q113407351,Q12240707,Mohamed Abdelaziz,Mohamed Abdelaziz,director,wikidata
+Q113424815,Q2866572,Ashraf Fahmy,Ashraf Fahmy,director,wikidata
+Q113450679,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q113450708,Q2866572,Ashraf Fahmy,Ashraf Fahmy,director,wikidata
+Q113450711,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q113450714,Q2869336,Atef Salem,Atef Salem,director,wikidata
+Q113450721,Q2868807,Atef El Tayeb,Atef El Tayeb,director,wikidata
+Q113450726,Q2868807,Atef El Tayeb,Atef El Tayeb,director,wikidata
+Q113450743,Q2869336,Atef Salem,Atef Salem,director,wikidata
+Q113450750,Q109423013,زهير بكير,زهير بكير,director,wikidata
+Q113450758,Q6818154,Ali Badrakhan,Ali Badrakhan,director,wikidata
+Q113500016,Q41337578,Hussein Fawzi,Hussein Fawzi,director,wikidata
+Q113500058,Q12178582,Ahmed El-Sabawy,Ahmed El Sabawy,director,wikidata
+Q113500067,Q12247381,Nader Galal,Nader Galal,director,wikidata
+Q113500095,Q12251552,Yassin Ismail Yassin,Yassin Ismail Yassin,director,wikidata
+Q113500102,Q12215964,Saad Arafa,Saad Arafa,director,wikidata
+Q113500108,Q17276552,Medhat El Sebaay,Medhat El Sebaay,director,wikidata
+Q113500128,Q17276552,Medhat El Sebaay,Medhat El Sebaay,director,wikidata
+Q113500139,Q106871732,حسن رمزي,حسن رمزي,director,wikidata
+Q113501606,Q1302044,Seif Eddine Shawkat,Seif Eddine Shawkat,director,wikidata
+Q113501609,Q13142066,Kamal Attia,Kamal Attia,director,wikidata
+Q113502518,Q11023553,Helmy Rafla,Helmy Rafla,director,wikidata
+Q113505435,Q12223111,Abdel Alim Khattab,Abdel Alim Khattab,director,wikidata
+Q113505440,Q108797341,إسماعيل حسن,اسماعيل حسن,director,wikidata
+Q113505454,Q12247381,Nader Galal,Nader Galal,director,wikidata
+Q113505477,Q110082132,Mohamed Salem,Mohamed Salem,director,wikidata
+Q113505500,Q12178582,Ahmed El-Sabawy,Ahmed El Sabawy,director,wikidata
+Q113505517,Q12247381,Nader Galal,Nader Galal,director,wikidata
+Q113509225,Q12247381,Nader Galal,Nader Galal,director,wikidata
+Q113509268,Q12228129,Ali Abdel-Khalek,Ali Abdel Khalek,director,wikidata
+Q113509280,Q12181806,Ibrahim Emara,Ibrahim Emara,director,wikidata
+Q113512785,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q113512807,Q4165393,Hussein Kamal,Hussein Kamal,director,wikidata
+Q113512810,Q4695780,Ahmad Diyaeldin,Ahmad Diyaeldin,director,wikidata
+Q113512820,Q110710929,Hussein Emara,Hussein Emara,director,wikidata
+Q113512827,Q109299825,Abdulrahman Sheriff,Abdulrahman Sheriff,director,wikidata
+Q113512843,Q110868260,سيد سيف,سيد سيف,director,wikidata
+Q113515675,Q4884383,Mahmoud Zulfikar,Mahmoud Zulfikar,director,wikidata
+Q113515810,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q113515816,Q50505171,Nadia Hamza,Nadia Hamza,director,wikidata
+Q113515819,Q109258463,Mahmoud Farid,Mahmoud Farid,director,wikidata
+Q113516367,Q1391164,Tamer Hosny,Tamer Hosny,director,wikidata
+Q113519164,Q1442859,Frank Agrama,Frank Agrama,director,wikidata
+Q113519168,Q16127623,Hussein Helmy El Mohandes,Hussein Helmy El Mohandes,director,wikidata
+Q113519172,Q12178582,Ahmed El-Sabawy,Ahmed El Sabawy,director,wikidata
+Q113528047,Q4884383,Mahmoud Zulfikar,Mahmoud Zulfikar,director,wikidata
+Q113528115,Q12181806,Ibrahim Emara,Ibrahim Emara,director,wikidata
+Q113528171,Q2866572,Ashraf Fahmy,Ashraf Fahmy,director,wikidata
+Q113528208,Q6370576,Karim Diaa Eddine,Karim Diaa Eddine,director,wikidata
+Q113528218,Q109423007,عادل الأعصر,عادل الاعصر,director,wikidata
+Q113531997,Q106518466,El-Sayed Ziada,El Sayed Ziada,director,wikidata
+Q113536200,Q110710929,Hussein Emara,Hussein Emara,director,wikidata
+Q113553459,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q113557021,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q113557147,Q109423007,عادل الأعصر,عادل الاعصر,director,wikidata
+Q113558064,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q113563613,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q113626810,Q122826865,Ahmed Yassin Al Daradji,Ahmed Yassin Al Daradji,director,wikidata
+Q113627207,Q12247381,Nader Galal,Nader Galal,director,wikidata
+Q113630057,Q12251552,Yassin Ismail Yassin,Yassin Ismail Yassin,director,wikidata
+Q113805740,Q110710929,Hussein Emara,Hussein Emara,director,wikidata
+Q113805971,Q110710929,Hussein Emara,Hussein Emara,director,wikidata
+Q113905499,Q12240707,Mohamed Abdelaziz,Mohamed Abdelaziz,director,wikidata
+Q113950755,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q113951107,Q28923595,Omar Abdel Aziz,Omar Abdel Aziz,director,wikidata
+Q113956214,Q109256182,منير التوني,منير التوني,director,wikidata
+Q113994667,Q12215964,Saad Arafa,Saad Arafa,director,wikidata
+Q113996108,Q5103067,Hassan Youssef,Hassan Youssef,director,wikidata
+Q113996170,Q64681578,Abdel Latif Zaky,Abdel Latif Zaky,director,wikidata
+Q113997380,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q114008067,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q114013900,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q114026305,Q60578132,Egyptian director,Egyptian director,director,wikidata
+Q114026609,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q114059374,Q12251660,Yehia El Alami,Yehia El Alami,director,wikidata
+Q114059453,Q12251660,Yehia El Alami,Yehia El Alami,director,wikidata
+Q114060226,Q12222170,Adel Adeeb,Adel Adeeb,director,wikidata
+Q114060620,Q12178582,Ahmed El-Sabawy,Ahmed El Sabawy,director,wikidata
+Q114071106,Q12178582,Ahmed El-Sabawy,Ahmed El Sabawy,director,wikidata
+Q114071333,Q12178582,Ahmed El-Sabawy,Ahmed El Sabawy,director,wikidata
+Q114078772,Q13142066,Kamal Attia,Kamal Attia,director,wikidata
+Q114081324,Q2868807,Atef El Tayeb,Atef El Tayeb,director,wikidata
+Q114089566,Q12251552,Yassin Ismail Yassin,Yassin Ismail Yassin,director,wikidata
+Q114094800,Q13142066,Kamal Attia,Kamal Attia,director,wikidata
+Q114120097,Q109258463,Mahmoud Farid,Mahmoud Farid,director,wikidata
+Q114121210,Q5103067,Hassan Youssef,Hassan Youssef,director,wikidata
+Q114122069,Q12251660,Yehia El Alami,Yehia El Alami,director,wikidata
+Q114122437,Q109423013,زهير بكير,زهير بكير,director,wikidata
+Q114136483,Q50505171,Nadia Hamza,Nadia Hamza,director,wikidata
+Q114137019,Q12179034,Ahmed Fouad,Ahmed Fouad,director,wikidata
+Q114142726,Q22132951,هشام أبو النصر,هشام ابو النصر,director,wikidata
+Q114152987,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q114162180,Q12228090,Ali Ragab,Ali Ragab,director,wikidata
+Q114163927,Q113987169,Nagy Angelo,Nagy Angelo,director,wikidata
+Q114177519,Q12198519,Bashir El Deek,Bashir El Deek,director,wikidata
+Q114198791,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q114200374,Q11023553,Helmy Rafla,Helmy Rafla,director,wikidata
+Q114200374,Q72925522,Sherif Hamouda,Sherif Hamouda,director,wikidata
+Q114200806,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q114220980,Q12240707,Mohamed Abdelaziz,Mohamed Abdelaziz,director,wikidata
+Q114221042,Q108428955,Muhammad Hasib,Muhammad Hasib,director,wikidata
+Q114247062,Q60578132,Egyptian director,Egyptian director,director,wikidata
+Q114247075,Q12240707,Mohamed Abdelaziz,Mohamed Abdelaziz,director,wikidata
+Q114247081,Q50505171,Nadia Hamza,Nadia Hamza,director,wikidata
+Q114381699,Q4695789,Ahmed El-Nahass,Ahmed El Nahass,director,wikidata
+Q114381990,Q20393511,Hassan Reda,Hassan Reda,director,wikidata
+Q114420313,Q109299825,Abdulrahman Sheriff,Abdulrahman Sheriff,director,wikidata
+Q114420374,Q6812871,Abdul Rahman Khamisi,Abdul Rahman Khamisi,director,wikidata
+Q114497972,Q114498031,Adly Khalil,Adly Khalil,director,wikidata
+Q114552990,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q114592721,Q109805778,كمال صلاح الدين,كمال صلاح الدين,director,wikidata
+Q114592758,Q10960958,Nour El-Demerdash,Nour El Demerdash,director,wikidata
+Q114592969,Q114558214,Nagdi Hafez,Nagdi Hafez,director,wikidata
+Q114593015,Q114558214,Nagdi Hafez,Nagdi Hafez,director,wikidata
+Q114593086,Q12251552,Yassin Ismail Yassin,Yassin Ismail Yassin,director,wikidata
+Q114615276,Q114665385,Salah Serry,Salah Serry,director,wikidata
+Q114615341,Q108797341,إسماعيل حسن,اسماعيل حسن,director,wikidata
+Q114615382,Q114665385,Salah Serry,Salah Serry,director,wikidata
+Q114615432,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q114633537,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q114649062,Q109805778,كمال صلاح الدين,كمال صلاح الدين,director,wikidata
+Q114658772,Q6799478,Said Marzouk,Said Marzouk,director,wikidata
+Q114669559,Q109805778,كمال صلاح الدين,كمال صلاح الدين,director,wikidata
+Q114679881,Q106594504,Mohamed Abdel Gawad,Mohamed Abdel Gawad,director,wikidata
+Q114679894,Q10974443,Ali Reda,Ali Reda,director,wikidata
+Q114698618,Q12178582,Ahmed El-Sabawy,Ahmed El Sabawy,director,wikidata
+Q114704701,Q12178582,Ahmed El-Sabawy,Ahmed El Sabawy,director,wikidata
+Q114727360,Q12228129,Ali Abdel-Khalek,Ali Abdel Khalek,director,wikidata
+Q114755596,Q60565015,Youssef Sharaf El Din,Youssef Sharaf El Din,director,wikidata
+Q114755624,Q106805319,Hassan Ibrahim,Hassan Ibrahim,director,wikidata
+Q114755636,Q113987169,Nagy Angelo,Nagy Angelo,director,wikidata
+Q114776701,Q110774570,عبد المنعم شكري,عبد المنعم شكري,director,wikidata
+Q114776734,Q120721078,Yasser Samy,Yasser Samy,director,wikidata
+Q114776762,Q97278894,يوسف أبو سيف,يوسف ابو سيف,director,wikidata
+Q114776808,Q72925522,Sherif Hamouda,Sherif Hamouda,director,wikidata
+Q114777369,Q114665385,Salah Serry,Salah Serry,director,wikidata
+Q114777416,Q2869336,Atef Salem,Atef Salem,director,wikidata
+Q114798632,Q122149013,Abd el-Halim el-Nahas,Abd el Halim el Nahas,director,wikidata
+Q114798692,Q112686603,أحمد صقر,احمد صقر,director,wikidata
+Q114805220,Q22928635,Khaled Marei,Khaled Marei,director,wikidata
+Q114811643,Q12179034,Ahmed Fouad,Ahmed Fouad,director,wikidata
+Q114811657,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q114830141,Q112031853,تيسير عبود,تيسير عبود,director,wikidata
+Q114833831,Q112031853,تيسير عبود,تيسير عبود,director,wikidata
+Q114839085,Q110094117,Mohamed Nabih,Mohamed Nabih,director,wikidata
+Q114839192,Q12181806,Ibrahim Emara,Ibrahim Emara,director,wikidata
+Q114863060,Q13142066,Kamal Attia,Kamal Attia,director,wikidata
+Q114863069,Q112031853,تيسير عبود,تيسير عبود,director,wikidata
+Q114876893,Q110260344,Ahmed Tharwat,Ahmed Tharwat,director,wikidata
+Q114876930,Q64681578,Abdel Latif Zaky,Abdel Latif Zaky,director,wikidata
+Q114876943,Q64681578,Abdel Latif Zaky,Abdel Latif Zaky,director,wikidata
+Q114886646,Q50505171,Nadia Hamza,Nadia Hamza,director,wikidata
+Q114887327,Q17276552,Medhat El Sebaay,Medhat El Sebaay,director,wikidata
+Q114906717,Q109805778,كمال صلاح الدين,كمال صلاح الدين,director,wikidata
+Q114907480,Q11037223,Inas El Dighade,Inas El Dighade,director,wikidata
+Q114930027,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q115052213,Q114795107,Hany Lasheen,Hany Lasheen,director,wikidata
+Q115056434,Q12178582,Ahmed El-Sabawy,Ahmed El Sabawy,director,wikidata
+Q115082362,Q4165393,Hussein Kamal,Hussein Kamal,director,wikidata
+Q115090384,Q12247381,Nader Galal,Nader Galal,director,wikidata
+Q115104782,Q12247381,Nader Galal,Nader Galal,director,wikidata
+Q115128764,Q60571967,ممدوح شكري,ممدوح شكري,director,wikidata
+Q115128840,Q12251660,Yehia El Alami,Yehia El Alami,director,wikidata
+Q115128897,Q114498031,Adly Khalil,Adly Khalil,director,wikidata
+Q115128930,Q99391246,Sayed Eissa,Sayed Eissa,director,wikidata
+Q115144942,Q5709857,Helmy Halim,Helmy Halim,director,wikidata
+Q115165766,Q12228129,Ali Abdel-Khalek,Ali Abdel Khalek,director,wikidata
+Q115165772,Q110774570,عبد المنعم شكري,عبد المنعم شكري,director,wikidata
+Q115264183,Q43032620,Khaled El Hagar,Khaled El Hagar,director,wikidata
+Q115280873,Q16126154,Farouk al-Rashidi,Farouk al Rashidi,director,wikidata
+Q115280914,Q109854755,Nasser Hussein,Nasser Hussein,director,wikidata
+Q115281007,Q115282529,Alaa Mahjob,Alaa Mahjob,director,wikidata
+Q115287810,Q115301471,Mazen El Gabali,Mazen El Gabali,director,wikidata
+Q115326029,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q115326126,Q12178582,Ahmed El-Sabawy,Ahmed El Sabawy,director,wikidata
+Q115326240,Q114498031,Adly Khalil,Adly Khalil,director,wikidata
+Q115343167,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q115435426,Q12228129,Ali Abdel-Khalek,Ali Abdel Khalek,director,wikidata
+Q115440266,Q110260344,Ahmed Tharwat,Ahmed Tharwat,director,wikidata
+Q115450328,Q106826847,Sherif Yehia,Sherif Yehia,director,wikidata
+Q115452230,Q2723548,Yousry Nasrallah,Yousry Nasrallah,director,wikidata
+Q115452266,Q109854755,Nasser Hussein,Nasser Hussein,director,wikidata
+Q115452292,Q4695780,Ahmad Diyaeldin,Ahmad Diyaeldin,director,wikidata
+Q115453399,Q109423007,عادل الأعصر,عادل الاعصر,director,wikidata
+Q115453451,Q12178582,Ahmed El-Sabawy,Ahmed El Sabawy,director,wikidata
+Q115460730,Q4165393,Hussein Kamal,Hussein Kamal,director,wikidata
+Q115470077,Q12240707,Mohamed Abdelaziz,Mohamed Abdelaziz,director,wikidata
+Q115478669,Q12251660,Yehia El Alami,Yehia El Alami,director,wikidata
+Q115478887,Q12251660,Yehia El Alami,Yehia El Alami,director,wikidata
+Q115479124,Q3318647,Mohamed Khan,Mohamed Khan,director,wikidata
+Q115480189,Q115178735,Anwar El-Shenawy,Anwar El Shenawy,director,wikidata
+Q115480333,Q109258463,Mahmoud Farid,Mahmoud Farid,director,wikidata
+Q115480378,Q108797341,إسماعيل حسن,اسماعيل حسن,director,wikidata
+Q115483717,Q109854755,Nasser Hussein,Nasser Hussein,director,wikidata
+Q115485471,Q16297653,طارق النهري,طارق النهري,director,wikidata
+Q115537311,Q113987169,Nagy Angelo,Nagy Angelo,director,wikidata
+Q115537318,Q109854755,Nasser Hussein,Nasser Hussein,director,wikidata
+Q115537321,Q109805778,كمال صلاح الدين,كمال صلاح الدين,director,wikidata
+Q115537326,Q12179142,Ahmed Yehia,Ahmed Yehia,director,wikidata
+Q115553843,Q11155705,Elsayyed Bedeer,Elsayyed Bedeer,director,wikidata
+Q115553885,Q114665385,Salah Serry,Salah Serry,director,wikidata
+Q115553939,Q118968790,إسماعيل القاضي,اسماعيل القاضي,director,wikidata
+Q115554041,Q120070353,عثمان شكري سليم,عثمان شكري سليم,director,wikidata
+Q115554221,Q12178582,Ahmed El-Sabawy,Ahmed El Sabawy,director,wikidata
+Q115554776,Q60578281,محمد كامل حسن,محمد كامل حسن,director,wikidata
+Q115555010,Q109258463,Mahmoud Farid,Mahmoud Farid,director,wikidata
+Q115555027,Q12178582,Ahmed El-Sabawy,Ahmed El Sabawy,director,wikidata
+Q115555061,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q115555089,Q12205897,gamal omara,gamal omara,director,wikidata
+Q115555114,Q6799478,Said Marzouk,Said Marzouk,director,wikidata
+Q115555199,Q112031853,تيسير عبود,تيسير عبود,director,wikidata
+Q115557744,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q115557753,Q114498031,Adly Khalil,Adly Khalil,director,wikidata
+Q115557760,Q109299833,سمير حافظ,سمير حافظ,director,wikidata
+Q115557765,Q42331352,Ahmed Kamel Morsi,Ahmed Kamel Morsi,director,wikidata
+Q115574369,Q11023553,Helmy Rafla,Helmy Rafla,director,wikidata
+Q115594731,Q12179142,Ahmed Yehia,Ahmed Yehia,director,wikidata
+Q115594756,Q12240707,Mohamed Abdelaziz,Mohamed Abdelaziz,director,wikidata
+Q115594793,Q110992192,عبد الهادي طه,عبد الهادي طه,director,wikidata
+Q115604882,Q20393511,Hassan Reda,Hassan Reda,director,wikidata
+Q115607839,Q12251660,Yehia El Alami,Yehia El Alami,director,wikidata
+Q115607868,Q6799478,Said Marzouk,Said Marzouk,director,wikidata
+Q115607907,Q112031853,تيسير عبود,تيسير عبود,director,wikidata
+Q115607922,Q12251660,Yehia El Alami,Yehia El Alami,director,wikidata
+Q115607942,Q109805778,كمال صلاح الدين,كمال صلاح الدين,director,wikidata
+Q115607967,Q12181806,Ibrahim Emara,Ibrahim Emara,director,wikidata
+Q115608035,Q11155705,Elsayyed Bedeer,Elsayyed Bedeer,director,wikidata
+Q115610248,Q54869286,Abbas Kamel,Abbas Kamel,director,wikidata
+Q115610263,Q110774570,عبد المنعم شكري,عبد المنعم شكري,director,wikidata
+Q115610278,Q12215964,Saad Arafa,Saad Arafa,director,wikidata
+Q115618682,Q109805778,كمال صلاح الدين,كمال صلاح الدين,director,wikidata
+Q115618692,Q12178582,Ahmed El-Sabawy,Ahmed El Sabawy,director,wikidata
+Q115618744,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q115618746,Q13142066,Kamal Attia,Kamal Attia,director,wikidata
+Q115618768,Q10960958,Nour El-Demerdash,Nour El Demerdash,director,wikidata
+Q115618775,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q115618790,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q115618803,Q109256182,منير التوني,منير التوني,director,wikidata
+Q115618884,Q35367484,Adel Sadeq,Adel Sadeq,director,wikidata
+Q115618896,Q5103067,Hassan Youssef,Hassan Youssef,director,wikidata
+Q115618902,Q125405569,Wasfi Darwish,Wasfi Darwish,director,wikidata
+Q115620693,Q59050177,Adel Awad,Adel Awad,director,wikidata
+Q115642450,Q12178582,Ahmed El-Sabawy,Ahmed El Sabawy,director,wikidata
+Q115642506,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q115642553,Q35367484,Adel Sadeq,Adel Sadeq,director,wikidata
+Q115642593,Q106805319,Hassan Ibrahim,Hassan Ibrahim,director,wikidata
+Q115643391,Q110260344,Ahmed Tharwat,Ahmed Tharwat,director,wikidata
+Q115643393,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q115643423,Q121042020,Nabawi Aglan,Nabawi Aglan,director,wikidata
+Q115643429,Q111379117,سعيد محمد مرزوق,سعيد محمد مرزوق,director,wikidata
+Q115643466,Q108428955,Muhammad Hasib,Muhammad Hasib,director,wikidata
+Q115643511,Q79351816,Mohamed Abou-Seif,Mohamed Abou Seif,director,wikidata
+Q115643523,Q12240707,Mohamed Abdelaziz,Mohamed Abdelaziz,director,wikidata
+Q115643560,Q4695780,Ahmad Diyaeldin,Ahmad Diyaeldin,director,wikidata
+Q115648394,Q50505171,Nadia Hamza,Nadia Hamza,director,wikidata
+Q115648420,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q115648424,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q115648431,Q109258463,Mahmoud Farid,Mahmoud Farid,director,wikidata
+Q115648433,Q110819113,إبراهيم عرايس,ابراهيم عرايس,director,wikidata
+Q115648436,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q115653945,Q109854755,Nasser Hussein,Nasser Hussein,director,wikidata
+Q115656055,Q12247381,Nader Galal,Nader Galal,director,wikidata
+Q115656129,Q12240707,Mohamed Abdelaziz,Mohamed Abdelaziz,director,wikidata
+Q115656145,Q125495240,عصام الشماع,عصام الشماع,director,wikidata
+Q115656156,Q28923595,Omar Abdel Aziz,Omar Abdel Aziz,director,wikidata
+Q115656177,Q4695780,Ahmad Diyaeldin,Ahmad Diyaeldin,director,wikidata
+Q115656193,Q113987169,Nagy Angelo,Nagy Angelo,director,wikidata
+Q115656207,Q13142066,Kamal Attia,Kamal Attia,director,wikidata
+Q115656224,Q109423014,إلهامي حسن,الهامي حسن,director,wikidata
+Q115656293,Q2869336,Atef Salem,Atef Salem,director,wikidata
+Q115662919,Q113987169,Nagy Angelo,Nagy Angelo,director,wikidata
+Q115672905,Q109258463,Mahmoud Farid,Mahmoud Farid,director,wikidata
+Q115672938,Q12178582,Ahmed El-Sabawy,Ahmed El Sabawy,director,wikidata
+Q115672970,Q64681578,Abdel Latif Zaky,Abdel Latif Zaky,director,wikidata
+Q115673007,Q12178582,Ahmed El-Sabawy,Ahmed El Sabawy,director,wikidata
+Q115673119,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q115673302,Q114795261,Adly Youssef,Adly Youssef,director,wikidata
+Q115673358,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q115676216,Q109423007,عادل الأعصر,عادل الاعصر,director,wikidata
+Q115679052,Q12247381,Nader Galal,Nader Galal,director,wikidata
+Q115679119,Q12178582,Ahmed El-Sabawy,Ahmed El Sabawy,director,wikidata
+Q115679133,Q12179034,Ahmed Fouad,Ahmed Fouad,director,wikidata
+Q115679144,Q12240707,Mohamed Abdelaziz,Mohamed Abdelaziz,director,wikidata
+Q115679201,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q115679213,Q12178582,Ahmed El-Sabawy,Ahmed El Sabawy,director,wikidata
+Q115679227,Q4695789,Ahmed El-Nahass,Ahmed El Nahass,director,wikidata
+Q115679244,Q4695789,Ahmed El-Nahass,Ahmed El Nahass,director,wikidata
+Q115679338,Q12239973,Mohammed El Naggar,Mohammed El Naggar,director,wikidata
+Q115679361,Q22132951,هشام أبو النصر,هشام ابو النصر,director,wikidata
+Q115681897,Q12240707,Mohamed Abdelaziz,Mohamed Abdelaziz,director,wikidata
+Q115688418,Q28529605,Peter Mimi,Peter Mimi,director,wikidata
+Q115688454,Q120070312,Mahmoud Karim,Mahmoud Karim,director,wikidata
+Q115707673,Q12178582,Ahmed El-Sabawy,Ahmed El Sabawy,director,wikidata
+Q115707708,Q122149099,Ismail Gamal,Ismail Gamal,director,wikidata
+Q115730962,Q111379117,سعيد محمد مرزوق,سعيد محمد مرزوق,director,wikidata
+Q115754232,Q64681578,Abdel Latif Zaky,Abdel Latif Zaky,director,wikidata
+Q115933242,Q111078730,شريف شعبان,شريف شعبان,director,wikidata
+Q115973447,Q11853328,Attiyat Al-Abnudi,Attiyat Al Abnudi,director,wikidata
+Q116257013,Q3469510,Salah Abu Seif,Salah Abu Seif,director,wikidata
+Q116351495,Q109854755,Nasser Hussein,Nasser Hussein,director,wikidata
+Q116979444,Q28529605,Peter Mimi,Peter Mimi,director,wikidata
+Q1170237,Q312611,Youssef Chahine,Youssef Chahine,director,wikidata
+Q117504699,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q117505185,Q109805778,كمال صلاح الدين,كمال صلاح الدين,director,wikidata
+Q117568509,Q110260344,Ahmed Tharwat,Ahmed Tharwat,director,wikidata
+Q117569136,Q114686193,Al-Saeed Mustafa,Al Saeed Mustafa,director,wikidata
+Q117695678,Q109258463,Mahmoud Farid,Mahmoud Farid,director,wikidata
+Q117795498,Q110583686,Mustafa Abou Saif,Mustafa Abou Saif,director,wikidata
+Q117795502,Q42331593,Ahmed Khaled Musa,Ahmed Khaled Musa,director,wikidata
+Q117795504,Q12243777,Moataz El Touni,Moataz El Touni,director,wikidata
+Q117795509,Q117810811,Ahmed Abdel-Wahab,Ahmed Abdel Wahab,director,wikidata
+Q117795516,Q116200113,Wael Abd-Allah,Wael Abd Allah,director,wikidata
+Q117795520,Q117810826,Mohamed Samir,Mohamed Samir,director,wikidata
+Q117795523,Q117810842,Ismail Farouk,Ismail Farouk,director,wikidata
+Q117865376,Q22928578,Hadi El Bagoury,Hadi El Bagoury,director,wikidata
+Q118151116,Q121042020,Nabawi Aglan,Nabawi Aglan,director,wikidata
+Q118151142,Q121042364,فاضل صالح,فاضل صالح,director,wikidata
+Q118189506,Q109854755,Nasser Hussein,Nasser Hussein,director,wikidata
+Q118189540,Q12178582,Ahmed El-Sabawy,Ahmed El Sabawy,director,wikidata
+Q118190252,Q118190295,فايق إسماعيل,فايق اسماعيل,director,wikidata
+Q118191318,Q2866572,Ashraf Fahmy,Ashraf Fahmy,director,wikidata
+Q118210360,Q12247381,Nader Galal,Nader Galal,director,wikidata
+Q118309898,Q12250381,Wael Ehsan,Wael Ehsan,director,wikidata
+Q118322764,Q122167163,Mazen Ashraf,Mazen Ashraf,director,wikidata
+Q118322798,Q117810811,Ahmed Abdel-Wahab,Ahmed Abdel Wahab,director,wikidata
+Q118347671,Q12228549,Amr Salah,Amr Salah,director,wikidata
+Q118594446,Q17276552,Medhat El Sebaay,Medhat El Sebaay,director,wikidata
+Q118645607,Q109854755,Nasser Hussein,Nasser Hussein,director,wikidata
+Q118958292,Q12179034,Ahmed Fouad,Ahmed Fouad,director,wikidata
+Q118995052,Q109258463,Mahmoud Farid,Mahmoud Farid,director,wikidata
+Q118995546,Q110260344,Ahmed Tharwat,Ahmed Tharwat,director,wikidata
+Q118995972,Q110260344,Ahmed Tharwat,Ahmed Tharwat,director,wikidata
+Q119041966,Q120070312,Mahmoud Karim,Mahmoud Karim,director,wikidata
+Q119042100,Q120646855,Reda Abdel Razek,Reda Abdel Razek,director,wikidata
+Q119084273,Q12179034,Ahmed Fouad,Ahmed Fouad,director,wikidata
+Q119518233,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q119618986,Q2005799,Ahmad Abdalla,Ahmad Abdalla,director,wikidata
+Q119947639,Q120070229,Sara Wafiq,Sara Wafiq,director,wikidata
+Q119978200,Q111743643,Husain El-Minbawi,Husain El Minbawi,director,wikidata
+Q120070386,Q6853848,Mohamed Rady,Mohamed Rady,director,wikidata
+Q120295140,Q72925522,Sherif Hamouda,Sherif Hamouda,director,wikidata
+Q120296098,Q114498031,Adly Khalil,Adly Khalil,director,wikidata
+Q120296456,Q109805778,كمال صلاح الدين,كمال صلاح الدين,director,wikidata
+Q120400873,Q28923595,Omar Abdel Aziz,Omar Abdel Aziz,director,wikidata
+Q120462226,Q110260344,Ahmed Tharwat,Ahmed Tharwat,director,wikidata
+Q120462505,Q12181806,Ibrahim Emara,Ibrahim Emara,director,wikidata
+Q120462825,Q20393511,Hassan Reda,Hassan Reda,director,wikidata
+Q120470372,Q4165417,Youssef Wahbi,Youssef Wahbi,director,wikidata
+Q120490935,Q110710929,Hussein Emara,Hussein Emara,director,wikidata
+Q120490962,Q12240707,Mohamed Abdelaziz,Mohamed Abdelaziz,director,wikidata
+Q120598900,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q120690104,Q106826998,Salah Karim,Salah Karim,director,wikidata
+Q120757805,Q106921490,Mohamed Abaza,Mohamed Abaza,director,wikidata
+Q120798407,Q27191300,Hala Lotfy,Hala Lotfy,director,wikidata
+Q120973670,Q113987169,Nagy Angelo,Nagy Angelo,director,wikidata
+Q121044346,Q110710929,Hussein Emara,Hussein Emara,director,wikidata
+Q121092188,Q4166105,Ahmad Mazhar,Ahmad Mazhar,director,wikidata
+Q121092275,Q123134527,وديع الشامي,وديع الشامي,director,wikidata
+Q121265155,Q121336226,Khaled El Halafawy,Khaled El Halafawy,director,wikidata
+Q121268764,Q12251660,Yehia El Alami,Yehia El Alami,director,wikidata
+Q121288828,Q114795261,Adly Youssef,Adly Youssef,director,wikidata
+Q121288919,Q115178735,Anwar El-Shenawy,Anwar El Shenawy,director,wikidata
+Q121289014,Q121336049,Wael Farag,Wael Farag,director,wikidata
+Q121289494,Q121336089,Hisham Saqr,Hisham Saqr,director,wikidata
+Q121298530,Q109805778,كمال صلاح الدين,كمال صلاح الدين,director,wikidata
+Q121302665,Q45038382,Emil Nørgaard Munk,Emil Nørgaard Munk,director,wikidata
+Q121336476,Q121336096,Simon Saleh,Simon Saleh,director,wikidata
+Q121593156,Q109854755,Nasser Hussein,Nasser Hussein,director,wikidata
+Q121593178,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q121597785,Q109299833,سمير حافظ,سمير حافظ,director,wikidata
+Q121634142,Q106947127,raouf Abdul Aziz,raouf Abdul Aziz,director,wikidata
+Q121634395,Q72925522,Sherif Hamouda,Sherif Hamouda,director,wikidata
+Q121634575,Q35367484,Adel Sadeq,Adel Sadeq,director,wikidata
+Q121672175,Q121673325,فتحي عبد الستار,فتحي عبد الستار,director,wikidata
+Q12177652,Q6853848,Mohamed Rady,Mohamed Rady,director,wikidata
+Q12177656,Q2868807,Atef El Tayeb,Atef El Tayeb,director,wikidata
+Q12178172,Q108428955,Muhammad Hasib,Muhammad Hasib,director,wikidata
+Q12178299,Q4165393,Hussein Kamal,Hussein Kamal,director,wikidata
+Q12178369,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12178389,Q117860797,Hany Girgis,Hany Girgis,director,wikidata
+Q12178433,Q106594498,Sameh Abdulaziz,Sameh Abdulaziz,director,wikidata
+Q12178445,Q3318647,Mohamed Khan,Mohamed Khan,director,wikidata
+Q12178449,Q12249658,Hala Khalil,Hala Khalil,director,wikidata
+Q121787737,Q122167082,Shadi Ali,Shadi Ali,director,wikidata
+Q121788037,Q122167790,Waleed El Halafawy,Waleed El Halafawy,director,wikidata
+Q121788212,Q114558214,Nagdi Hafez,Nagdi Hafez,director,wikidata
+Q121788259,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12179187,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12179200,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12179239,Q115079424,Mahmoud Kamel,Mahmoud Kamel,director,wikidata
+Q12179253,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q12179289,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q12179349,Q12228129,Ali Abdel-Khalek,Ali Abdel Khalek,director,wikidata
+Q12179384,Q3015842,Daoud Abdel Sayed,Daoud Abdel Sayed,director,wikidata
+Q12179396,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q12179463,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12179470,Q1954855,Ahmed Fathy,Ahmed Fathy,director,wikidata
+Q12179484,Q12179022,Ahmed Awad,Ahmed Awad,director,wikidata
+Q12179618,Q106594498,Sameh Abdulaziz,Sameh Abdulaziz,director,wikidata
+Q12179622,Q28923615,Magdy Ahmed Ali,Magdy Ahmed Ali,director,wikidata
+Q12179627,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12179772,Q4120359,Tarek Alarian,Tarek Alarian,director,wikidata
+Q12179793,Q28923595,Omar Abdel Aziz,Omar Abdel Aziz,director,wikidata
+Q12179904,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q12179926,Q100258658,Ahmad Samir Farag,Ahmad Samir Farag,director,wikidata
+Q12179992,Q4884383,Mahmoud Zulfikar,Mahmoud Zulfikar,director,wikidata
+Q12179997,Q12228129,Ali Abdel-Khalek,Ali Abdel Khalek,director,wikidata
+Q12180011,Q12228554,Amr Arafa,Amr Arafa,director,wikidata
+Q12180037,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12180095,Q467895,Mohammed Abdel Wahab,Mohammed Abdel Wahab,director,wikidata
+Q12180237,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12180266,Q11023553,Helmy Rafla,Helmy Rafla,director,wikidata
+Q12180276,Q109259508,Saad Hendawy,Saad Hendawy,director,wikidata
+Q12180447,Q11155705,Elsayyed Bedeer,Elsayyed Bedeer,director,wikidata
+Q12180482,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12180538,Q3195946,Khairy Beshara,Khairy Beshara,director,wikidata
+Q12180602,Q117848484,Khorm Farid,Khorm Farid,director,wikidata
+Q12180630,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12180631,Q12250381,Wael Ehsan,Wael Ehsan,director,wikidata
+Q12180632,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12180635,Q12213023,Ramy Imam,Ramy Imam,director,wikidata
+Q12180649,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q12180736,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12180738,Q12178582,Ahmed El-Sabawy,Ahmed El Sabawy,director,wikidata
+Q12180739,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12180743,Q3469510,Salah Abu Seif,Salah Abu Seif,director,wikidata
+Q12180746,Q12181611,Ibrahim Al Shaqanqiry,Ibrahim Al Shaqanqiry,director,wikidata
+Q12180755,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12180758,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q12180974,Q6818154,Ali Badrakhan,Ali Badrakhan,director,wikidata
+Q12181139,Q4165417,Youssef Wahbi,Youssef Wahbi,director,wikidata
+Q12181332,Q123502151,Mounir Rady,Mounir Rady,director,wikidata
+Q12181342,Q117860393,Faadi Farouk,Faadi Farouk,director,wikidata
+Q12181344,Q105820739,Samir El Ghoseini,Samir El Ghoseini,director,wikidata
+Q12181349,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12181352,Q109748975,Mohamed El Shennawy,Mohamed El Shennawy,director,wikidata
+Q12181370,Q100258703,Khorm Farid,Khorm Farid,director,wikidata
+Q12181447,Q2869336,Atef Salem,Atef Salem,director,wikidata
+Q12181942,Q106826847,Sherif Yehia,Sherif Yehia,director,wikidata
+Q12181945,Q4165393,Hussein Kamal,Hussein Kamal,director,wikidata
+Q12182079,Q100258658,Ahmad Samir Farag,Ahmad Samir Farag,director,wikidata
+Q12182165,Q11037223,Inas El Dighade,Inas El Dighade,director,wikidata
+Q12182260,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q12182261,Q1302044,Seif Eddine Shawkat,Seif Eddine Shawkat,director,wikidata
+Q12182263,Q11023553,Helmy Rafla,Helmy Rafla,director,wikidata
+Q12182264,Q60578132,Egyptian director,Egyptian director,director,wikidata
+Q12182266,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q12182271,Q6370576,Karim Diaa Eddine,Karim Diaa Eddine,director,wikidata
+Q12182284,Q3195946,Khairy Beshara,Khairy Beshara,director,wikidata
+Q12182286,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q12182318,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12182331,Q12228129,Ali Abdel-Khalek,Ali Abdel Khalek,director,wikidata
+Q12182360,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12182459,Q11023553,Helmy Rafla,Helmy Rafla,director,wikidata
+Q12182564,Q3195985,Khaled Youssef,Khaled Youssef,director,wikidata
+Q12182613,Q12247381,Nader Galal,Nader Galal,director,wikidata
+Q12182615,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12182627,Q6799396,Said Hamed,Said Hamed,director,wikidata
+Q12182888,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12182998,Q5368777,Emad El Bahat,Emad El Bahat,director,wikidata
+Q12183111,Q7494940,Sherif Arafa,Sherif Arafa,director,wikidata
+Q12183136,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q12183137,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12183204,Q12178582,Ahmed El-Sabawy,Ahmed El Sabawy,director,wikidata
+Q12183243,Q12250381,Wael Ehsan,Wael Ehsan,director,wikidata
+Q12183390,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12183474,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q12183527,Q6771605,Raʼfat Elmihi,Raʼfat Elmihi,director,wikidata
+Q12183548,Q2866572,Ashraf Fahmy,Ashraf Fahmy,director,wikidata
+Q12183550,Q117810842,Ismail Farouk,Ismail Farouk,director,wikidata
+Q12183675,Q110082533,Mohamed Ali,Mohamed Ali,director,wikidata
+Q12183747,Q12247381,Nader Galal,Nader Galal,director,wikidata
+Q12183842,Q4120359,Tarek Alarian,Tarek Alarian,director,wikidata
+Q12183865,Q6853848,Mohamed Rady,Mohamed Rady,director,wikidata
+Q12183869,Q121336096,Simon Saleh,Simon Saleh,director,wikidata
+Q12184185,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12184195,Q11037223,Inas El Dighade,Inas El Dighade,director,wikidata
+Q12184201,Q115301471,Mazen El Gabali,Mazen El Gabali,director,wikidata
+Q12184220,Q4120359,Tarek Alarian,Tarek Alarian,director,wikidata
+Q12184224,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q12184266,Q3015842,Daoud Abdel Sayed,Daoud Abdel Sayed,director,wikidata
+Q12184270,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q12184281,Q43033794,Mohammad Kamel El-Kalyubi,Mohammad Kamel El Kalyubi,director,wikidata
+Q12184305,Q3469510,Salah Abu Seif,Salah Abu Seif,director,wikidata
+Q12184422,Q121042364,فاضل صالح,فاضل صالح,director,wikidata
+Q12184433,Q2868807,Atef El Tayeb,Atef El Tayeb,director,wikidata
+Q12184510,Q28923615,Magdy Ahmed Ali,Magdy Ahmed Ali,director,wikidata
+Q12184526,Q12240707,Mohamed Abdelaziz,Mohamed Abdelaziz,director,wikidata
+Q12184587,Q12223059,عبد العزيز حشاد,عبد العزيز حشاد,director,wikidata
+Q12184608,Q5368777,Emad El Bahat,Emad El Bahat,director,wikidata
+Q12184619,Q3380886,Ezz El Dine Zulficar,Ezz El Dine Zulficar,director,wikidata
+Q12184682,Q4165393,Hussein Kamal,Hussein Kamal,director,wikidata
+Q12184764,Q12228129,Ali Abdel-Khalek,Ali Abdel Khalek,director,wikidata
+Q12184879,Q2868807,Atef El Tayeb,Atef El Tayeb,director,wikidata
+Q12185075,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12185163,Q47499746,Ahmed Medhat,Ahmed Medhat,director,wikidata
+Q12185247,Q4884383,Mahmoud Zulfikar,Mahmoud Zulfikar,director,wikidata
+Q12185250,Q12227843,Ali Idrees,Ali Idrees,director,wikidata
+Q12185384,Q5103067,Hassan Youssef,Hassan Youssef,director,wikidata
+Q12185510,Q17276552,Medhat El Sebaay,Medhat El Sebaay,director,wikidata
+Q12185524,Q12181806,Ibrahim Emara,Ibrahim Emara,director,wikidata
+Q12185535,Q7494940,Sherif Arafa,Sherif Arafa,director,wikidata
+Q12185555,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12185613,Q12240707,Mohamed Abdelaziz,Mohamed Abdelaziz,director,wikidata
+Q12186100,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12186101,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12186104,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12186107,Q2868807,Atef El Tayeb,Atef El Tayeb,director,wikidata
+Q12186180,Q6853848,Mohamed Rady,Mohamed Rady,director,wikidata
+Q12186230,Q12179034,Ahmed Fouad,Ahmed Fouad,director,wikidata
+Q12186260,Q114558214,Nagdi Hafez,Nagdi Hafez,director,wikidata
+Q12186518,Q117883759,Ahmad Ala El-Dib,Ahmad Ala El Dib,director,wikidata
+Q12186520,Q2869336,Atef Salem,Atef Salem,director,wikidata
+Q12186541,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q12186754,Q11023553,Helmy Rafla,Helmy Rafla,director,wikidata
+Q12186780,Q12228129,Ali Abdel-Khalek,Ali Abdel Khalek,director,wikidata
+Q12186871,Q111696662,Manal Elsifi,Manal Elsifi,director,wikidata
+Q12186918,Q12251660,Yehia El Alami,Yehia El Alami,director,wikidata
+Q12186951,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12187042,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12187162,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12187181,Q12227843,Ali Idrees,Ali Idrees,director,wikidata
+Q12187390,Q2868807,Atef El Tayeb,Atef El Tayeb,director,wikidata
+Q12187533,Q130425486,Ihab Lamey,Ihab Lamey,director,wikidata
+Q12187534,Q12178949,Ahmed Saleh,Ahmed Saleh,director,wikidata
+Q12187580,Q12239973,Mohammed El Naggar,Mohammed El Naggar,director,wikidata
+Q12187635,Q2866572,Ashraf Fahmy,Ashraf Fahmy,director,wikidata
+Q12187655,Q4884383,Mahmoud Zulfikar,Mahmoud Zulfikar,director,wikidata
+Q12187704,Q12218751,Sherif Mandour,Sherif Mandour,director,wikidata
+Q12187707,Q3380886,Ezz El Dine Zulficar,Ezz El Dine Zulficar,director,wikidata
+Q12187712,Q22930576,Mohsen Ahmed,Mohsen Ahmed,director,wikidata
+Q12187790,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q12187811,Q4695780,Ahmad Diyaeldin,Ahmad Diyaeldin,director,wikidata
+Q12187894,Q5073156,Sandra Nashaat,Sandra Nashaat,director,wikidata
+Q12188015,Q3195985,Khaled Youssef,Khaled Youssef,director,wikidata
+Q12188023,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12188169,Q3469510,Salah Abu Seif,Salah Abu Seif,director,wikidata
+Q12188218,Q3422984,Redwan al-Kashif,Redwan al Kashif,director,wikidata
+Q12188238,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12188268,Q2869336,Atef Salem,Atef Salem,director,wikidata
+Q12188284,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12188399,Q109259508,Saad Hendawy,Saad Hendawy,director,wikidata
+Q12188402,Q12228554,Amr Arafa,Amr Arafa,director,wikidata
+Q12188418,Q3469510,Salah Abu Seif,Salah Abu Seif,director,wikidata
+Q12188489,Q4120359,Tarek Alarian,Tarek Alarian,director,wikidata
+Q12188526,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q12188774,Q12228554,Amr Arafa,Amr Arafa,director,wikidata
+Q12188950,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12189060,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12189086,Q3380886,Ezz El Dine Zulficar,Ezz El Dine Zulficar,director,wikidata
+Q12189172,Q12178464,أحمد أبو زيد,احمد ابو زيد,director,wikidata
+Q12189277,Q2866572,Ashraf Fahmy,Ashraf Fahmy,director,wikidata
+Q12189278,Q4118661,Samir Seif,Samir Seif,director,wikidata
+Q12189279,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12189404,Q12239973,Mohammed El Naggar,Mohammed El Naggar,director,wikidata
+Q12189419,Q3743671,Kamal El Sheikh,Kamal El Sheikh,director,wikidata
+Q12189540,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12189593,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q12189684,Q12182596,Inaam Muhammad Ali,Inaam Muhammad Ali,director,wikidata
+Q12189684,Q128211944,Inam Mohamed Ali,Inam Mohamed Ali,director,wikidata
+Q12189807,Q12198519,Bashir El Deek,Bashir El Deek,director,wikidata
+Q12189809,Q3195946,Khairy Beshara,Khairy Beshara,director,wikidata
+Q12189859,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q12189893,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q12189908,Q12228129,Ali Abdel-Khalek,Ali Abdel Khalek,director,wikidata
+Q12189936,Q47499746,Ahmed Medhat,Ahmed Medhat,director,wikidata
+Q12190019,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q12190021,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q12190203,Q12236229,Kamal Selim,Kamal Selim,director,wikidata
+Q12190212,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12190233,Q2866572,Ashraf Fahmy,Ashraf Fahmy,director,wikidata
+Q12190332,Q11023553,Helmy Rafla,Helmy Rafla,director,wikidata
+Q12190511,Q17276552,Medhat El Sebaay,Medhat El Sebaay,director,wikidata
+Q12190554,Q3195946,Khairy Beshara,Khairy Beshara,director,wikidata
+Q12190604,Q12238850,Magdy El Hawary,Magdy El Hawary,director,wikidata
+Q12190644,Q3606985,Ahmed Atef,Ahmed Atef,director,wikidata
+Q12190782,Q4118661,Samir Seif,Samir Seif,director,wikidata
+Q12190802,Q125495240,عصام الشماع,عصام الشماع,director,wikidata
+Q12190831,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q12190896,Q106594498,Sameh Abdulaziz,Sameh Abdulaziz,director,wikidata
+Q12190912,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q12190934,Q27994978,Hamed Said,Hamed Said,director,wikidata
+Q12191019,Q12178582,Ahmed El-Sabawy,Ahmed El Sabawy,director,wikidata
+Q12191071,Q114777400,Ahmad El-Badri,Ahmad El Badri,director,wikidata
+Q12191146,Q110082132,Mohamed Salem,Mohamed Salem,director,wikidata
+Q12191379,Q12179034,Ahmed Fouad,Ahmed Fouad,director,wikidata
+Q12191424,Q5709857,Helmy Halim,Helmy Halim,director,wikidata
+Q12191427,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12191607,Q16297653,طارق النهري,طارق النهري,director,wikidata
+Q12191620,Q12228129,Ali Abdel-Khalek,Ali Abdel Khalek,director,wikidata
+Q12191739,Q6818154,Ali Badrakhan,Ali Badrakhan,director,wikidata
+Q12191852,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q12191935,Q3015842,Daoud Abdel Sayed,Daoud Abdel Sayed,director,wikidata
+Q12191939,Q12228129,Ali Abdel-Khalek,Ali Abdel Khalek,director,wikidata
+Q12192009,Q7494940,Sherif Arafa,Sherif Arafa,director,wikidata
+Q12192014,Q28923595,Omar Abdel Aziz,Omar Abdel Aziz,director,wikidata
+Q12192036,Q12250381,Wael Ehsan,Wael Ehsan,director,wikidata
+Q12192077,Q12250381,Wael Ehsan,Wael Ehsan,director,wikidata
+Q12192098,Q12251660,Yehia El Alami,Yehia El Alami,director,wikidata
+Q12192170,Q12181806,Ibrahim Emara,Ibrahim Emara,director,wikidata
+Q12192256,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12192285,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q12192301,Q13142066,Kamal Attia,Kamal Attia,director,wikidata
+Q12192387,Q28923595,Omar Abdel Aziz,Omar Abdel Aziz,director,wikidata
+Q12192390,Q2866572,Ashraf Fahmy,Ashraf Fahmy,director,wikidata
+Q12192486,Q12240707,Mohamed Abdelaziz,Mohamed Abdelaziz,director,wikidata
+Q12192569,Q106826847,Sherif Yehia,Sherif Yehia,director,wikidata
+Q12192591,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q12192680,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q12192698,Q6799478,Said Marzouk,Said Marzouk,director,wikidata
+Q12192704,Q4884383,Mahmoud Zulfikar,Mahmoud Zulfikar,director,wikidata
+Q12192707,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12192709,Q6799478,Said Marzouk,Said Marzouk,director,wikidata
+Q12192796,Q22688820,Othman Abu Laban,Othman Abu Laban,director,wikidata
+Q12193164,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q12193178,Q114116648,Mohammed Hamdi,Mohammed Hamdi,director,wikidata
+Q12193260,Q5073156,Sandra Nashaat,Sandra Nashaat,director,wikidata
+Q12193322,Q118968790,إسماعيل القاضي,اسماعيل القاضي,director,wikidata
+Q12193376,Q13142066,Kamal Attia,Kamal Attia,director,wikidata
+Q12193377,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12193711,Q3743671,Kamal El Sheikh,Kamal El Sheikh,director,wikidata
+Q12193766,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q12193857,Q7494940,Sherif Arafa,Sherif Arafa,director,wikidata
+Q12194124,Q12179142,Ahmed Yehia,Ahmed Yehia,director,wikidata
+Q12194132,Q4118661,Samir Seif,Samir Seif,director,wikidata
+Q12194238,Q7494940,Sherif Arafa,Sherif Arafa,director,wikidata
+Q12194316,Q4165393,Hussein Kamal,Hussein Kamal,director,wikidata
+Q12194369,Q114558214,Nagdi Hafez,Nagdi Hafez,director,wikidata
+Q12194378,Q582886,Ahmed Badrakhan,Ahmed Badrakhan,director,wikidata
+Q12194490,Q2869336,Atef Salem,Atef Salem,director,wikidata
+Q12194493,Q4118661,Samir Seif,Samir Seif,director,wikidata
+Q12194497,Q12228129,Ali Abdel-Khalek,Ali Abdel Khalek,director,wikidata
+Q12194552,Q7494940,Sherif Arafa,Sherif Arafa,director,wikidata
+Q12194594,Q106871732,حسن رمزي,حسن رمزي,director,wikidata
+Q12194607,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12194661,Q2868807,Atef El Tayeb,Atef El Tayeb,director,wikidata
+Q12194773,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12194786,Q12247381,Nader Galal,Nader Galal,director,wikidata
+Q12194818,Q12238850,Magdy El Hawary,Magdy El Hawary,director,wikidata
+Q12194873,Q3469510,Salah Abu Seif,Salah Abu Seif,director,wikidata
+Q12194917,Q113495469,Mohamed Yassin,Mohamed Yassin,director,wikidata
+Q12195100,Q109299825,Abdulrahman Sheriff,Abdulrahman Sheriff,director,wikidata
+Q12195101,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12195103,Q2866572,Ashraf Fahmy,Ashraf Fahmy,director,wikidata
+Q12195107,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12195108,Q3380886,Ezz El Dine Zulficar,Ezz El Dine Zulficar,director,wikidata
+Q12195113,Q12247381,Nader Galal,Nader Galal,director,wikidata
+Q12195134,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q12195162,Q12240707,Mohamed Abdelaziz,Mohamed Abdelaziz,director,wikidata
+Q12195188,Q12240707,Mohamed Abdelaziz,Mohamed Abdelaziz,director,wikidata
+Q12195461,Q3743671,Kamal El Sheikh,Kamal El Sheikh,director,wikidata
+Q12195497,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12195567,Q12227843,Ali Idrees,Ali Idrees,director,wikidata
+Q12195809,Q6823836,Osama Fawzi,Osama Fawzi,director,wikidata
+Q12196060,Q12239973,Mohammed El Naggar,Mohammed El Naggar,director,wikidata
+Q12196079,Q12179120,Ahmed Mahdy,Ahmed Mahdy,director,wikidata
+Q12196079,Q22928549,Ahmed Mahdi,Ahmed Mahdi,director,wikidata
+Q12197625,Q12247381,Nader Galal,Nader Galal,director,wikidata
+Q12197734,Q117883759,Ahmad Ala El-Dib,Ahmad Ala El Dib,director,wikidata
+Q12197762,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12197853,Q12218751,Sherif Mandour,Sherif Mandour,director,wikidata
+Q12198613,Q12247381,Nader Galal,Nader Galal,director,wikidata
+Q12199086,Q12228090,Ali Ragab,Ali Ragab,director,wikidata
+Q12199187,Q12247381,Nader Galal,Nader Galal,director,wikidata
+Q12199250,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12199253,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12199256,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q12199261,Q3318647,Mohamed Khan,Mohamed Khan,director,wikidata
+Q12199283,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q12199291,Q12239544,Mehammad Amin,Mehammad Amin,director,wikidata
+Q12199328,Q12220704,Tarek Elebiary,Tarek Elebiary,director,wikidata
+Q12199836,Q12213023,Ramy Imam,Ramy Imam,director,wikidata
+Q12199935,Q12179146,Ahmed Yousry,Ahmed Yousry,director,wikidata
+Q12200244,Q12179022,Ahmed Awad,Ahmed Awad,director,wikidata
+Q12200327,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12200360,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q12200730,Q3469510,Salah Abu Seif,Salah Abu Seif,director,wikidata
+Q12200731,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12201213,Q60578132,Egyptian director,Egyptian director,director,wikidata
+Q12201815,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12202212,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12202447,Q12251660,Yehia El Alami,Yehia El Alami,director,wikidata
+Q12202809,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q12203186,Q22684175,أحمد غانم,احمد غانم,director,wikidata
+Q12203395,Q2869336,Atef Salem,Atef Salem,director,wikidata
+Q12203413,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q12203576,Q106594498,Sameh Abdulaziz,Sameh Abdulaziz,director,wikidata
+Q12203578,Q4120359,Tarek Alarian,Tarek Alarian,director,wikidata
+Q12203653,Q22928635,Khaled Marei,Khaled Marei,director,wikidata
+Q12204008,Q6799396,Said Hamed,Said Hamed,director,wikidata
+Q12204170,Q115301471,Mazen El Gabali,Mazen El Gabali,director,wikidata
+Q12205059,Q12227843,Ali Idrees,Ali Idrees,director,wikidata
+Q12205409,Q12247381,Nader Galal,Nader Galal,director,wikidata
+Q12205488,Q10959821,Mahmoud Ismail,Mahmoud Ismail,director,wikidata
+Q12205588,Q12228554,Amr Arafa,Amr Arafa,director,wikidata
+Q12205589,Q2869336,Atef Salem,Atef Salem,director,wikidata
+Q12206213,Q6823836,Osama Fawzi,Osama Fawzi,director,wikidata
+Q12206281,Q6799478,Said Marzouk,Said Marzouk,director,wikidata
+Q12206429,Q3195985,Khaled Youssef,Khaled Youssef,director,wikidata
+Q12206455,Q2055735,Ahmed Samir Farag,Ahmed Samir Farag,director,wikidata
+Q12206459,Q114116648,Mohammed Hamdi,Mohammed Hamdi,director,wikidata
+Q12206523,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q12206786,Q100258703,Khorm Farid,Khorm Farid,director,wikidata
+Q12206834,Q4165393,Hussein Kamal,Hussein Kamal,director,wikidata
+Q12206934,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12206987,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q12206991,Q11023553,Helmy Rafla,Helmy Rafla,director,wikidata
+Q12206992,Q43032620,Khaled El Hagar,Khaled El Hagar,director,wikidata
+Q12206995,Q4884383,Mahmoud Zulfikar,Mahmoud Zulfikar,director,wikidata
+Q12206999,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12207001,Q12240881,Mohammed Fadel,Mohammed Fadel,director,wikidata
+Q12207002,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12207008,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12207036,Q117860796,Ehab Rady,Ehab Rady,director,wikidata
+Q12207055,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12207115,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12207117,Q4165393,Hussein Kamal,Hussein Kamal,director,wikidata
+Q12207121,Q114777400,Ahmad El-Badri,Ahmad El Badri,director,wikidata
+Q12207135,Q2866572,Ashraf Fahmy,Ashraf Fahmy,director,wikidata
+Q12207137,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12207217,Q106594498,Sameh Abdulaziz,Sameh Abdulaziz,director,wikidata
+Q12207246,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12207302,Q12181806,Ibrahim Emara,Ibrahim Emara,director,wikidata
+Q12207419,Q12178949,Ahmed Saleh,Ahmed Saleh,director,wikidata
+Q12207438,Q3195946,Khairy Beshara,Khairy Beshara,director,wikidata
+Q12207649,Q12227843,Ali Idrees,Ali Idrees,director,wikidata
+Q12207906,Q12247381,Nader Galal,Nader Galal,director,wikidata
+Q12207941,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12208332,Q117810842,Ismail Farouk,Ismail Farouk,director,wikidata
+Q12208421,Q12179146,Ahmed Yousry,Ahmed Yousry,director,wikidata
+Q12208424,Q115079424,Mahmoud Kamel,Mahmoud Kamel,director,wikidata
+Q12208498,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12208499,Q5709857,Helmy Halim,Helmy Halim,director,wikidata
+Q12208515,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12208563,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q12208608,Q12250381,Wael Ehsan,Wael Ehsan,director,wikidata
+Q12208609,Q12228554,Amr Arafa,Amr Arafa,director,wikidata
+Q12208666,Q6799396,Said Hamed,Said Hamed,director,wikidata
+Q12208984,Q12240707,Mohamed Abdelaziz,Mohamed Abdelaziz,director,wikidata
+Q12209107,Q12178530,Ahmed El Gendy,Ahmed El Gendy,director,wikidata
+Q12209734,Q3743671,Kamal El Sheikh,Kamal El Sheikh,director,wikidata
+Q12209804,Q3195985,Khaled Youssef,Khaled Youssef,director,wikidata
+Q12209819,Q106871732,حسن رمزي,حسن رمزي,director,wikidata
+Q12209832,Q12179122,Ahmed Nader Galal,Ahmed Nader Galal,director,wikidata
+Q12209864,Q12228090,Ali Ragab,Ali Ragab,director,wikidata
+Q12210168,Q79351816,Mohamed Abou-Seif,Mohamed Abou Seif,director,wikidata
+Q12210384,Q3318647,Mohamed Khan,Mohamed Khan,director,wikidata
+Q12210646,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q12210697,Q28923615,Magdy Ahmed Ali,Magdy Ahmed Ali,director,wikidata
+Q12210698,Q17276552,Medhat El Sebaay,Medhat El Sebaay,director,wikidata
+Q12210732,Q12240707,Mohamed Abdelaziz,Mohamed Abdelaziz,director,wikidata
+Q12210733,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12210756,Q12238850,Magdy El Hawary,Magdy El Hawary,director,wikidata
+Q12210787,Q16124153,Ayman Makram,Ayman Makram,director,wikidata
+Q12210859,Q12247381,Nader Galal,Nader Galal,director,wikidata
+Q12210996,Q3195985,Khaled Youssef,Khaled Youssef,director,wikidata
+Q12211087,Q4118661,Samir Seif,Samir Seif,director,wikidata
+Q12211383,Q11037223,Inas El Dighade,Inas El Dighade,director,wikidata
+Q12211548,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q12211836,Q114777400,Ahmad El-Badri,Ahmad El Badri,director,wikidata
+Q12211887,Q6893171,Mohammed Karim,Mohammed Karim,director,wikidata
+Q12211890,Q113495469,Mohamed Yassin,Mohamed Yassin,director,wikidata
+Q12211893,Q2868807,Atef El Tayeb,Atef El Tayeb,director,wikidata
+Q12211941,Q4165393,Hussein Kamal,Hussein Kamal,director,wikidata
+Q12212498,Q4118661,Samir Seif,Samir Seif,director,wikidata
+Q12212866,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q12213024,Q20396385,Sami Rafi,Sami Rafi,director,wikidata
+Q12213149,Q12247381,Nader Galal,Nader Galal,director,wikidata
+Q12213179,Q1615021,Mahmoud Abdel Aziz,Mahmoud Abdel Aziz,director,wikidata
+Q12213182,Q4165417,Youssef Wahbi,Youssef Wahbi,director,wikidata
+Q12213207,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12213216,Q12179142,Ahmed Yehia,Ahmed Yehia,director,wikidata
+Q12213219,Q16128446,Youssef Maalouf,Youssef Maalouf,director,wikidata
+Q12213220,Q12239973,Mohammed El Naggar,Mohammed El Naggar,director,wikidata
+Q12213226,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q12213228,Q12179142,Ahmed Yehia,Ahmed Yehia,director,wikidata
+Q12213265,Q3380886,Ezz El Dine Zulficar,Ezz El Dine Zulficar,director,wikidata
+Q12213315,Q12247381,Nader Galal,Nader Galal,director,wikidata
+Q12213320,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12213381,Q6799396,Said Hamed,Said Hamed,director,wikidata
+Q12213666,Q12228090,Ali Ragab,Ali Ragab,director,wikidata
+Q12213715,Q12250381,Wael Ehsan,Wael Ehsan,director,wikidata
+Q12213971,Q3469510,Salah Abu Seif,Salah Abu Seif,director,wikidata
+Q12214410,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12214518,Q12250381,Wael Ehsan,Wael Ehsan,director,wikidata
+Q12214547,Q6821893,Ahmed Galal,Ahmed Galal,director,wikidata
+Q12214617,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12214656,Q12228554,Amr Arafa,Amr Arafa,director,wikidata
+Q12214779,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12214829,Q123502151,Mounir Rady,Mounir Rady,director,wikidata
+Q12215052,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12215055,Q12250381,Wael Ehsan,Wael Ehsan,director,wikidata
+Q12215181,Q100258703,Khorm Farid,Khorm Farid,director,wikidata
+Q12215380,Q7494954,Sherif Sabri,Sherif Sabri,director,wikidata
+Q12215390,Q28529605,Peter Mimi,Peter Mimi,director,wikidata
+Q12215517,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12215641,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q12216182,Q115301471,Mazen El Gabali,Mazen El Gabali,director,wikidata
+Q12216223,Q4165417,Youssef Wahbi,Youssef Wahbi,director,wikidata
+Q12216293,Q11155705,Elsayyed Bedeer,Elsayyed Bedeer,director,wikidata
+Q12216333,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12216358,Q12247381,Nader Galal,Nader Galal,director,wikidata
+Q12216823,Q111078730,شريف شعبان,شريف شعبان,director,wikidata
+Q12216857,Q12228554,Amr Arafa,Amr Arafa,director,wikidata
+Q12216901,Q12243777,Moataz El Touni,Moataz El Touni,director,wikidata
+Q12216977,Q27909581,Kamla Abou Zekry,Kamla Abou Zekry,director,wikidata
+Q12217111,Q108613182,Hani Khalifa,Hani Khalifa,director,wikidata
+Q12217184,Q2868807,Atef El Tayeb,Atef El Tayeb,director,wikidata
+Q12217381,Q4118661,Samir Seif,Samir Seif,director,wikidata
+Q12217540,Q582886,Ahmed Badrakhan,Ahmed Badrakhan,director,wikidata
+Q12217949,Q12178530,Ahmed El Gendy,Ahmed El Gendy,director,wikidata
+Q12218005,Q12228129,Ali Abdel-Khalek,Ali Abdel Khalek,director,wikidata
+Q12218018,Q4695780,Ahmad Diyaeldin,Ahmad Diyaeldin,director,wikidata
+Q12218056,Q3380886,Ezz El Dine Zulficar,Ezz El Dine Zulficar,director,wikidata
+Q12218159,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12218161,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12218162,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q12218166,Q3380886,Ezz El Dine Zulficar,Ezz El Dine Zulficar,director,wikidata
+Q122182006,Q122167082,Shadi Ali,Shadi Ali,director,wikidata
+Q12218228,Q110710929,Hussein Emara,Hussein Emara,director,wikidata
+Q12218249,Q59050177,Adel Awad,Adel Awad,director,wikidata
+Q12218250,Q111379117,سعيد محمد مرزوق,سعيد محمد مرزوق,director,wikidata
+Q12218252,Q12251660,Yehia El Alami,Yehia El Alami,director,wikidata
+Q12218253,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q12218834,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12218959,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12218975,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q12218976,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q12219091,Q4118661,Samir Seif,Samir Seif,director,wikidata
+Q12219190,Q12236229,Kamal Selim,Kamal Selim,director,wikidata
+Q12219222,Q4118661,Samir Seif,Samir Seif,director,wikidata
+Q12219246,Q6799396,Said Hamed,Said Hamed,director,wikidata
+Q12219299,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12219301,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q12219377,Q105820739,Samir El Ghoseini,Samir El Ghoseini,director,wikidata
+Q12219425,Q16124153,Ayman Makram,Ayman Makram,director,wikidata
+Q12219462,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12219477,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q12219483,Q6799396,Said Hamed,Said Hamed,director,wikidata
+Q12219487,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q12219714,Q12239973,Mohammed El Naggar,Mohammed El Naggar,director,wikidata
+Q12219948,Q2869336,Atef Salem,Atef Salem,director,wikidata
+Q12219959,Q106594498,Sameh Abdulaziz,Sameh Abdulaziz,director,wikidata
+Q12219985,Q12239973,Mohammed El Naggar,Mohammed El Naggar,director,wikidata
+Q12219987,Q6799396,Said Hamed,Said Hamed,director,wikidata
+Q12219990,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q122200310,Q110710929,Hussein Emara,Hussein Emara,director,wikidata
+Q12220361,Q11023553,Helmy Rafla,Helmy Rafla,director,wikidata
+Q12220514,Q2868807,Atef El Tayeb,Atef El Tayeb,director,wikidata
+Q12221585,Q6799396,Said Hamed,Said Hamed,director,wikidata
+Q12221980,Q12178530,Ahmed El Gendy,Ahmed El Gendy,director,wikidata
+Q12222009,Q7494940,Sherif Arafa,Sherif Arafa,director,wikidata
+Q12222029,Q12228129,Ali Abdel-Khalek,Ali Abdel Khalek,director,wikidata
+Q12222050,Q12250381,Wael Ehsan,Wael Ehsan,director,wikidata
+Q12222064,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12222132,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q12222401,Q12179122,Ahmed Nader Galal,Ahmed Nader Galal,director,wikidata
+Q122228824,Q12227843,Ali Idrees,Ali Idrees,director,wikidata
+Q12224223,Q117810842,Ismail Farouk,Ismail Farouk,director,wikidata
+Q12224260,Q7494940,Sherif Arafa,Sherif Arafa,director,wikidata
+Q12224268,Q13142066,Kamal Attia,Kamal Attia,director,wikidata
+Q12224275,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q12224398,Q117860450,Tarek Abd Elmoaty,Tarek Abd Elmoaty,director,wikidata
+Q12224532,Q4884383,Mahmoud Zulfikar,Mahmoud Zulfikar,director,wikidata
+Q12224763,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q12224778,Q12227843,Ali Idrees,Ali Idrees,director,wikidata
+Q12224852,Q115079424,Mahmoud Kamel,Mahmoud Kamel,director,wikidata
+Q12227154,Q113495469,Mohamed Yassin,Mohamed Yassin,director,wikidata
+Q12227186,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12227297,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12227336,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q12227398,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q12227400,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q12227531,Q106518466,El-Sayed Ziada,El Sayed Ziada,director,wikidata
+Q12227581,Q130425486,Ihab Lamey,Ihab Lamey,director,wikidata
+Q12227623,Q6771605,Raʼfat Elmihi,Raʼfat Elmihi,director,wikidata
+Q12227757,Q131436430,Yasser Zaied,Yasser Zaied,director,wikidata
+Q12227798,Q12240707,Mohamed Abdelaziz,Mohamed Abdelaziz,director,wikidata
+Q12227806,Q16119094,Muhammad Bakir,Muhammad Bakir,director,wikidata
+Q12227808,Q6799396,Said Hamed,Said Hamed,director,wikidata
+Q12228102,Q12239973,Mohammed El Naggar,Mohammed El Naggar,director,wikidata
+Q12228344,Q3606985,Ahmed Atef,Ahmed Atef,director,wikidata
+Q12228488,Q100258703,Khorm Farid,Khorm Farid,director,wikidata
+Q12228489,Q20422996,Mohamed Samy,Mohamed Samy,director,wikidata
+Q12228490,Q114777400,Ahmad El-Badri,Ahmad El Badri,director,wikidata
+Q12228574,Q22688820,Othman Abu Laban,Othman Abu Laban,director,wikidata
+Q12228632,Q27909581,Kamla Abou Zekry,Kamla Abou Zekry,director,wikidata
+Q12228668,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q12228670,Q12178582,Ahmed El-Sabawy,Ahmed El Sabawy,director,wikidata
+Q12228681,Q12250381,Wael Ehsan,Wael Ehsan,director,wikidata
+Q12228762,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12228786,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12228786,Q6821893,Ahmed Galal,Ahmed Galal,director,wikidata
+Q12228791,Q6799396,Said Hamed,Said Hamed,director,wikidata
+Q12228814,Q12239973,Mohammed El Naggar,Mohammed El Naggar,director,wikidata
+Q12228852,Q12238850,Magdy El Hawary,Magdy El Hawary,director,wikidata
+Q12229194,Q27907861,Ibrahim El-Mougy,Ibrahim El Mougy,director,wikidata
+Q12229197,Q3380886,Ezz El Dine Zulficar,Ezz El Dine Zulficar,director,wikidata
+Q12229201,Q6771605,Raʼfat Elmihi,Raʼfat Elmihi,director,wikidata
+Q12229401,Q12240707,Mohamed Abdelaziz,Mohamed Abdelaziz,director,wikidata
+Q12229412,Q111379117,سعيد محمد مرزوق,سعيد محمد مرزوق,director,wikidata
+Q12229413,Q12213023,Ramy Imam,Ramy Imam,director,wikidata
+Q12229501,Q117860796,Ehab Rady,Ehab Rady,director,wikidata
+Q12229519,Q42331352,Ahmed Kamel Morsi,Ahmed Kamel Morsi,director,wikidata
+Q12229520,Q3743671,Kamal El Sheikh,Kamal El Sheikh,director,wikidata
+Q12229529,Q4118661,Samir Seif,Samir Seif,director,wikidata
+Q12229607,Q11155705,Elsayyed Bedeer,Elsayyed Bedeer,director,wikidata
+Q12229609,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12229628,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12230028,Q6832033,Ibrahim Lama,Ibrahim Lama,director,wikidata
+Q12230126,Q12179122,Ahmed Nader Galal,Ahmed Nader Galal,director,wikidata
+Q12230278,Q12247381,Nader Galal,Nader Galal,director,wikidata
+Q12230282,Q117860796,Ehab Rady,Ehab Rady,director,wikidata
+Q12230300,Q22688820,Othman Abu Laban,Othman Abu Laban,director,wikidata
+Q12230343,Q11023553,Helmy Rafla,Helmy Rafla,director,wikidata
+Q12230352,Q3469510,Salah Abu Seif,Salah Abu Seif,director,wikidata
+Q12230606,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q12230613,Q111078730,شريف شعبان,شريف شعبان,director,wikidata
+Q12230945,Q17276552,Medhat El Sebaay,Medhat El Sebaay,director,wikidata
+Q12230968,Q17276552,Medhat El Sebaay,Medhat El Sebaay,director,wikidata
+Q12231462,Q12240707,Mohamed Abdelaziz,Mohamed Abdelaziz,director,wikidata
+Q12231478,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12231479,Q3318647,Mohamed Khan,Mohamed Khan,director,wikidata
+Q12231490,Q12179122,Ahmed Nader Galal,Ahmed Nader Galal,director,wikidata
+Q12231744,Q12239544,Mehammad Amin,Mehammad Amin,director,wikidata
+Q12231750,Q123502151,Mounir Rady,Mounir Rady,director,wikidata
+Q12231938,Q12240707,Mohamed Abdelaziz,Mohamed Abdelaziz,director,wikidata
+Q12232145,Q43032620,Khaled El Hagar,Khaled El Hagar,director,wikidata
+Q12232953,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12233357,Q2868807,Atef El Tayeb,Atef El Tayeb,director,wikidata
+Q12233358,Q12239973,Mohammed El Naggar,Mohammed El Naggar,director,wikidata
+Q12233366,Q3361991,Anwar Wagdi,Anwar Wagdi,director,wikidata
+Q12233368,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12233490,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12233492,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12233713,Q13142066,Kamal Attia,Kamal Attia,director,wikidata
+Q12234158,Q3195946,Khairy Beshara,Khairy Beshara,director,wikidata
+Q12234329,Q12223059,عبد العزيز حشاد,عبد العزيز حشاد,director,wikidata
+Q12234376,Q130425486,Ihab Lamey,Ihab Lamey,director,wikidata
+Q12234413,Q106594498,Sameh Abdulaziz,Sameh Abdulaziz,director,wikidata
+Q12234549,Q12179022,Ahmed Awad,Ahmed Awad,director,wikidata
+Q12234568,Q2868807,Atef El Tayeb,Atef El Tayeb,director,wikidata
+Q12234636,Q12179142,Ahmed Yehia,Ahmed Yehia,director,wikidata
+Q12234641,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q12234785,Q12228090,Ali Ragab,Ali Ragab,director,wikidata
+Q12234953,Q106268546,Amir Ramses,Amir Ramses,director,wikidata
+Q12234981,Q3195985,Khaled Youssef,Khaled Youssef,director,wikidata
+Q12235743,Q4695780,Ahmad Diyaeldin,Ahmad Diyaeldin,director,wikidata
+Q12235750,Q110868260,سيد سيف,سيد سيف,director,wikidata
+Q12235760,Q12213023,Ramy Imam,Ramy Imam,director,wikidata
+Q12235764,Q6853886,محمد سعيد,محمد سعيد,director,wikidata
+Q12235765,Q12227843,Ali Idrees,Ali Idrees,director,wikidata
+Q12235812,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q12235815,Q3195985,Khaled Youssef,Khaled Youssef,director,wikidata
+Q12235819,Q4695780,Ahmad Diyaeldin,Ahmad Diyaeldin,director,wikidata
+Q12236428,Q100258658,Ahmad Samir Farag,Ahmad Samir Farag,director,wikidata
+Q12236507,Q12240881,Mohammed Fadel,Mohammed Fadel,director,wikidata
+Q12236845,Q12178530,Ahmed El Gendy,Ahmed El Gendy,director,wikidata
+Q12236861,Q11023553,Helmy Rafla,Helmy Rafla,director,wikidata
+Q12236894,Q12230673,Fritz Kramp,Fritz Kramp,director,wikidata
+Q12237169,Q11037223,Inas El Dighade,Inas El Dighade,director,wikidata
+Q12237175,Q12181806,Ibrahim Emara,Ibrahim Emara,director,wikidata
+Q12237176,Q582886,Ahmed Badrakhan,Ahmed Badrakhan,director,wikidata
+Q12237216,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12237264,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12237398,Q4884383,Mahmoud Zulfikar,Mahmoud Zulfikar,director,wikidata
+Q12237455,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12237532,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12237605,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q12237727,Q11023553,Helmy Rafla,Helmy Rafla,director,wikidata
+Q12237735,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12237848,Q12236229,Kamal Selim,Kamal Selim,director,wikidata
+Q12237851,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12237854,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12237855,Q12240707,Mohamed Abdelaziz,Mohamed Abdelaziz,director,wikidata
+Q12237858,Q2868807,Atef El Tayeb,Atef El Tayeb,director,wikidata
+Q12237859,Q12239544,Mehammad Amin,Mehammad Amin,director,wikidata
+Q12237864,Q3195946,Khairy Beshara,Khairy Beshara,director,wikidata
+Q12237882,Q5442273,Togo Mizrahi,Togo Mizrahi,director,wikidata
+Q12237931,Q3422984,Redwan al-Kashif,Redwan al Kashif,director,wikidata
+Q12238070,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12238074,Q11037223,Inas El Dighade,Inas El Dighade,director,wikidata
+Q12238289,Q7494940,Sherif Arafa,Sherif Arafa,director,wikidata
+Q12238316,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12238349,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12238550,Q5073156,Sandra Nashaat,Sandra Nashaat,director,wikidata
+Q12238557,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q12239152,Q11037223,Inas El Dighade,Inas El Dighade,director,wikidata
+Q12239279,Q113495469,Mohamed Yassin,Mohamed Yassin,director,wikidata
+Q12239286,Q6698538,Muhammed Hamdi Yazır,Muhammed Hamdi Yazır,director,wikidata
+Q12241664,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q12241718,Q12181806,Ibrahim Emara,Ibrahim Emara,director,wikidata
+Q12241931,Q11037223,Inas El Dighade,Inas El Dighade,director,wikidata
+Q12241952,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q12242061,Q12227843,Ali Idrees,Ali Idrees,director,wikidata
+Q12242586,Q117848484,Khorm Farid,Khorm Farid,director,wikidata
+Q12242588,Q3318647,Mohamed Khan,Mohamed Khan,director,wikidata
+Q12242871,Q4118661,Samir Seif,Samir Seif,director,wikidata
+Q12242874,Q5073156,Sandra Nashaat,Sandra Nashaat,director,wikidata
+Q12243233,Q3318647,Mohamed Khan,Mohamed Khan,director,wikidata
+Q12243516,Q117848477,Kareem El-Adl,Kareem El Adl,director,wikidata
+Q12243580,Q12219484,صاحب حداد,صاحب حداد,director,wikidata
+Q12243582,Q12250381,Wael Ehsan,Wael Ehsan,director,wikidata
+Q12243657,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12243704,Q4118661,Samir Seif,Samir Seif,director,wikidata
+Q12243774,Q11023553,Helmy Rafla,Helmy Rafla,director,wikidata
+Q12244213,Q10999153,Fouad El Jazairly,Fouad El Jazairly,director,wikidata
+Q12244262,Q12218751,Sherif Mandour,Sherif Mandour,director,wikidata
+Q12244263,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12244395,Q16128446,Youssef Maalouf,Youssef Maalouf,director,wikidata
+Q12244402,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q12244873,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12244891,Q5073156,Sandra Nashaat,Sandra Nashaat,director,wikidata
+Q12244983,Q27909581,Kamla Abou Zekry,Kamla Abou Zekry,director,wikidata
+Q12245112,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12245262,Q110082132,Mohamed Salem,Mohamed Salem,director,wikidata
+Q12246049,Q12247381,Nader Galal,Nader Galal,director,wikidata
+Q12246092,Q3015842,Daoud Abdel Sayed,Daoud Abdel Sayed,director,wikidata
+Q12246377,Q4165393,Hussein Kamal,Hussein Kamal,director,wikidata
+Q12246623,Q12239973,Mohammed El Naggar,Mohammed El Naggar,director,wikidata
+Q12246635,Q3743671,Kamal El Sheikh,Kamal El Sheikh,director,wikidata
+Q12246848,Q115079424,Mahmoud Kamel,Mahmoud Kamel,director,wikidata
+Q12247631,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q12247632,Q582886,Ahmed Badrakhan,Ahmed Badrakhan,director,wikidata
+Q12247670,Q1442859,Frank Agrama,Frank Agrama,director,wikidata
+Q12248136,Q12181806,Ibrahim Emara,Ibrahim Emara,director,wikidata
+Q12248138,Q4165393,Hussein Kamal,Hussein Kamal,director,wikidata
+Q12248355,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q12248460,Q3318647,Mohamed Khan,Mohamed Khan,director,wikidata
+Q12248468,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q12248738,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12248902,Q114777400,Ahmad El-Badri,Ahmad El Badri,director,wikidata
+Q12248902,Q117860892,Umar Gabr,Umar Gabr,director,wikidata
+Q12248950,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q12249057,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12249141,Q5442273,Togo Mizrahi,Togo Mizrahi,director,wikidata
+Q12249604,Q117859262,Fakher Eddien Negieda,Fakher Eddien Negieda,director,wikidata
+Q12249669,Q12247381,Nader Galal,Nader Galal,director,wikidata
+Q12249890,Q16127623,Hussein Helmy El Mohandes,Hussein Helmy El Mohandes,director,wikidata
+Q12249891,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12249923,Q114028149,Erdal Murat Aktaş,Erdal Murat Aktaş,director,wikidata
+Q12250071,Q6799396,Said Hamed,Said Hamed,director,wikidata
+Q12250170,Q12218751,Sherif Mandour,Sherif Mandour,director,wikidata
+Q12250175,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12250245,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12250425,Q22928578,Hadi El Bagoury,Hadi El Bagoury,director,wikidata
+Q12250426,Q27909581,Kamla Abou Zekry,Kamla Abou Zekry,director,wikidata
+Q12250430,Q12179122,Ahmed Nader Galal,Ahmed Nader Galal,director,wikidata
+Q12250485,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12250832,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12250840,Q312611,Youssef Chahine,Youssef Chahine,director,wikidata
+Q12250857,Q6853848,Mohamed Rady,Mohamed Rady,director,wikidata
+Q12250873,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12250901,Q106268546,Amir Ramses,Amir Ramses,director,wikidata
+Q12251050,Q12250381,Wael Ehsan,Wael Ehsan,director,wikidata
+Q12251100,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q12251197,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q12251203,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12251204,Q12247381,Nader Galal,Nader Galal,director,wikidata
+Q12251213,Q117810842,Ismail Farouk,Ismail Farouk,director,wikidata
+Q12251233,Q117848477,Kareem El-Adl,Kareem El Adl,director,wikidata
+Q12251357,Q3195985,Khaled Youssef,Khaled Youssef,director,wikidata
+Q12251453,Q6799396,Said Hamed,Said Hamed,director,wikidata
+Q12251465,Q28923615,Magdy Ahmed Ali,Magdy Ahmed Ali,director,wikidata
+Q12252192,Q12228129,Ali Abdel-Khalek,Ali Abdel Khalek,director,wikidata
+Q12252197,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q12252202,Q6893171,Mohammed Karim,Mohammed Karim,director,wikidata
+Q12252211,Q2869336,Atef Salem,Atef Salem,director,wikidata
+Q12252228,Q3516313,Tewfik Saleh,Tewfik Saleh,director,wikidata
+Q122584270,Q12244361,Moawad Ismail,Moawad Ismail,director,wikidata
+Q122740863,Q122834853,Omar Hilal,Omar Hilal,director,wikidata
+Q122740872,Q109773385,Asmae El Moudir,Asmae El Moudir,director,wikidata
+Q122864261,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q122961715,Q122961785,Mira Shaib,Mira Shaib,director,wikidata
+Q123051188,Q63122853,Samir Habchi,Samir Habchi,director,wikidata
+Q123054501,Q123058992,Tamer El Mahdi,Tamer El Mahdi,director,wikidata
+Q123384431,Q12251552,Yassin Ismail Yassin,Yassin Ismail Yassin,director,wikidata
+Q123399917,Q12178582,Ahmed El-Sabawy,Ahmed El Sabawy,director,wikidata
+Q123432726,Q102256542,Mohammed Marzouq,Mohammed Marzouq,director,wikidata
+Q123515989,Q117860796,Ehab Rady,Ehab Rady,director,wikidata
+Q123516141,Q28923595,Omar Abdel Aziz,Omar Abdel Aziz,director,wikidata
+Q123524625,Q120721078,Yasser Samy,Yasser Samy,director,wikidata
+Q123527637,Q13142066,Kamal Attia,Kamal Attia,director,wikidata
+Q123592487,Q63121540,Neveen Shalaby,Neveen Shalaby,director,wikidata
+Q123689953,Q123748954,Osama Omar,Osama Omar,director,wikidata
+Q123689979,Q11018819,Amr Salama,Amr Salama,director,wikidata
+Q123758605,Q12213023,Ramy Imam,Ramy Imam,director,wikidata
+Q123758829,Q123748954,Osama Omar,Osama Omar,director,wikidata
+Q123965406,Q122167082,Shadi Ali,Shadi Ali,director,wikidata
+Q123998425,Q3195985,Khaled Youssef,Khaled Youssef,director,wikidata
+Q123998472,Q12178949,Ahmed Saleh,Ahmed Saleh,director,wikidata
+Q124005545,Q12250381,Wael Ehsan,Wael Ehsan,director,wikidata
+Q124024849,Q19938246,Ayten Amin,Ayten Amin,director,wikidata
+Q124304424,Q2869336,Atef Salem,Atef Salem,director,wikidata
+Q124357761,Q106594498,Sameh Abdulaziz,Sameh Abdulaziz,director,wikidata
+Q124358218,Q106594498,Sameh Abdulaziz,Sameh Abdulaziz,director,wikidata
+Q124554216,Q108613182,Hani Khalifa,Hani Khalifa,director,wikidata
+Q124555208,Q106947000,أمير رمسيس,امير رمسيس,director,wikidata
+Q124558716,Q12244361,Moawad Ismail,Moawad Ismail,director,wikidata
+Q124559110,Q122167082,Shadi Ali,Shadi Ali,director,wikidata
+Q124561478,Q12179146,Ahmed Yousry,Ahmed Yousry,director,wikidata
+Q124619827,Q124639215,Nagui Riyad,Nagui Riyad,director,wikidata
+Q124619827,Q124639555,Medhaht Bakeer,Medhaht Bakeer,director,wikidata
+Q124619827,Q60571967,ممدوح شكري,ممدوح شكري,director,wikidata
+Q124639830,Q123748954,Osama Omar,Osama Omar,director,wikidata
+Q125180995,Q110260344,Ahmed Tharwat,Ahmed Tharwat,director,wikidata
+Q125181058,Q125405569,Wasfi Darwish,Wasfi Darwish,director,wikidata
+Q125181129,Q110260344,Ahmed Tharwat,Ahmed Tharwat,director,wikidata
+Q125199869,Q114686193,Al-Saeed Mustafa,Al Saeed Mustafa,director,wikidata
+Q125219895,Q110260344,Ahmed Tharwat,Ahmed Tharwat,director,wikidata
+Q125219981,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q125227411,Q114665385,Salah Serry,Salah Serry,director,wikidata
+Q125340174,Q12178530,Ahmed El Gendy,Ahmed El Gendy,director,wikidata
+Q125340557,Q22930766,Karim El-Sobky,Karim El Sobky,director,wikidata
+Q125340628,Q16124153,Ayman Makram,Ayman Makram,director,wikidata
+Q125374963,Q16119094,Muhammad Bakir,Muhammad Bakir,director,wikidata
+Q125386815,Q125405569,Wasfi Darwish,Wasfi Darwish,director,wikidata
+Q125388472,Q12228554,Amr Arafa,Amr Arafa,director,wikidata
+Q125492705,Q12179122,Ahmed Nader Galal,Ahmed Nader Galal,director,wikidata
+Q125492720,Q12228549,Amr Salah,Amr Salah,director,wikidata
+Q125492728,Q6818154,Ali Badrakhan,Ali Badrakhan,director,wikidata
+Q125492762,Q3606985,Ahmed Atef,Ahmed Atef,director,wikidata
+Q125495592,Q2866572,Ashraf Fahmy,Ashraf Fahmy,director,wikidata
+Q125497053,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q125927264,Q582886,Ahmed Badrakhan,Ahmed Badrakhan,director,wikidata
+Q126478147,Q7494940,Sherif Arafa,Sherif Arafa,director,wikidata
+Q126489322,Q4120359,Tarek Alarian,Tarek Alarian,director,wikidata
+Q126518887,Q120070312,Mahmoud Karim,Mahmoud Karim,director,wikidata
+Q126951341,Q125495240,عصام الشماع,عصام الشماع,director,wikidata
+Q126951423,Q124639555,Medhaht Bakeer,Medhaht Bakeer,director,wikidata
+Q126959735,Q12208215,Hussein Sedki,Hussein Sedki,director,wikidata
+Q128091487,Q12243777,Moataz El Touni,Moataz El Touni,director,wikidata
+Q12839444,Q582886,Ahmed Badrakhan,Ahmed Badrakhan,director,wikidata
+Q128639100,Q128639645,Marwan Mokbel,Marwan Mokbel,director,wikidata
+Q128832655,Q123386062,Mohamed Gamal Al-Adl,Mohamed Gamal Al Adl,director,wikidata
+Q130327139,Q12228549,Amr Salah,Amr Salah,director,wikidata
+Q130373379,Q116287150,أحمد نور,احمد نور,director,wikidata
+Q130485450,Q130492673,Shadi El-Ramli,Shadi El Ramli,director,wikidata
+Q130748440,Q6081812,Islam el Azzazi,Islam el Azzazi,director,wikidata
+Q130937232,Q131093172,Karim Abouzeid,Karim Abouzeid,director,wikidata
+Q131122254,Q61751072,Heba Yossry,Heba Yossry,director,wikidata
+Q131309656,Q114777400,Ahmad El-Badri,Ahmad El Badri,director,wikidata
+Q131355262,Q12228090,Ali Ragab,Ali Ragab,director,wikidata
+Q131394743,Q131394781,Zeina,Zeina,director,wikidata
+Q13141156,Q22688820,Othman Abu Laban,Othman Abu Laban,director,wikidata
+Q131411674,Q131480160,Kareem Saad,Kareem Saad,director,wikidata
+Q13141993,Q28923595,Omar Abdel Aziz,Omar Abdel Aziz,director,wikidata
+Q131450376,Q50505171,Nadia Hamza,Nadia Hamza,director,wikidata
+Q131467929,Q22928635,Khaled Marei,Khaled Marei,director,wikidata
+Q131560970,Q22688820,Othman Abu Laban,Othman Abu Laban,director,wikidata
+Q131577411,Q12228549,Amr Salah,Amr Salah,director,wikidata
+Q131587362,Q106594498,Sameh Abdulaziz,Sameh Abdulaziz,director,wikidata
+Q131724918,Q113552815,Tod Polson,Tod Polson,director,wikidata
+Q133502317,Q120070229,Sara Wafiq,Sara Wafiq,director,wikidata
+Q133505779,Q12228549,Amr Salah,Amr Salah,director,wikidata
+Q1335092,Q12240468,Mohamed Diab,Mohamed Diab,director,wikidata
+Q133733671,Q122167082,Shadi Ali,Shadi Ali,director,wikidata
+Q134456773,Q133879218,Morad Mostafa,Morad Mostafa,director,wikidata
+Q134569115,Q677644,Marco de Gastyne,Marco de Gastyne,director,wikidata
+Q134579884,Q28529605,Peter Mimi,Peter Mimi,director,wikidata
+Q135108465,Q12179122,Ahmed Nader Galal,Ahmed Nader Galal,director,wikidata
+Q135553192,Q12178530,Ahmed El Gendy,Ahmed El Gendy,director,wikidata
+Q135618412,Q110094117,Mohamed Nabih,Mohamed Nabih,director,wikidata
+Q135747131,Q12178530,Ahmed El Gendy,Ahmed El Gendy,director,wikidata
+Q135900907,Q122167790,Waleed El Halafawy,Waleed El Halafawy,director,wikidata
+Q136006050,Q17190262,Adil El Arbi,Adil El Arbi,director,wikidata
+Q136006050,Q19587511,Bilall Fallah,Bilall Fallah,director,wikidata
+Q136456849,Q22928578,Hadi El Bagoury,Hadi El Bagoury,director,wikidata
+Q136488288,Q12179142,Ahmed Yehia,Ahmed Yehia,director,wikidata
+Q136488328,Q12228129,Ali Abdel-Khalek,Ali Abdel Khalek,director,wikidata
+Q136488401,Q133693558,Shafik Shameya,Shafik Shameya,director,wikidata
+Q136488442,Q28923595,Omar Abdel Aziz,Omar Abdel Aziz,director,wikidata
+Q136502384,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q136502385,Q12228129,Ali Abdel-Khalek,Ali Abdel Khalek,director,wikidata
+Q136644016,Q131593543,Q131593543,Q131593543,director,wikidata
+Q136675861,Q81556307,Shahad Ameen,Shahad Ameen,director,wikidata
+Q136733939,Q16119094,Muhammad Bakir,Muhammad Bakir,director,wikidata
+Q136765329,Q108865626,Suzannah Mirghani,Suzannah Mirghani,director,wikidata
+Q136802019,Q12240468,Mohamed Diab,Mohamed Diab,director,wikidata
+Q136892269,Q4120359,Tarek Alarian,Tarek Alarian,director,wikidata
+Q137265100,Q3296104,Marwan Hamed,Marwan Hamed,director,wikidata
+Q137570235,Q52083815,Abu Bakr Shawky,Abu Bakr Shawky,director,wikidata
+Q137582946,Q123386062,Mohamed Gamal Al-Adl,Mohamed Gamal Al Adl,director,wikidata
+Q137809979,Q3335470,Namir Abdel Messeeh,Namir Abdel Messeeh,director,wikidata
+Q137939796,Q123748954,Osama Omar,Osama Omar,director,wikidata
+Q137939868,Q22928635,Khaled Marei,Khaled Marei,director,wikidata
+Q138589568,Q138588431,Magdy Lotfy,Magdy Lotfy,director,wikidata
+Q138589922,Q138588431,Magdy Lotfy,Magdy Lotfy,director,wikidata
+Q138589992,Q138588431,Magdy Lotfy,Magdy Lotfy,director,wikidata
+Q138662871,Q94189436,Khaled Diab,Khaled Diab,director,wikidata
+Q138673371,Q12250381,Wael Ehsan,Wael Ehsan,director,wikidata
+Q138683925,Q111743643,Husain El-Minbawi,Husain El Minbawi,director,wikidata
+Q138752498,Q5563240,Mohamed Salah El Azab,Mohamed Salah El Azab,director,wikidata
+Q139822698,Q28717659,Muḥammad Ṣādiq,Muḥammad Ṣādiq,director,wikidata
+Q140290627,Q120070312,Mahmoud Karim,Mahmoud Karim,director,wikidata
+Q140298557,Q140298574,Rebekah Fergusson,Rebekah Fergusson,director,wikidata
+Q140298557,Q30122901,Ryan White,Ryan White,director,wikidata
+Q140298557,Q84766133,Gwendolyn Oxenham,Gwendolyn Oxenham,director,wikidata
+Q140450602,Q12243777,Moataz El Touni,Moataz El Touni,director,wikidata
+Q140606418,Q78930797,هشام فتحي,هشام فتحي,director,wikidata
+Q141440862,Q120070312,Mahmoud Karim,Mahmoud Karim,director,wikidata
+Q141490221,Q12244361,Moawad Ismail,Moawad Ismail,director,wikidata
+Q141747202,Q12243777,Moataz El Touni,Moataz El Touni,director,wikidata
+Q141747842,Q108797341,إسماعيل حسن,اسماعيل حسن,director,wikidata
+Q141822410,Q141820907,Samo Rera,Samo Rera,director,wikidata
+Q141898464,Q141898471,Tamer El Boustany,Tamer El Boustany,director,wikidata
+Q142191539,Q122167163,Mazen Ashraf,Mazen Ashraf,director,wikidata
+Q142319415,Q141743651,Khaled Mansour,Khaled Mansour,director,wikidata
+Q14554950,Q3469510,Salah Abu Seif,Salah Abu Seif,director,wikidata
+Q14757184,Q110819113,إبراهيم عرايس,ابراهيم عرايس,director,wikidata
+Q14943010,Q2005799,Ahmad Abdalla,Ahmad Abdalla,director,wikidata
+Q15016272,Q3791587,Ibrahim El Batout,Ibrahim El Batout,director,wikidata
+Q15052352,Q2264148,Jehane Noujaim,Jehane Noujaim,director,wikidata
+Q15271047,Q4280609,Bulat Mansurov,Bulat Mansurov,director,wikidata
+Q1532162,Q3296104,Marwan Hamed,Marwan Hamed,director,wikidata
+Q15527032,Q12242404,Mariam Abou Ouf,Mariam Abou Ouf,director,wikidata
+Q15527049,Q117810842,Ismail Farouk,Ismail Farouk,director,wikidata
+Q15631596,Q5073156,Sandra Nashaat,Sandra Nashaat,director,wikidata
+Q15728135,Q582886,Ahmed Badrakhan,Ahmed Badrakhan,director,wikidata
+Q15728545,Q4695780,Ahmad Diyaeldin,Ahmad Diyaeldin,director,wikidata
+Q15804570,Q12208215,Hussein Sedki,Hussein Sedki,director,wikidata
+Q15987635,Q3318647,Mohamed Khan,Mohamed Khan,director,wikidata
+Q16117400,Q114116648,Mohammed Hamdi,Mohammed Hamdi,director,wikidata
+Q16117403,Q12181612,Ibrahim El-Sahn,Ibrahim El Sahn,director,wikidata
+Q16117404,Q4884383,Mahmoud Zulfikar,Mahmoud Zulfikar,director,wikidata
+Q16117422,Q12234337,Kamel El-Telmissany,Kamel El Telmissany,director,wikidata
+Q16117451,Q114686193,Al-Saeed Mustafa,Al Saeed Mustafa,director,wikidata
+Q16117460,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q16117505,Q4884383,Mahmoud Zulfikar,Mahmoud Zulfikar,director,wikidata
+Q16117512,Q106594498,Sameh Abdulaziz,Sameh Abdulaziz,director,wikidata
+Q16117811,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q16117838,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q16118079,Q6832033,Ibrahim Lama,Ibrahim Lama,director,wikidata
+Q16118088,Q582886,Ahmed Badrakhan,Ahmed Badrakhan,director,wikidata
+Q16118181,Q108562117,Gamal Madkoor,Gamal Madkoor,director,wikidata
+Q16118187,Q4884383,Mahmoud Zulfikar,Mahmoud Zulfikar,director,wikidata
+Q16118240,Q582886,Ahmed Badrakhan,Ahmed Badrakhan,director,wikidata
+Q16118249,Q130425486,Ihab Lamey,Ihab Lamey,director,wikidata
+Q16118348,Q3361986,Stefan Rosti,Stefan Rosti,director,wikidata
+Q16118475,Q10972466,Ahmed Salem,Ahmed Salem,director,wikidata
+Q16118490,Q41337578,Hussein Fawzi,Hussein Fawzi,director,wikidata
+Q16118499,Q41337578,Hussein Fawzi,Hussein Fawzi,director,wikidata
+Q16118975,Q4884383,Mahmoud Zulfikar,Mahmoud Zulfikar,director,wikidata
+Q16119039,Q12208215,Hussein Sedki,Hussein Sedki,director,wikidata
+Q16119058,Q6799478,Said Marzouk,Said Marzouk,director,wikidata
+Q16119600,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q16119608,Q12236229,Kamal Selim,Kamal Selim,director,wikidata
+Q16119641,Q10974443,Ali Reda,Ali Reda,director,wikidata
+Q16119822,Q22930766,Karim El-Sobky,Karim El Sobky,director,wikidata
+Q16119840,Q5442273,Togo Mizrahi,Togo Mizrahi,director,wikidata
+Q16119869,Q114558214,Nagdi Hafez,Nagdi Hafez,director,wikidata
+Q16119891,Q43033794,Mohammad Kamel El-Kalyubi,Mohammad Kamel El Kalyubi,director,wikidata
+Q16120007,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q16120080,Q106518466,El-Sayed Ziada,El Sayed Ziada,director,wikidata
+Q16120156,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q16120324,Q20393511,Hassan Reda,Hassan Reda,director,wikidata
+Q16120372,Q10999153,Fouad El Jazairly,Fouad El Jazairly,director,wikidata
+Q16120391,Q3361991,Anwar Wagdi,Anwar Wagdi,director,wikidata
+Q16120430,Q79351816,Mohamed Abou-Seif,Mohamed Abou Seif,director,wikidata
+Q16120470,Q3743671,Kamal El Sheikh,Kamal El Sheikh,director,wikidata
+Q16120483,Q106180373,Abdel Fattah Hassan,Abdel Fattah Hassan,director,wikidata
+Q16120526,Q117854248,Mohammed Moustafa,Mohammed Moustafa,director,wikidata
+Q16120548,Q41337578,Hussein Fawzi,Hussein Fawzi,director,wikidata
+Q16120601,Q79351816,Mohamed Abou-Seif,Mohamed Abou Seif,director,wikidata
+Q16120802,Q129811518,Hani Fawzi,Hani Fawzi,director,wikidata
+Q16120864,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q16121065,Q3361986,Stefan Rosti,Stefan Rosti,director,wikidata
+Q16121161,Q11023553,Helmy Rafla,Helmy Rafla,director,wikidata
+Q16121236,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q16121295,Q108562117,Gamal Madkoor,Gamal Madkoor,director,wikidata
+Q16121319,Q117859232,Maggie Morgan,Maggie Morgan,director,wikidata
+Q16121396,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q16121404,Q582886,Ahmed Badrakhan,Ahmed Badrakhan,director,wikidata
+Q16121425,Q4884383,Mahmoud Zulfikar,Mahmoud Zulfikar,director,wikidata
+Q16121775,Q4165417,Youssef Wahbi,Youssef Wahbi,director,wikidata
+Q16121950,Q5442273,Togo Mizrahi,Togo Mizrahi,director,wikidata
+Q16121979,Q12179022,Ahmed Awad,Ahmed Awad,director,wikidata
+Q16122183,Q3516313,Tewfik Saleh,Tewfik Saleh,director,wikidata
+Q16122256,Q106594498,Sameh Abdulaziz,Sameh Abdulaziz,director,wikidata
+Q16122324,Q2869336,Atef Salem,Atef Salem,director,wikidata
+Q16122364,Q2868807,Atef El Tayeb,Atef El Tayeb,director,wikidata
+Q16122420,Q3201258,Kō Nakahira,Kō Nakahira,director,wikidata
+Q16122472,Q3318647,Mohamed Khan,Mohamed Khan,director,wikidata
+Q16122480,Q6818154,Ali Badrakhan,Ali Badrakhan,director,wikidata
+Q16122534,Q115282529,Alaa Mahjob,Alaa Mahjob,director,wikidata
+Q16122815,Q108562117,Gamal Madkoor,Gamal Madkoor,director,wikidata
+Q16122876,Q12181806,Ibrahim Emara,Ibrahim Emara,director,wikidata
+Q16122889,Q117810842,Ismail Farouk,Ismail Farouk,director,wikidata
+Q16122917,Q12230174,Fatma Rushdi,Fatma Rushdi,director,wikidata
+Q16123068,Q106180373,Abdel Fattah Hassan,Abdel Fattah Hassan,director,wikidata
+Q16123083,Q12234337,Kamel El-Telmissany,Kamel El Telmissany,director,wikidata
+Q16123095,Q12181806,Ibrahim Emara,Ibrahim Emara,director,wikidata
+Q16123103,Q106594504,Mohamed Abdel Gawad,Mohamed Abdel Gawad,director,wikidata
+Q16123130,Q12247381,Nader Galal,Nader Galal,director,wikidata
+Q16123190,Q106594504,Mohamed Abdel Gawad,Mohamed Abdel Gawad,director,wikidata
+Q16123439,Q27767842,Mohamed Bayoumi,Mohamed Bayoumi,director,wikidata
+Q16123505,Q115301471,Mazen El Gabali,Mazen El Gabali,director,wikidata
+Q16123555,Q12234337,Kamel El-Telmissany,Kamel El Telmissany,director,wikidata
+Q16123596,Q12228129,Ali Abdel-Khalek,Ali Abdel Khalek,director,wikidata
+Q16123621,Q3318647,Mohamed Khan,Mohamed Khan,director,wikidata
+Q16123662,Q6832033,Ibrahim Lama,Ibrahim Lama,director,wikidata
+Q16124010,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q16124303,Q4165393,Hussein Kamal,Hussein Kamal,director,wikidata
+Q16124612,Q6893171,Mohammed Karim,Mohammed Karim,director,wikidata
+Q16124664,Q12179142,Ahmed Yehia,Ahmed Yehia,director,wikidata
+Q16124672,Q114558214,Nagdi Hafez,Nagdi Hafez,director,wikidata
+Q16124739,Q12228129,Ali Abdel-Khalek,Ali Abdel Khalek,director,wikidata
+Q16124815,Q3469510,Salah Abu Seif,Salah Abu Seif,director,wikidata
+Q16124830,Q11018819,Amr Salama,Amr Salama,director,wikidata
+Q16124869,Q102256607,Omar Gamae,Omar Gamae,director,wikidata
+Q16124878,Q2869336,Atef Salem,Atef Salem,director,wikidata
+Q16124882,Q16124153,Ayman Makram,Ayman Makram,director,wikidata
+Q16124904,Q114665385,Salah Serry,Salah Serry,director,wikidata
+Q16124989,Q41337578,Hussein Fawzi,Hussein Fawzi,director,wikidata
+Q16125067,Q3606985,Ahmed Atef,Ahmed Atef,director,wikidata
+Q16125111,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q16125263,Q6799478,Said Marzouk,Said Marzouk,director,wikidata
+Q16125297,Q110082533,Mohamed Ali,Mohamed Ali,director,wikidata
+Q16125303,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q16125383,Q110256882,Nadine Khan,Nadine Khan,director,wikidata
+Q16125390,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q16125430,Q3516313,Tewfik Saleh,Tewfik Saleh,director,wikidata
+Q16125512,Q12247381,Nader Galal,Nader Galal,director,wikidata
+Q16125575,Q4165393,Hussein Kamal,Hussein Kamal,director,wikidata
+Q16125727,Q117860906,Hosny Saleh,Hosny Saleh,director,wikidata
+Q16125739,Q3195946,Khairy Beshara,Khairy Beshara,director,wikidata
+Q16125749,Q6832033,Ibrahim Lama,Ibrahim Lama,director,wikidata
+Q16125772,Q11155705,Elsayyed Bedeer,Elsayyed Bedeer,director,wikidata
+Q16125818,Q12179142,Ahmed Yehia,Ahmed Yehia,director,wikidata
+Q16125961,Q6853848,Mohamed Rady,Mohamed Rady,director,wikidata
+Q16125966,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q16126022,Q3361991,Anwar Wagdi,Anwar Wagdi,director,wikidata
+Q16126090,Q12179142,Ahmed Yehia,Ahmed Yehia,director,wikidata
+Q16126151,Q12228129,Ali Abdel-Khalek,Ali Abdel Khalek,director,wikidata
+Q16126199,Q2866572,Ashraf Fahmy,Ashraf Fahmy,director,wikidata
+Q16126214,Q3361991,Anwar Wagdi,Anwar Wagdi,director,wikidata
+Q16126229,Q6893171,Mohammed Karim,Mohammed Karim,director,wikidata
+Q16126256,Q2869336,Atef Salem,Atef Salem,director,wikidata
+Q16126282,Q17432108,Vedat Örfi Bengü,Vedat Örfi Bengü,director,wikidata
+Q16126282,Q3361986,Stefan Rosti,Stefan Rosti,director,wikidata
+Q16126282,Q4118617,Aziza Amir,Aziza Amir,director,wikidata
+Q16126283,Q3361986,Stefan Rosti,Stefan Rosti,director,wikidata
+Q16126290,Q5442273,Togo Mizrahi,Togo Mizrahi,director,wikidata
+Q16126322,Q6832033,Ibrahim Lama,Ibrahim Lama,director,wikidata
+Q16126346,Q3361991,Anwar Wagdi,Anwar Wagdi,director,wikidata
+Q16126351,Q3361991,Anwar Wagdi,Anwar Wagdi,director,wikidata
+Q16126443,Q12239544,Mehammad Amin,Mehammad Amin,director,wikidata
+Q16126475,Q6821893,Ahmed Galal,Ahmed Galal,director,wikidata
+Q16126654,Q2866572,Ashraf Fahmy,Ashraf Fahmy,director,wikidata
+Q16126667,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q16126840,Q43033794,Mohammad Kamel El-Kalyubi,Mohammad Kamel El Kalyubi,director,wikidata
+Q16126876,Q108562117,Gamal Madkoor,Gamal Madkoor,director,wikidata
+Q16127023,Q5709857,Helmy Halim,Helmy Halim,director,wikidata
+Q16127040,Q109423007,عادل الأعصر,عادل الاعصر,director,wikidata
+Q16127354,Q109256182,منير التوني,منير التوني,director,wikidata
+Q16127368,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q16127426,Q41337578,Hussein Fawzi,Hussein Fawzi,director,wikidata
+Q16127496,Q106594498,Sameh Abdulaziz,Sameh Abdulaziz,director,wikidata
+Q16127764,Q60578622,Widad Orfa,Widad Orfa,director,wikidata
+Q16127822,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q16127848,Q4884383,Mahmoud Zulfikar,Mahmoud Zulfikar,director,wikidata
+Q16127861,Q5442273,Togo Mizrahi,Togo Mizrahi,director,wikidata
+Q16127962,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q16127965,Q6893171,Mohammed Karim,Mohammed Karim,director,wikidata
+Q16128032,Q12240707,Mohamed Abdelaziz,Mohamed Abdelaziz,director,wikidata
+Q16128103,Q582886,Ahmed Badrakhan,Ahmed Badrakhan,director,wikidata
+Q16128187,Q4884383,Mahmoud Zulfikar,Mahmoud Zulfikar,director,wikidata
+Q16128213,Q43032620,Khaled El Hagar,Khaled El Hagar,director,wikidata
+Q1660381,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q16651746,Q3361986,Stefan Rosti,Stefan Rosti,director,wikidata
+Q16651746,Q3849246,Mario Volpe,Mario Volpe,director,wikidata
+Q16857424,Q4695780,Ahmad Diyaeldin,Ahmad Diyaeldin,director,wikidata
+Q16954814,Q117862419,Sherief Elkatsha,Sherief Elkatsha,director,wikidata
+Q17010035,Q2264148,Jehane Noujaim,Jehane Noujaim,director,wikidata
+Q17057149,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q17067922,Q16864016,Youssef Alimam,Youssef Alimam,director,wikidata
+Q17095773,Q5073156,Sandra Nashaat,Sandra Nashaat,director,wikidata
+Q17593374,Q3763659,Gianni Vernuccio,Gianni Vernuccio,director,wikidata
+Q17593383,Q718168,Goffredo Alessandrini,Goffredo Alessandrini,director,wikidata
+Q18070068,Q4884383,Mahmoud Zulfikar,Mahmoud Zulfikar,director,wikidata
+Q18070270,Q3276643,Magda Sabbahi,Magda Sabbahi,director,wikidata
+Q18070423,Q2869336,Atef Salem,Atef Salem,director,wikidata
+Q18070496,Q106871732,حسن رمزي,حسن رمزي,director,wikidata
+Q18511239,Q113517884,Anwar Kawadri,Anwar Kawadri,director,wikidata
+Q18636400,Q329438,Wolf Rilla,Wolf Rilla,director,wikidata
+Q1986665,Q2723548,Yousry Nasrallah,Yousry Nasrallah,director,wikidata
+Q20381963,Q43380737,Waliyyuddin Sameh,Waliyyuddin Sameh,director,wikidata
+Q20383218,Q106268546,Amir Ramses,Amir Ramses,director,wikidata
+Q20383298,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q20383310,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q20384072,Q112686603,أحمد صقر,احمد صقر,director,wikidata
+Q20384906,Q41337578,Hussein Fawzi,Hussein Fawzi,director,wikidata
+Q20385364,Q108428955,Muhammad Hasib,Muhammad Hasib,director,wikidata
+Q20385815,Q582886,Ahmed Badrakhan,Ahmed Badrakhan,director,wikidata
+Q20386387,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q20386585,Q3318647,Mohamed Khan,Mohamed Khan,director,wikidata
+Q20386762,Q3015842,Daoud Abdel Sayed,Daoud Abdel Sayed,director,wikidata
+Q20387636,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q20387938,Q12251552,Yassin Ismail Yassin,Yassin Ismail Yassin,director,wikidata
+Q20388011,Q12250381,Wael Ehsan,Wael Ehsan,director,wikidata
+Q20388778,Q1442859,Frank Agrama,Frank Agrama,director,wikidata
+Q20388989,Q5442273,Togo Mizrahi,Togo Mizrahi,director,wikidata
+Q20389590,Q4695780,Ahmad Diyaeldin,Ahmad Diyaeldin,director,wikidata
+Q20389870,Q20407704,Rami Gheit,Rami Gheit,director,wikidata
+Q20390568,Q6853848,Mohamed Rady,Mohamed Rady,director,wikidata
+Q20390917,Q106826998,Salah Karim,Salah Karim,director,wikidata
+Q20390936,Q6853848,Mohamed Rady,Mohamed Rady,director,wikidata
+Q20391140,Q312611,Youssef Chahine,Youssef Chahine,director,wikidata
+Q20392363,Q6799478,Said Marzouk,Said Marzouk,director,wikidata
+Q20392605,Q582886,Ahmed Badrakhan,Ahmed Badrakhan,director,wikidata
+Q20392866,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q20393479,Q11018819,Amr Salama,Amr Salama,director,wikidata
+Q20393857,Q110149021,Said Tantawi,Said Tantawi,director,wikidata
+Q20394121,Q2869336,Atef Salem,Atef Salem,director,wikidata
+Q20394666,Q12228129,Ali Abdel-Khalek,Ali Abdel Khalek,director,wikidata
+Q20395984,Q106180373,Abdel Fattah Hassan,Abdel Fattah Hassan,director,wikidata
+Q20396044,Q12179142,Ahmed Yehia,Ahmed Yehia,director,wikidata
+Q20397950,Q6799396,Said Hamed,Said Hamed,director,wikidata
+Q20398124,Q3361991,Anwar Wagdi,Anwar Wagdi,director,wikidata
+Q20398203,Q10974443,Ali Reda,Ali Reda,director,wikidata
+Q20398259,Q4165417,Youssef Wahbi,Youssef Wahbi,director,wikidata
+Q20399800,Q106805319,Hassan Ibrahim,Hassan Ibrahim,director,wikidata
+Q20401093,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q20401957,Q54875372,Mohammed Shebl,Mohammed Shebl,director,wikidata
+Q20403456,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q20403988,Q4695780,Ahmad Diyaeldin,Ahmad Diyaeldin,director,wikidata
+Q20403999,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q20404192,Q12205653,Galal El-Sharkawy,Galal El Sharkawy,director,wikidata
+Q20404230,Q312611,Youssef Chahine,Youssef Chahine,director,wikidata
+Q20404877,Q3743671,Kamal El Sheikh,Kamal El Sheikh,director,wikidata
+Q20405382,Q4884383,Mahmoud Zulfikar,Mahmoud Zulfikar,director,wikidata
+Q20405793,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q20406308,Q12243777,Moataz El Touni,Moataz El Touni,director,wikidata
+Q20408201,Q11023553,Helmy Rafla,Helmy Rafla,director,wikidata
+Q20408360,Q131436430,Yasser Zaied,Yasser Zaied,director,wikidata
+Q20408732,Q108570948,Khalil Shawky,Khalil Shawky,director,wikidata
+Q20408850,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q20409460,Q312611,Youssef Chahine,Youssef Chahine,director,wikidata
+Q20409995,Q109258463,Mahmoud Farid,Mahmoud Farid,director,wikidata
+Q20410231,Q4884383,Mahmoud Zulfikar,Mahmoud Zulfikar,director,wikidata
+Q20410581,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q20411049,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q20411601,Q4118617,Aziza Amir,Aziza Amir,director,wikidata
+Q20412160,Q19938246,Ayten Amin,Ayten Amin,director,wikidata
+Q20412231,Q2005799,Ahmad Abdalla,Ahmad Abdalla,director,wikidata
+Q20413076,Q108797341,إسماعيل حسن,اسماعيل حسن,director,wikidata
+Q20413095,Q4695789,Ahmed El-Nahass,Ahmed El Nahass,director,wikidata
+Q20413990,Q2868807,Atef El Tayeb,Atef El Tayeb,director,wikidata
+Q20414776,Q28923595,Omar Abdel Aziz,Omar Abdel Aziz,director,wikidata
+Q20417487,Q7494940,Sherif Arafa,Sherif Arafa,director,wikidata
+Q20417492,Q130425486,Ihab Lamey,Ihab Lamey,director,wikidata
+Q20417573,Q582886,Ahmed Badrakhan,Ahmed Badrakhan,director,wikidata
+Q20417971,Q41337578,Hussein Fawzi,Hussein Fawzi,director,wikidata
+Q20418183,Q5442273,Togo Mizrahi,Togo Mizrahi,director,wikidata
+Q20418610,Q12181806,Ibrahim Emara,Ibrahim Emara,director,wikidata
+Q20419264,Q3296104,Marwan Hamed,Marwan Hamed,director,wikidata
+Q20419464,Q4165417,Youssef Wahbi,Youssef Wahbi,director,wikidata
+Q20420452,Q4695780,Ahmad Diyaeldin,Ahmad Diyaeldin,director,wikidata
+Q20421755,Q114678306,Atef Hetata,Atef Hetata,director,wikidata
+Q20422200,Q3469510,Salah Abu Seif,Salah Abu Seif,director,wikidata
+Q20422376,Q106805319,Hassan Ibrahim,Hassan Ibrahim,director,wikidata
+Q20422752,Q12181806,Ibrahim Emara,Ibrahim Emara,director,wikidata
+Q20423328,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q20424025,Q4695780,Ahmad Diyaeldin,Ahmad Diyaeldin,director,wikidata
+Q20424058,Q12243777,Moataz El Touni,Moataz El Touni,director,wikidata
+Q20425119,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q20425127,Q3743671,Kamal El Sheikh,Kamal El Sheikh,director,wikidata
+Q20425135,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q20425680,Q12181806,Ibrahim Emara,Ibrahim Emara,director,wikidata
+Q20425720,Q4884383,Mahmoud Zulfikar,Mahmoud Zulfikar,director,wikidata
+Q20495010,Q29014694,Carsten Brandt,Carsten Brandt,director,wikidata
+Q2060541,Q312611,Youssef Chahine,Youssef Chahine,director,wikidata
+Q20649314,Q113976643,Suridh Das-Hassan,Suridh Das Hassan,director,wikidata
+Q21816897,Q21816810,Dr. Taha El Hakem,Dr Taha El Hakem,director,wikidata
+Q22684016,Q131358241,Muhammad Jamal,Muhammad Jamal,director,wikidata
+Q22684724,Q114795107,Hany Lasheen,Hany Lasheen,director,wikidata
+Q22686117,Q12228129,Ali Abdel-Khalek,Ali Abdel Khalek,director,wikidata
+Q22687632,Q122167082,Shadi Ali,Shadi Ali,director,wikidata
+Q22688180,Q123748954,Osama Omar,Osama Omar,director,wikidata
+Q22688530,Q110774570,عبد المنعم شكري,عبد المنعم شكري,director,wikidata
+Q22688985,Q582886,Ahmed Badrakhan,Ahmed Badrakhan,director,wikidata
+Q22689151,Q3318647,Mohamed Khan,Mohamed Khan,director,wikidata
+Q22689429,Q41337578,Hussein Fawzi,Hussein Fawzi,director,wikidata
+Q22690288,Q3380886,Ezz El Dine Zulficar,Ezz El Dine Zulficar,director,wikidata
+Q22690420,Q12249658,Hala Khalil,Hala Khalil,director,wikidata
+Q22690437,Q130425486,Ihab Lamey,Ihab Lamey,director,wikidata
+Q22690583,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q22690676,Q22928578,Hadi El Bagoury,Hadi El Bagoury,director,wikidata
+Q22690888,Q12178530,Ahmed El Gendy,Ahmed El Gendy,director,wikidata
+Q22915180,Q7681143,Tamer El Said,Tamer El Said,director,wikidata
+Q22928422,Q12179122,Ahmed Nader Galal,Ahmed Nader Galal,director,wikidata
+Q22928427,Q11023553,Helmy Rafla,Helmy Rafla,director,wikidata
+Q22928429,Q381486,Nour El-Sherif,Nour El Sherif,director,wikidata
+Q22928432,Q12252156,Youssef Mansour,Youssef Mansour,director,wikidata
+Q22928433,Q79351816,Mohamed Abou-Seif,Mohamed Abou Seif,director,wikidata
+Q22928434,Q4165417,Youssef Wahbi,Youssef Wahbi,director,wikidata
+Q22928439,Q3015842,Daoud Abdel Sayed,Daoud Abdel Sayed,director,wikidata
+Q22928451,Q4165417,Youssef Wahbi,Youssef Wahbi,director,wikidata
+Q22928460,Q11037223,Inas El Dighade,Inas El Dighade,director,wikidata
+Q22928468,Q22929005,Tamer Mohsen,Tamer Mohsen,director,wikidata
+Q22928476,Q11037223,Inas El Dighade,Inas El Dighade,director,wikidata
+Q22928487,Q2866572,Ashraf Fahmy,Ashraf Fahmy,director,wikidata
+Q22928491,Q4120359,Tarek Alarian,Tarek Alarian,director,wikidata
+Q22928498,Q64681578,Abdel Latif Zaky,Abdel Latif Zaky,director,wikidata
+Q22928503,Q12240707,Mohamed Abdelaziz,Mohamed Abdelaziz,director,wikidata
+Q22928503,Q28923595,Omar Abdel Aziz,Omar Abdel Aziz,director,wikidata
+Q22931275,Q28529605,Peter Mimi,Peter Mimi,director,wikidata
+Q22934025,Q20422996,Mohamed Samy,Mohamed Samy,director,wikidata
+Q22934137,Q79351816,Mohamed Abou-Seif,Mohamed Abou Seif,director,wikidata
+Q23925049,Q12240468,Mohamed Diab,Mohamed Diab,director,wikidata
+Q24521528,Q24457387,Nour Zaki,Nour Zaki,director,wikidata
+Q2464426,Q2005799,Ahmad Abdalla,Ahmad Abdalla,director,wikidata
+Q24898275,Q20747245,Jean-Marie Straub,Jean Marie Straub,director,wikidata
+Q24898275,Q20747247,Danièle Huillet,Danièle Huillet,director,wikidata
+Q251692,Q312611,Youssef Chahine,Youssef Chahine,director,wikidata
+Q2527271,Q3481156,Shadi Abdel Salam,Shadi Abdel Salam,director,wikidata
+Q25396123,Q23692118,Asmaa El-Bakri,Asmaa El Bakri,director,wikidata
+Q25450359,Q1442859,Frank Agrama,Frank Agrama,director,wikidata
+Q25450620,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q25451496,Q22930766,Karim El-Sobky,Karim El Sobky,director,wikidata
+Q25454486,Q12243777,Moataz El Touni,Moataz El Touni,director,wikidata
+Q25462063,Q7494940,Sherif Arafa,Sherif Arafa,director,wikidata
+Q25462165,Q28529605,Peter Mimi,Peter Mimi,director,wikidata
+Q25462762,Q12250381,Wael Ehsan,Wael Ehsan,director,wikidata
+Q25462805,Q22928578,Hadi El Bagoury,Hadi El Bagoury,director,wikidata
+Q25463767,Q106594498,Sameh Abdulaziz,Sameh Abdulaziz,director,wikidata
+Q26684491,Q2723548,Yousry Nasrallah,Yousry Nasrallah,director,wikidata
+Q26898940,Q26898956,Christophe M. Saber,Christophe M Saber,director,wikidata
+Q27058663,Q6821893,Ahmed Galal,Ahmed Galal,director,wikidata
+Q27860448,Q4118661,Samir Seif,Samir Seif,director,wikidata
+Q27907885,Q4165417,Youssef Wahbi,Youssef Wahbi,director,wikidata
+Q27907923,Q130492673,Shadi El-Ramli,Shadi El Ramli,director,wikidata
+Q27907930,Q12228554,Amr Arafa,Amr Arafa,director,wikidata
+Q27907931,Q66087944,Hesham Issawi,Hesham Issawi,director,wikidata
+Q27907932,Q12178949,Ahmed Saleh,Ahmed Saleh,director,wikidata
+Q27907936,Q20422996,Mohamed Samy,Mohamed Samy,director,wikidata
+Q27907938,Q12222210,ʿĀdil Ṣādiq,ʿĀdil Ṣādiq,director,wikidata
+Q27907939,Q54869286,Abbas Kamel,Abbas Kamel,director,wikidata
+Q27907941,Q5709857,Helmy Halim,Helmy Halim,director,wikidata
+Q27907942,Q12179034,Ahmed Fouad,Ahmed Fouad,director,wikidata
+Q27907943,Q114558214,Nagdi Hafez,Nagdi Hafez,director,wikidata
+Q27907947,Q106594498,Sameh Abdulaziz,Sameh Abdulaziz,director,wikidata
+Q27907949,Q582886,Ahmed Badrakhan,Ahmed Badrakhan,director,wikidata
+Q27907951,Q11023553,Helmy Rafla,Helmy Rafla,director,wikidata
+Q27907952,Q41337578,Hussein Fawzi,Hussein Fawzi,director,wikidata
+Q27907953,Q582886,Ahmed Badrakhan,Ahmed Badrakhan,director,wikidata
+Q27907954,Q582886,Ahmed Badrakhan,Ahmed Badrakhan,director,wikidata
+Q27907956,Q582886,Ahmed Badrakhan,Ahmed Badrakhan,director,wikidata
+Q27907957,Q582886,Ahmed Badrakhan,Ahmed Badrakhan,director,wikidata
+Q27907960,Q3361986,Stefan Rosti,Stefan Rosti,director,wikidata
+Q27907961,Q582886,Ahmed Badrakhan,Ahmed Badrakhan,director,wikidata
+Q27907963,Q3743671,Kamal El Sheikh,Kamal El Sheikh,director,wikidata
+Q27907964,Q3469510,Salah Abu Seif,Salah Abu Seif,director,wikidata
+Q27907966,Q10999153,Fouad El Jazairly,Fouad El Jazairly,director,wikidata
+Q27907967,Q6832033,Ibrahim Lama,Ibrahim Lama,director,wikidata
+Q27907968,Q6832033,Ibrahim Lama,Ibrahim Lama,director,wikidata
+Q27907969,Q6821893,Ahmed Galal,Ahmed Galal,director,wikidata
+Q27907970,Q6821893,Ahmed Galal,Ahmed Galal,director,wikidata
+Q27907971,Q5442273,Togo Mizrahi,Togo Mizrahi,director,wikidata
+Q27907973,Q5442273,Togo Mizrahi,Togo Mizrahi,director,wikidata
+Q27907974,Q42331352,Ahmed Kamel Morsi,Ahmed Kamel Morsi,director,wikidata
+Q27907976,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q27907979,Q4165417,Youssef Wahbi,Youssef Wahbi,director,wikidata
+Q27907981,Q41337578,Hussein Fawzi,Hussein Fawzi,director,wikidata
+Q27907982,Q4165417,Youssef Wahbi,Youssef Wahbi,director,wikidata
+Q27907983,Q582886,Ahmed Badrakhan,Ahmed Badrakhan,director,wikidata
+Q27907985,Q4165417,Youssef Wahbi,Youssef Wahbi,director,wikidata
+Q27907988,Q41337578,Hussein Fawzi,Hussein Fawzi,director,wikidata
+Q27907989,Q6832033,Ibrahim Lama,Ibrahim Lama,director,wikidata
+Q27907990,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q27907991,Q12236229,Kamal Selim,Kamal Selim,director,wikidata
+Q27907993,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q27907994,Q108562117,Gamal Madkoor,Gamal Madkoor,director,wikidata
+Q27907995,Q106180373,Abdel Fattah Hassan,Abdel Fattah Hassan,director,wikidata
+Q27907996,Q10999153,Fouad El Jazairly,Fouad El Jazairly,director,wikidata
+Q27908000,Q42331352,Ahmed Kamel Morsi,Ahmed Kamel Morsi,director,wikidata
+Q27908001,Q582886,Ahmed Badrakhan,Ahmed Badrakhan,director,wikidata
+Q27908002,Q582886,Ahmed Badrakhan,Ahmed Badrakhan,director,wikidata
+Q27908003,Q12181806,Ibrahim Emara,Ibrahim Emara,director,wikidata
+Q27908004,Q41337578,Hussein Fawzi,Hussein Fawzi,director,wikidata
+Q27908005,Q4165417,Youssef Wahbi,Youssef Wahbi,director,wikidata
+Q27908006,Q10999153,Fouad El Jazairly,Fouad El Jazairly,director,wikidata
+Q27908008,Q108562117,Gamal Madkoor,Gamal Madkoor,director,wikidata
+Q27908009,Q16127384,Ḥasan Abd al-Wahhāb,Ḥasan Abd al Wahhāb,director,wikidata
+Q27908010,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q27908011,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q27908012,Q6821893,Ahmed Galal,Ahmed Galal,director,wikidata
+Q27908013,Q12236229,Kamal Selim,Kamal Selim,director,wikidata
+Q27908014,Q3361986,Stefan Rosti,Stefan Rosti,director,wikidata
+Q27908015,Q12236229,Kamal Selim,Kamal Selim,director,wikidata
+Q27908017,Q41337578,Hussein Fawzi,Hussein Fawzi,director,wikidata
+Q27908018,Q54869286,Abbas Kamel,Abbas Kamel,director,wikidata
+Q27908019,Q582886,Ahmed Badrakhan,Ahmed Badrakhan,director,wikidata
+Q27908020,Q3469510,Salah Abu Seif,Salah Abu Seif,director,wikidata
+Q27908021,Q12181806,Ibrahim Emara,Ibrahim Emara,director,wikidata
+Q27914738,Q117860796,Ehab Rady,Ehab Rady,director,wikidata
+Q27914739,Q22928635,Khaled Marei,Khaled Marei,director,wikidata
+Q27914743,Q12227843,Ali Idrees,Ali Idrees,director,wikidata
+Q27914743,Q6542334,Ahmed Shafik Al Qadoumy,Ahmed Shafik Al Qadoumy,director,wikidata
+Q27914746,Q28923615,Magdy Ahmed Ali,Magdy Ahmed Ali,director,wikidata
+Q27966582,Q108762115,Ahmed Yasin,Ahmed Yasin,director,wikidata
+Q28000524,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q28057021,Q110774570,عبد المنعم شكري,عبد المنعم شكري,director,wikidata
+Q28063823,Q3520174,Nasser Hussain,Nasser Hussain,director,wikidata
+Q28063825,Q27909581,Kamla Abou Zekry,Kamla Abou Zekry,director,wikidata
+Q28146762,Q114777400,Ahmad El-Badri,Ahmad El Badri,director,wikidata
+Q28222884,Q5103067,Hassan Youssef,Hassan Youssef,director,wikidata
+Q28222892,Q28529605,Peter Mimi,Peter Mimi,director,wikidata
+Q2824411,Q312611,Youssef Chahine,Youssef Chahine,director,wikidata
+Q282490,Q3296104,Marwan Hamed,Marwan Hamed,director,wikidata
+Q2834252,Q312611,Youssef Chahine,Youssef Chahine,director,wikidata
+Q2834256,Q312611,Youssef Chahine,Youssef Chahine,director,wikidata
+Q28468895,Q6893171,Mohammed Karim,Mohammed Karim,director,wikidata
+Q28468896,Q582886,Ahmed Badrakhan,Ahmed Badrakhan,director,wikidata
+Q28532724,Q6089350,Tarik Saleh,Tarik Saleh,director,wikidata
+Q28542201,Q42331352,Ahmed Kamel Morsi,Ahmed Kamel Morsi,director,wikidata
+Q2859026,Q2723548,Yousry Nasrallah,Yousry Nasrallah,director,wikidata
+Q28648586,Q4165417,Youssef Wahbi,Youssef Wahbi,director,wikidata
+Q28648587,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q28648588,Q42331326,Hassan Hilmy,Hassan Hilmy,director,wikidata
+Q28648592,Q5442273,Togo Mizrahi,Togo Mizrahi,director,wikidata
+Q28648594,Q12236229,Kamal Selim,Kamal Selim,director,wikidata
+Q28648595,Q120070312,Mahmoud Karim,Mahmoud Karim,director,wikidata
+Q28648596,Q5442273,Togo Mizrahi,Togo Mizrahi,director,wikidata
+Q28717635,Q110260344,Ahmed Tharwat,Ahmed Tharwat,director,wikidata
+Q28717636,Q109854755,Nasser Hussein,Nasser Hussein,director,wikidata
+Q28717637,Q12205897,gamal omara,gamal omara,director,wikidata
+Q28717638,Q109854755,Nasser Hussein,Nasser Hussein,director,wikidata
+Q28717641,Q109854755,Nasser Hussein,Nasser Hussein,director,wikidata
+Q28721305,Q2036260,Osvaldo Civirani,Osvaldo Civirani,director,wikidata
+Q28736055,Q6832033,Ibrahim Lama,Ibrahim Lama,director,wikidata
+Q28747762,Q12181806,Ibrahim Emara,Ibrahim Emara,director,wikidata
+Q28807095,Q42331326,Hassan Hilmy,Hassan Hilmy,director,wikidata
+Q28807098,Q41337578,Hussein Fawzi,Hussein Fawzi,director,wikidata
+Q28807100,Q42331326,Hassan Hilmy,Hassan Hilmy,director,wikidata
+Q28807103,Q10999153,Fouad El Jazairly,Fouad El Jazairly,director,wikidata
+Q28807105,Q10999153,Fouad El Jazairly,Fouad El Jazairly,director,wikidata
+Q2883206,Q114915591,Tamer Ezzat,Tamer Ezzat,director,wikidata
+Q28868119,Q42331326,Hassan Hilmy,Hassan Hilmy,director,wikidata
+Q28868120,Q102256607,Omar Gamae,Omar Gamae,director,wikidata
+Q28868121,Q10972466,Ahmed Salem,Ahmed Salem,director,wikidata
+Q28868122,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q28868124,Q12223111,Abdel Alim Khattab,Abdel Alim Khattab,director,wikidata
+Q28868125,Q106594504,Mohamed Abdel Gawad,Mohamed Abdel Gawad,director,wikidata
+Q28868126,Q106594504,Mohamed Abdel Gawad,Mohamed Abdel Gawad,director,wikidata
+Q28868129,Q106594504,Mohamed Abdel Gawad,Mohamed Abdel Gawad,director,wikidata
+Q28868131,Q6821893,Ahmed Galal,Ahmed Galal,director,wikidata
+Q28868132,Q106180373,Abdel Fattah Hassan,Abdel Fattah Hassan,director,wikidata
+Q28868133,Q10999153,Fouad El Jazairly,Fouad El Jazairly,director,wikidata
+Q28868134,Q106180373,Abdel Fattah Hassan,Abdel Fattah Hassan,director,wikidata
+Q28868136,Q12243777,Moataz El Touni,Moataz El Touni,director,wikidata
+Q28923532,Q12228554,Amr Arafa,Amr Arafa,director,wikidata
+Q28923535,Q110082533,Mohamed Ali,Mohamed Ali,director,wikidata
+Q2893901,Q3808279,Jihan El-Tahri,Jihan El Tahri,director,wikidata
+Q2903547,Q7494940,Sherif Arafa,Sherif Arafa,director,wikidata
+Q29245629,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q29245643,Q121336226,Khaled El Halafawy,Khaled El Halafawy,director,wikidata
+Q29245651,Q67823146,Sherif El Bendary,Sherif El Bendary,director,wikidata
+Q29245673,Q3318647,Mohamed Khan,Mohamed Khan,director,wikidata
+Q29245679,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q29245693,Q41337578,Hussein Fawzi,Hussein Fawzi,director,wikidata
+Q29245706,Q54869286,Abbas Kamel,Abbas Kamel,director,wikidata
+Q29245713,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q29245722,Q41337578,Hussein Fawzi,Hussein Fawzi,director,wikidata
+Q29245728,Q10972466,Ahmed Salem,Ahmed Salem,director,wikidata
+Q29416796,Q42331593,Ahmed Khaled Musa,Ahmed Khaled Musa,director,wikidata
+Q2972328,Q312611,Youssef Chahine,Youssef Chahine,director,wikidata
+Q30080702,Q5442273,Togo Mizrahi,Togo Mizrahi,director,wikidata
+Q30082396,Q131381560,Sherif Ismail,Sherif Ismail,director,wikidata
+Q30088593,Q115178735,Anwar El-Shenawy,Anwar El Shenawy,director,wikidata
+Q30314453,Q12247381,Nader Galal,Nader Galal,director,wikidata
+Q30314479,Q10999153,Fouad El Jazairly,Fouad El Jazairly,director,wikidata
+Q30314561,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q30314575,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q3032784,Q312611,Youssef Chahine,Youssef Chahine,director,wikidata
+Q3045007,Q4165393,Hussein Kamal,Hussein Kamal,director,wikidata
+Q3049663,Q21825570,Tahani Rached,Tahani Rached,director,wikidata
+Q30694016,Q17432108,Vedat Örfi Bengü,Vedat Örfi Bengü,director,wikidata
+Q30694016,Q60578622,Widad Orfa,Widad Orfa,director,wikidata
+Q30694016,Q6821893,Ahmed Galal,Ahmed Galal,director,wikidata
+Q3095307,Q114697410,Mai Iskander,Mai Iskander,director,wikidata
+Q3107576,Q21825570,Tahani Rached,Tahani Rached,director,wikidata
+Q31077211,Q11023553,Helmy Rafla,Helmy Rafla,director,wikidata
+Q31077220,Q6771605,Raʼfat Elmihi,Raʼfat Elmihi,director,wikidata
+Q31077274,Q12179142,Ahmed Yehia,Ahmed Yehia,director,wikidata
+Q31077316,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q31077341,Q12251552,Yassin Ismail Yassin,Yassin Ismail Yassin,director,wikidata
+Q31077370,Q12228129,Ali Abdel-Khalek,Ali Abdel Khalek,director,wikidata
+Q31077602,Q2866572,Ashraf Fahmy,Ashraf Fahmy,director,wikidata
+Q3109880,Q312611,Youssef Chahine,Youssef Chahine,director,wikidata
+Q3109880,Q3195985,Khaled Youssef,Khaled Youssef,director,wikidata
+Q3139919,Q114917844,Mohamed Ghazala,Mohamed Ghazala,director,wikidata
+Q3202634,Q312611,Youssef Chahine,Youssef Chahine,director,wikidata
+Q3205314,Q312611,Youssef Chahine,Youssef Chahine,director,wikidata
+Q3213750,Q3335470,Namir Abdel Messeeh,Namir Abdel Messeeh,director,wikidata
+Q3222551,Q312611,Youssef Chahine,Youssef Chahine,director,wikidata
+Q3222820,Q312611,Youssef Chahine,Youssef Chahine,director,wikidata
+Q3224635,Q312611,Youssef Chahine,Youssef Chahine,director,wikidata
+Q3226413,Q312611,Youssef Chahine,Youssef Chahine,director,wikidata
+Q3227217,Q312611,Youssef Chahine,Youssef Chahine,director,wikidata
+Q3275390,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q3275897,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q3289992,Q2723548,Yousry Nasrallah,Yousry Nasrallah,director,wikidata
+Q33327956,Q3422984,Redwan al-Kashif,Redwan al Kashif,director,wikidata
+Q3336317,Q3073556,Fleur Albert,Fleur Albert,director,wikidata
+Q3362712,Q312611,Youssef Chahine,Youssef Chahine,director,wikidata
+Q33899422,Q4120359,Tarek Alarian,Tarek Alarian,director,wikidata
+Q339907,Q2723548,Yousry Nasrallah,Yousry Nasrallah,director,wikidata
+Q339907,Q27909581,Kamla Abou Zekry,Kamla Abou Zekry,director,wikidata
+Q339907,Q3296104,Marwan Hamed,Marwan Hamed,director,wikidata
+Q339907,Q7494940,Sherif Arafa,Sherif Arafa,director,wikidata
+Q3483805,Q312611,Youssef Chahine,Youssef Chahine,director,wikidata
+Q3535843,Q5835747,Maher Sabry,Maher Sabry,director,wikidata
+Q3549113,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q35585241,Q20422996,Mohamed Samy,Mohamed Samy,director,wikidata
+Q35587631,Q7494940,Sherif Arafa,Sherif Arafa,director,wikidata
+Q3569331,Q131340915,Ahmed Khalifa,Ahmed Khalifa,director,wikidata
+Q3574944,Q11018819,Amr Salama,Amr Salama,director,wikidata
+Q3575124,Q100261615,Marianne Khoury,Marianne Khoury,director,wikidata
+Q3575124,Q117859282,Mustafa Hasnaoui,Mustafa Hasnaoui,director,wikidata
+Q35830381,Q5442273,Togo Mizrahi,Togo Mizrahi,director,wikidata
+Q3595507,Q3843438,Mahmood Soliman,Mahmood Soliman,director,wikidata
+Q36015927,Q5442273,Togo Mizrahi,Togo Mizrahi,director,wikidata
+Q3651784,Q4165393,Hussein Kamal,Hussein Kamal,director,wikidata
+Q369495,Q2005799,Ahmad Abdalla,Ahmad Abdalla,director,wikidata
+Q3696421,Q4678933,Adham El Sherif,Adham El Sherif,director,wikidata
+Q3736264,Q3791587,Ibrahim El Batout,Ibrahim El Batout,director,wikidata
+Q38055226,Q41337578,Hussein Fawzi,Hussein Fawzi,director,wikidata
+Q3824182,Q716460,Duccio Tessari,Duccio Tessari,director,wikidata
+Q38905900,Q312611,Youssef Chahine,Youssef Chahine,director,wikidata
+Q39047277,Q11018819,Amr Salama,Amr Salama,director,wikidata
+Q40376283,Q115079424,Mahmoud Kamel,Mahmoud Kamel,director,wikidata
+Q40380141,Q106594498,Sameh Abdulaziz,Sameh Abdulaziz,director,wikidata
+Q406557,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q4118639,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q4118714,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q4120222,Q312611,Youssef Chahine,Youssef Chahine,director,wikidata
+Q4164788,Q4118661,Samir Seif,Samir Seif,director,wikidata
+Q4166116,Q3318647,Mohamed Khan,Mohamed Khan,director,wikidata
+Q41796117,Q4118661,Samir Seif,Samir Seif,director,wikidata
+Q41796120,Q12247381,Nader Galal,Nader Galal,director,wikidata
+Q41796121,Q12251660,Yehia El Alami,Yehia El Alami,director,wikidata
+Q41796123,Q12247381,Nader Galal,Nader Galal,director,wikidata
+Q41796125,Q12241138,محمود أباظة,محمود اباظه,director,wikidata
+Q41796126,Q3380886,Ezz El Dine Zulficar,Ezz El Dine Zulficar,director,wikidata
+Q41796128,Q12181806,Ibrahim Emara,Ibrahim Emara,director,wikidata
+Q41796129,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q41796130,Q102256607,Omar Gamae,Omar Gamae,director,wikidata
+Q41796131,Q6832033,Ibrahim Lama,Ibrahim Lama,director,wikidata
+Q41796132,Q6832033,Ibrahim Lama,Ibrahim Lama,director,wikidata
+Q41796133,Q12234337,Kamel El-Telmissany,Kamel El Telmissany,director,wikidata
+Q41796134,Q106594504,Mohamed Abdel Gawad,Mohamed Abdel Gawad,director,wikidata
+Q41796135,Q106180373,Abdel Fattah Hassan,Abdel Fattah Hassan,director,wikidata
+Q41796136,Q4165417,Youssef Wahbi,Youssef Wahbi,director,wikidata
+Q41796137,Q3380886,Ezz El Dine Zulficar,Ezz El Dine Zulficar,director,wikidata
+Q41796139,Q3469510,Salah Abu Seif,Salah Abu Seif,director,wikidata
+Q41796140,Q12208215,Hussein Sedki,Hussein Sedki,director,wikidata
+Q41796142,Q10999153,Fouad El Jazairly,Fouad El Jazairly,director,wikidata
+Q41796143,Q106180373,Abdel Fattah Hassan,Abdel Fattah Hassan,director,wikidata
+Q41796144,Q12181806,Ibrahim Emara,Ibrahim Emara,director,wikidata
+Q41796145,Q108562117,Gamal Madkoor,Gamal Madkoor,director,wikidata
+Q41796146,Q54869286,Abbas Kamel,Abbas Kamel,director,wikidata
+Q41796149,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q41796150,Q3296104,Marwan Hamed,Marwan Hamed,director,wikidata
+Q41796153,Q42331326,Hassan Hilmy,Hassan Hilmy,director,wikidata
+Q41796154,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q41796156,Q3469510,Salah Abu Seif,Salah Abu Seif,director,wikidata
+Q41796157,Q11023553,Helmy Rafla,Helmy Rafla,director,wikidata
+Q41796158,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q41796159,Q11023553,Helmy Rafla,Helmy Rafla,director,wikidata
+Q41796160,Q3380886,Ezz El Dine Zulficar,Ezz El Dine Zulficar,director,wikidata
+Q41796161,Q106180373,Abdel Fattah Hassan,Abdel Fattah Hassan,director,wikidata
+Q41796162,Q4884383,Mahmoud Zulfikar,Mahmoud Zulfikar,director,wikidata
+Q41796163,Q12234337,Kamel El-Telmissany,Kamel El Telmissany,director,wikidata
+Q41796165,Q106594504,Mohamed Abdel Gawad,Mohamed Abdel Gawad,director,wikidata
+Q41796166,Q106518466,El-Sayed Ziada,El Sayed Ziada,director,wikidata
+Q41796167,Q12251660,Yehia El Alami,Yehia El Alami,director,wikidata
+Q41796168,Q4884383,Mahmoud Zulfikar,Mahmoud Zulfikar,director,wikidata
+Q41796169,Q4695780,Ahmad Diyaeldin,Ahmad Diyaeldin,director,wikidata
+Q41796170,Q12208215,Hussein Sedki,Hussein Sedki,director,wikidata
+Q41796171,Q11023553,Helmy Rafla,Helmy Rafla,director,wikidata
+Q41796172,Q106180373,Abdel Fattah Hassan,Abdel Fattah Hassan,director,wikidata
+Q41796173,Q20393511,Hassan Reda,Hassan Reda,director,wikidata
+Q41796174,Q42331326,Hassan Hilmy,Hassan Hilmy,director,wikidata
+Q41796178,Q10972466,Ahmed Salem,Ahmed Salem,director,wikidata
+Q41796179,Q4695780,Ahmad Diyaeldin,Ahmad Diyaeldin,director,wikidata
+Q41796180,Q20393511,Hassan Reda,Hassan Reda,director,wikidata
+Q41796181,Q12207855,حسن إبراهيم,حسن ابراهيم,director,wikidata
+Q41796181,Q4165393,Hussein Kamal,Hussein Kamal,director,wikidata
+Q41796183,Q11023553,Helmy Rafla,Helmy Rafla,director,wikidata
+Q41796187,Q12234337,Kamel El-Telmissany,Kamel El Telmissany,director,wikidata
+Q41796188,Q6893171,Mohammed Karim,Mohammed Karim,director,wikidata
+Q41796189,Q4884383,Mahmoud Zulfikar,Mahmoud Zulfikar,director,wikidata
+Q41796191,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q41796194,Q42331352,Ahmed Kamel Morsi,Ahmed Kamel Morsi,director,wikidata
+Q41796196,Q10999153,Fouad El Jazairly,Fouad El Jazairly,director,wikidata
+Q41796197,Q10959821,Mahmoud Ismail,Mahmoud Ismail,director,wikidata
+Q41796198,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q41903976,Q63122633,Sophie Boutros,Sophie Boutros,director,wikidata
+Q42041689,Q41337578,Hussein Fawzi,Hussein Fawzi,director,wikidata
+Q42045818,Q41337578,Hussein Fawzi,Hussein Fawzi,director,wikidata
+Q42046450,Q41337578,Hussein Fawzi,Hussein Fawzi,director,wikidata
+Q42152588,Q3296104,Marwan Hamed,Marwan Hamed,director,wikidata
+Q42342879,Q4165393,Hussein Kamal,Hussein Kamal,director,wikidata
+Q42342890,Q6771605,Raʼfat Elmihi,Raʼfat Elmihi,director,wikidata
+Q42342898,Q28529605,Peter Mimi,Peter Mimi,director,wikidata
+Q42342899,Q115223326,Hani Hamdi,Hani Hamdi,director,wikidata
+Q42342928,Q122167082,Shadi Ali,Shadi Ali,director,wikidata
+Q42342935,Q10974443,Ali Reda,Ali Reda,director,wikidata
+Q42342942,Q122789357,Ehab Abdellateef,Ehab Abdellateef,director,wikidata
+Q42342949,Q106180373,Abdel Fattah Hassan,Abdel Fattah Hassan,director,wikidata
+Q42342951,Q16127384,Ḥasan Abd al-Wahhāb,Ḥasan Abd al Wahhāb,director,wikidata
+Q42342953,Q106594504,Mohamed Abdel Gawad,Mohamed Abdel Gawad,director,wikidata
+Q42342956,Q6821893,Ahmed Galal,Ahmed Galal,director,wikidata
+Q42342960,Q106180373,Abdel Fattah Hassan,Abdel Fattah Hassan,director,wikidata
+Q42342962,Q6832033,Ibrahim Lama,Ibrahim Lama,director,wikidata
+Q42342965,Q6832033,Ibrahim Lama,Ibrahim Lama,director,wikidata
+Q42342970,Q4695780,Ahmad Diyaeldin,Ahmad Diyaeldin,director,wikidata
+Q42342971,Q42331352,Ahmed Kamel Morsi,Ahmed Kamel Morsi,director,wikidata
+Q42342972,Q3380886,Ezz El Dine Zulficar,Ezz El Dine Zulficar,director,wikidata
+Q42342973,Q12181806,Ibrahim Emara,Ibrahim Emara,director,wikidata
+Q42342981,Q106180373,Abdel Fattah Hassan,Abdel Fattah Hassan,director,wikidata
+Q42342983,Q42331326,Hassan Hilmy,Hassan Hilmy,director,wikidata
+Q42342987,Q5709857,Helmy Halim,Helmy Halim,director,wikidata
+Q42342995,Q110517739,Farid El Guindi,Farid El Guindi,director,wikidata
+Q42343000,Q12181806,Ibrahim Emara,Ibrahim Emara,director,wikidata
+Q42343012,Q10959821,Mahmoud Ismail,Mahmoud Ismail,director,wikidata
+Q42343013,Q42331326,Hassan Hilmy,Hassan Hilmy,director,wikidata
+Q42343014,Q20393511,Hassan Reda,Hassan Reda,director,wikidata
+Q42343015,Q106180373,Abdel Fattah Hassan,Abdel Fattah Hassan,director,wikidata
+Q42343025,Q12208215,Hussein Sedki,Hussein Sedki,director,wikidata
+Q42343033,Q4695780,Ahmad Diyaeldin,Ahmad Diyaeldin,director,wikidata
+Q42343034,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q42343037,Q1302044,Seif Eddine Shawkat,Seif Eddine Shawkat,director,wikidata
+Q42343038,Q54869286,Abbas Kamel,Abbas Kamel,director,wikidata
+Q42343039,Q54869286,Abbas Kamel,Abbas Kamel,director,wikidata
+Q42343044,Q106594504,Mohamed Abdel Gawad,Mohamed Abdel Gawad,director,wikidata
+Q42343045,Q5442273,Togo Mizrahi,Togo Mizrahi,director,wikidata
+Q42343056,Q12181806,Ibrahim Emara,Ibrahim Emara,director,wikidata
+Q42343061,Q12181806,Ibrahim Emara,Ibrahim Emara,director,wikidata
+Q42343063,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q42343067,Q12181806,Ibrahim Emara,Ibrahim Emara,director,wikidata
+Q42343087,Q42331326,Hassan Hilmy,Hassan Hilmy,director,wikidata
+Q42343088,Q106180373,Abdel Fattah Hassan,Abdel Fattah Hassan,director,wikidata
+Q42343090,Q54869286,Abbas Kamel,Abbas Kamel,director,wikidata
+Q42343126,Q13142066,Kamal Attia,Kamal Attia,director,wikidata
+Q4267252,Q3318647,Mohamed Khan,Mohamed Khan,director,wikidata
+Q4276742,Q7494940,Sherif Arafa,Sherif Arafa,director,wikidata
+Q4305914,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q43061164,Q42331352,Ahmed Kamel Morsi,Ahmed Kamel Morsi,director,wikidata
+Q43061185,Q12178949,Ahmed Saleh,Ahmed Saleh,director,wikidata
+Q43061187,Q120070229,Sara Wafiq,Sara Wafiq,director,wikidata
+Q43061189,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q4310559,Q22928635,Khaled Marei,Khaled Marei,director,wikidata
+Q43133786,Q16127623,Hussein Helmy El Mohandes,Hussein Helmy El Mohandes,director,wikidata
+Q43133791,Q11155705,Elsayyed Bedeer,Elsayyed Bedeer,director,wikidata
+Q43133798,Q11155705,Elsayyed Bedeer,Elsayyed Bedeer,director,wikidata
+Q43133803,Q11023553,Helmy Rafla,Helmy Rafla,director,wikidata
+Q43133817,Q106908515,Mohamed Bassiouny,Mohamed Bassiouny,director,wikidata
+Q43133823,Q114558214,Nagdi Hafez,Nagdi Hafez,director,wikidata
+Q43133828,Q4695780,Ahmad Diyaeldin,Ahmad Diyaeldin,director,wikidata
+Q43302439,Q2869336,Atef Salem,Atef Salem,director,wikidata
+Q4339302,Q4074758,Edgar Baghdasaryan,Edgar Baghdasaryan,director,wikidata
+Q4356136,Q12250381,Wael Ehsan,Wael Ehsan,director,wikidata
+Q4539303,Q3361991,Anwar Wagdi,Anwar Wagdi,director,wikidata
+Q4546023,Q12179122,Ahmed Nader Galal,Ahmed Nader Galal,director,wikidata
+Q4656471,Q117860796,Ehab Rady,Ehab Rady,director,wikidata
+Q4658617,Q582886,Ahmed Badrakhan,Ahmed Badrakhan,director,wikidata
+Q4660747,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q4661011,Q108562117,Gamal Madkoor,Gamal Madkoor,director,wikidata
+Q4670423,Q3380886,Ezz El Dine Zulficar,Ezz El Dine Zulficar,director,wikidata
+Q4702336,Q7494940,Sherif Arafa,Sherif Arafa,director,wikidata
+Q4702789,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q4702833,Q3743671,Kamal El Sheikh,Kamal El Sheikh,director,wikidata
+Q4703119,Q6818154,Ali Badrakhan,Ali Badrakhan,director,wikidata
+Q4703359,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q4703372,Q11155705,Elsayyed Bedeer,Elsayyed Bedeer,director,wikidata
+Q4703957,Q4118661,Samir Seif,Samir Seif,director,wikidata
+Q4703985,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q4704628,Q3469510,Salah Abu Seif,Salah Abu Seif,director,wikidata
+Q4749885,Q312611,Youssef Chahine,Youssef Chahine,director,wikidata
+Q4750524,Q3380886,Ezz El Dine Zulficar,Ezz El Dine Zulficar,director,wikidata
+Q4781638,Q3380886,Ezz El Dine Zulficar,Ezz El Dine Zulficar,director,wikidata
+Q4781643,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q4787765,Q3743671,Kamal El Sheikh,Kamal El Sheikh,director,wikidata
+Q4804116,Q22928635,Khaled Marei,Khaled Marei,director,wikidata
+Q48045800,Q28529605,Peter Mimi,Peter Mimi,director,wikidata
+Q4807393,Q11018819,Amr Salama,Amr Salama,director,wikidata
+Q4808294,Q12249658,Hala Khalil,Hala Khalil,director,wikidata
+Q4813273,Q108562117,Gamal Madkoor,Gamal Madkoor,director,wikidata
+Q4831883,Q5709857,Helmy Halim,Helmy Halim,director,wikidata
+Q4848524,Q3380886,Ezz El Dine Zulficar,Ezz El Dine Zulficar,director,wikidata
+Q4849764,Q106282262,Amr Bayoumi,Amr Bayoumi,director,wikidata
+Q4867869,Q4695980,Ahmed Rashwan,Ahmed Rashwan,director,wikidata
+Q4904030,Q3469510,Salah Abu Seif,Salah Abu Seif,director,wikidata
+Q4939003,Q22928635,Khaled Marei,Khaled Marei,director,wikidata
+Q4984665,Q3318647,Mohamed Khan,Mohamed Khan,director,wikidata
+Q5010208,Q6823836,Osama Fawzi,Osama Fawzi,director,wikidata
+Q5017745,Q3469510,Salah Abu Seif,Salah Abu Seif,director,wikidata
+Q5017757,Q66087944,Hesham Issawi,Hesham Issawi,director,wikidata
+Q50230828,Q28923595,Omar Abdel Aziz,Omar Abdel Aziz,director,wikidata
+Q5036904,Q6967265,Nasr Mahrous,Nasr Mahrous,director,wikidata
+Q5066812,Q6818154,Ali Badrakhan,Ali Badrakhan,director,wikidata
+Q5087239,Q3743671,Kamal El Sheikh,Kamal El Sheikh,director,wikidata
+Q5103028,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q5103086,Q5073156,Sandra Nashaat,Sandra Nashaat,director,wikidata
+Q5162687,Q3469510,Salah Abu Seif,Salah Abu Seif,director,wikidata
+Q51834948,Q52083815,Abu Bakr Shawky,Abu Bakr Shawky,director,wikidata
+Q5215288,Q2723548,Yousry Nasrallah,Yousry Nasrallah,director,wikidata
+Q5217057,Q6799396,Said Hamed,Said Hamed,director,wikidata
+Q5243249,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q5288753,Q3195985,Khaled Youssef,Khaled Youssef,director,wikidata
+Q5306626,Q5073156,Sandra Nashaat,Sandra Nashaat,director,wikidata
+Q5315284,Q6893171,Mohammed Karim,Mohammed Karim,director,wikidata
+Q53267047,Q122167082,Shadi Ali,Shadi Ali,director,wikidata
+Q5350825,Q12236229,Kamal Selim,Kamal Selim,director,wikidata
+Q5351536,Q2723548,Yousry Nasrallah,Yousry Nasrallah,director,wikidata
+Q5374095,Q4165393,Hussein Kamal,Hussein Kamal,director,wikidata
+Q5396661,Q12227843,Ali Idrees,Ali Idrees,director,wikidata
+Q5465614,Q7494940,Sherif Arafa,Sherif Arafa,director,wikidata
+Q5469472,Q312611,Youssef Chahine,Youssef Chahine,director,wikidata
+Q54863864,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q54863867,Q6812871,Abdul Rahman Khamisi,Abdul Rahman Khamisi,director,wikidata
+Q54863872,Q6832033,Ibrahim Lama,Ibrahim Lama,director,wikidata
+Q54863874,Q106518466,El-Sayed Ziada,El Sayed Ziada,director,wikidata
+Q54863875,Q122389622,Akram Farouq,Akram Farouq,director,wikidata
+Q54863886,Q28529605,Peter Mimi,Peter Mimi,director,wikidata
+Q54863888,Q94189436,Khaled Diab,Khaled Diab,director,wikidata
+Q54863892,Q12251660,Yehia El Alami,Yehia El Alami,director,wikidata
+Q54863897,Q120070312,Mahmoud Karim,Mahmoud Karim,director,wikidata
+Q54863917,Q6853886,محمد سعيد,محمد سعيد,director,wikidata
+Q54863931,Q72925522,Sherif Hamouda,Sherif Hamouda,director,wikidata
+Q54863939,Q3743671,Kamal El Sheikh,Kamal El Sheikh,director,wikidata
+Q54863940,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q54863946,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q54863955,Q130425486,Ihab Lamey,Ihab Lamey,director,wikidata
+Q54863960,Q11023553,Helmy Rafla,Helmy Rafla,director,wikidata
+Q54871019,Q28923595,Omar Abdel Aziz,Omar Abdel Aziz,director,wikidata
+Q54874531,Q122167790,Waleed El Halafawy,Waleed El Halafawy,director,wikidata
+Q55386247,Q6832033,Ibrahim Lama,Ibrahim Lama,director,wikidata
+Q55386248,Q6821893,Ahmed Galal,Ahmed Galal,director,wikidata
+Q55386254,Q11023553,Helmy Rafla,Helmy Rafla,director,wikidata
+Q55386259,Q4695780,Ahmad Diyaeldin,Ahmad Diyaeldin,director,wikidata
+Q55390292,Q6101954,Hulki Saner,Hulki Saner,director,wikidata
+Q55567072,Q12239973,Mohammed El Naggar,Mohammed El Naggar,director,wikidata
+Q556727,Q43032620,Khaled El Hagar,Khaled El Hagar,director,wikidata
+Q5573100,Q3791587,Ibrahim El Batout,Ibrahim El Batout,director,wikidata
+Q55800988,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q55978657,Q55978619,Ahmed Nader,Ahmed Nader,director,wikidata
+Q56250214,Q20393371,Hasan Elsifi,Hasan Elsifi,director,wikidata
+Q56250221,Q16128446,Youssef Maalouf,Youssef Maalouf,director,wikidata
+Q56250235,Q4119412,Hassan el-Imam,Hassan el Imam,director,wikidata
+Q56250237,Q108762115,Ahmed Yasin,Ahmed Yasin,director,wikidata
+Q56281825,Q2005799,Ahmad Abdalla,Ahmad Abdalla,director,wikidata
+Q56376599,Q60578794,حمادة عبد الوهاب,حماده عبد الوهاب,director,wikidata
+Q56376608,Q1302044,Seif Eddine Shawkat,Seif Eddine Shawkat,director,wikidata
+Q56419261,Q21825570,Tahani Rached,Tahani Rached,director,wikidata
+Q5642323,Q7494940,Sherif Arafa,Sherif Arafa,director,wikidata
+Q56452546,Q56334062,Sam Abbas,Sam Abbas,director,wikidata
+Q56490088,Q27050859,Fern Silva,Fern Silva,director,wikidata
+Q5785913,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q58331330,Q121336226,Khaled El Halafawy,Khaled El Halafawy,director,wikidata
+Q5874617,Q3743671,Kamal El Sheikh,Kamal El Sheikh,director,wikidata
+Q5874818,Q3743671,Kamal El Sheikh,Kamal El Sheikh,director,wikidata
+Q594236,Q7681143,Tamer El Said,Tamer El Said,director,wikidata
+Q5979565,Q6799478,Said Marzouk,Said Marzouk,director,wikidata
+Q5979809,Q3743671,Kamal El Sheikh,Kamal El Sheikh,director,wikidata
+Q5989189,Q3469510,Salah Abu Seif,Salah Abu Seif,director,wikidata
+Q6005363,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q60371602,Q38054688,Johanna Domke,Johanna Domke,director,wikidata
+Q60371602,Q60371826,Marouan Omara,Marouan Omara,director,wikidata
+Q603857,Q113628,Idrissa Ouédraogo,Idrissa Ouédraogo,director,wikidata
+Q603857,Q295093,Claude Lelouch,Claude Lelouch,director,wikidata
+Q603857,Q309950,Shohei Imamura,Shohei Imamura,director,wikidata
+Q603857,Q312611,Youssef Chahine,Youssef Chahine,director,wikidata
+Q603857,Q313497,Danis Tanović,Danis Tanović,director,wikidata
+Q603857,Q432709,Samira Makhmalbaf,Samira Makhmalbaf,director,wikidata
+Q603857,Q466320,Mira Nair,Mira Nair,director,wikidata
+Q603857,Q474262,Amos Gitai,Amos Gitai,director,wikidata
+Q603857,Q44221,Sean Penn,Sean Penn,director,wikidata
+Q603857,Q55215,Alejandro González Iñárritu,Alejandro González Iñárritu,director,wikidata
+Q603857,Q55238,Ken Loach,Ken Loach,director,wikidata
+Q60573082,Q6853848,Mohamed Rady,Mohamed Rady,director,wikidata
+Q60575778,Q64681578,Abdel Latif Zaky,Abdel Latif Zaky,director,wikidata
+Q60576357,Q28529605,Peter Mimi,Peter Mimi,director,wikidata
+Q60576385,Q28923595,Omar Abdel Aziz,Omar Abdel Aziz,director,wikidata
+Q60576421,Q72925522,Sherif Hamouda,Sherif Hamouda,director,wikidata
+Q60576426,Q12178530,Ahmed El Gendy,Ahmed El Gendy,director,wikidata
+Q60576813,Q12228549,Amr Salah,Amr Salah,director,wikidata
+Q6058105,Q6101954,Hulki Saner,Hulki Saner,director,wikidata
+Q6069504,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q61358260,Q72925522,Sherif Hamouda,Sherif Hamouda,director,wikidata
+Q61672698,Q61671967,Fawzi Saleh,Fawzi Saleh,director,wikidata
+Q61726934,Q61725717,Anna Roussillon,Anna Roussillon,director,wikidata
+Q62017975,Q3195985,Khaled Youssef,Khaled Youssef,director,wikidata
+Q62399034,Q6821893,Ahmed Galal,Ahmed Galal,director,wikidata
+Q630201,Q6081812,Islam el Azzazi,Islam el Azzazi,director,wikidata
+Q63122529,Q3296104,Marwan Hamed,Marwan Hamed,director,wikidata
+Q63122626,Q11023553,Helmy Rafla,Helmy Rafla,director,wikidata
+Q63685691,Q20422996,Mohamed Samy,Mohamed Samy,director,wikidata
+Q6382504,Q12179122,Ahmed Nader Galal,Ahmed Nader Galal,director,wikidata
+Q6400113,Q2869336,Atef Salem,Atef Salem,director,wikidata
+Q6402934,Q3380886,Ezz El Dine Zulficar,Ezz El Dine Zulficar,director,wikidata
+Q6435855,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q6435865,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q6442646,Q42331352,Ahmed Kamel Morsi,Ahmed Kamel Morsi,director,wikidata
+Q64451777,Q12250381,Wael Ehsan,Wael Ehsan,director,wikidata
+Q64452613,Q114777400,Ahmad El-Badri,Ahmad El Badri,director,wikidata
+Q6446541,Q4165417,Youssef Wahbi,Youssef Wahbi,director,wikidata
+Q6448829,Q113443078,Samir Khoury,Samir Khoury,director,wikidata
+Q6461037,Q3469510,Salah Abu Seif,Salah Abu Seif,director,wikidata
+Q6465562,Q16124153,Ayman Makram,Ayman Makram,director,wikidata
+Q64678988,Q12247381,Nader Galal,Nader Galal,director,wikidata
+Q64678992,Q35367484,Adel Sadeq,Adel Sadeq,director,wikidata
+Q64678999,Q110082533,Mohamed Ali,Mohamed Ali,director,wikidata
+Q64679004,Q6821893,Ahmed Galal,Ahmed Galal,director,wikidata
+Q64679009,Q4120359,Tarek Alarian,Tarek Alarian,director,wikidata
+Q64679010,Q106594498,Sameh Abdulaziz,Sameh Abdulaziz,director,wikidata
+Q64681191,Q121336226,Khaled El Halafawy,Khaled El Halafawy,director,wikidata
+Q64681202,Q122167082,Shadi Ali,Shadi Ali,director,wikidata
+Q6481882,Q12223419,Abdellah Mesbahi,Abdellah Mesbahi,director,wikidata
+Q6481928,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q6486967,Q12213023,Ramy Imam,Ramy Imam,director,wikidata
+Q6487269,Q12247381,Nader Galal,Nader Galal,director,wikidata
+Q6487335,Q115178735,Anwar El-Shenawy,Anwar El Shenawy,director,wikidata
+Q6488034,Q12179034,Ahmed Fouad,Ahmed Fouad,director,wikidata
+Q6488304,Q12243777,Moataz El Touni,Moataz El Touni,director,wikidata
+Q6488924,Q3469510,Salah Abu Seif,Salah Abu Seif,director,wikidata
+Q6488946,Q4884383,Mahmoud Zulfikar,Mahmoud Zulfikar,director,wikidata
+Q6491767,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q6491818,Q12216096,Said El Marouk,Said El Marouk,director,wikidata
+Q6491987,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q6494505,Q3743671,Kamal El Sheikh,Kamal El Sheikh,director,wikidata
+Q65228311,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q6529641,Q12179034,Ahmed Fouad,Ahmed Fouad,director,wikidata
+Q6529759,Q12179146,Ahmed Yousry,Ahmed Yousry,director,wikidata
+Q6529968,Q12238850,Magdy El Hawary,Magdy El Hawary,director,wikidata
+Q6530151,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q6530313,Q117810842,Ismail Farouk,Ismail Farouk,director,wikidata
+Q6530494,Q106268546,Amir Ramses,Amir Ramses,director,wikidata
+Q6530797,Q582886,Ahmed Badrakhan,Ahmed Badrakhan,director,wikidata
+Q6532074,Q106908515,Mohamed Bassiouny,Mohamed Bassiouny,director,wikidata
+Q6532557,Q117810842,Ismail Farouk,Ismail Farouk,director,wikidata
+Q6534397,Q12228554,Amr Arafa,Amr Arafa,director,wikidata
+Q65350720,Q10989060,Youssef Francis,Youssef Francis,director,wikidata
+Q6535296,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q6536999,Q7494940,Sherif Arafa,Sherif Arafa,director,wikidata
+Q6538067,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q6540229,Q3195946,Khairy Beshara,Khairy Beshara,director,wikidata
+Q6541557,Q5103067,Hassan Youssef,Hassan Youssef,director,wikidata
+Q6541864,Q4118661,Samir Seif,Samir Seif,director,wikidata
+Q6543367,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q6543384,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q6543388,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q6543395,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q65553949,Q120070312,Mahmoud Karim,Mahmoud Karim,director,wikidata
+Q65556678,Q12228129,Ali Abdel-Khalek,Ali Abdel Khalek,director,wikidata
+Q65557355,Q22928635,Khaled Marei,Khaled Marei,director,wikidata
+Q65960513,Q7494940,Sherif Arafa,Sherif Arafa,director,wikidata
+Q66458957,Q4118661,Samir Seif,Samir Seif,director,wikidata
+Q66547854,Q28923595,Omar Abdel Aziz,Omar Abdel Aziz,director,wikidata
+Q66625860,Q2868807,Atef El Tayeb,Atef El Tayeb,director,wikidata
+Q66626408,Q17276552,Medhat El Sebaay,Medhat El Sebaay,director,wikidata
+Q66753138,Q97158694,Moustafa Nouraldeen,Moustafa Nouraldeen,director,wikidata
+Q67130211,Q114116648,Mohammed Hamdi,Mohammed Hamdi,director,wikidata
+Q6728042,Q22930576,Mohsen Ahmed,Mohsen Ahmed,director,wikidata
+Q6729989,Q6896579,Hosameldin Mostafa,Hosameldin Mostafa,director,wikidata
+Q6753702,Q3318647,Mohamed Khan,Mohamed Khan,director,wikidata
+Q6794324,Q3380886,Ezz El Dine Zulficar,Ezz El Dine Zulficar,director,wikidata
+Q68168220,Q12247381,Nader Galal,Nader Galal,director,wikidata
+Q68168746,Q12247381,Nader Galal,Nader Galal,director,wikidata
+Q68168930,Q112686603,أحمد صقر,احمد صقر,director,wikidata
+Q68171493,Q3015842,Daoud Abdel Sayed,Daoud Abdel Sayed,director,wikidata
+Q6821824,Q3015842,Daoud Abdel Sayed,Daoud Abdel Sayed,director,wikidata
+Q6845223,Q110149021,Said Tantawi,Said Tantawi,director,wikidata
+Q6890293,Q16127623,Hussein Helmy El Mohandes,Hussein Helmy El Mohandes,director,wikidata
+Q6917504,Q2869336,Atef Salem,Atef Salem,director,wikidata
+Q6946635,Q6799478,Said Marzouk,Said Marzouk,director,wikidata
+Q6967610,Q12240881,Mohammed Fadel,Mohammed Fadel,director,wikidata
+Q70491721,Q28054063,Amal Ramsis,Amal Ramsis,director,wikidata
+Q7049810,Q12250381,Wael Ehsan,Wael Ehsan,director,wikidata
+Q70636325,Q28054063,Amal Ramsis,Amal Ramsis,director,wikidata
+Q7063885,Q42331326,Hassan Hilmy,Hassan Hilmy,director,wikidata
+Q71421636,Q28054063,Amal Ramsis,Amal Ramsis,director,wikidata
+Q7204307,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q7300890,Q117861462,Mohamed Gomaa,Mohamed Gomaa,director,wikidata
+Q7317188,Q3318647,Mohamed Khan,Mohamed Khan,director,wikidata
+Q7429157,Q12228090,Ali Ragab,Ali Ragab,director,wikidata
+Q7429382,Q3743671,Kamal El Sheikh,Kamal El Sheikh,director,wikidata
+Q7529887,Q312611,Youssef Chahine,Youssef Chahine,director,wikidata
+Q7532014,Q42331352,Ahmed Kamel Morsi,Ahmed Kamel Morsi,director,wikidata
+Q765535,Q312611,Youssef Chahine,Youssef Chahine,director,wikidata
+Q7675653,Q11018819,Amr Salama,Amr Salama,director,wikidata
+Q7675653,Q2005799,Ahmad Abdalla,Ahmad Abdalla,director,wikidata
+Q7685742,Q3380886,Ezz El Dine Zulficar,Ezz El Dine Zulficar,director,wikidata
+Q7694473,Q4695780,Ahmad Diyaeldin,Ahmad Diyaeldin,director,wikidata
+Q76973727,Q12216096,Said El Marouk,Said El Marouk,director,wikidata
+Q7712492,Q3469510,Salah Abu Seif,Salah Abu Seif,director,wikidata
+Q7713768,Q4165417,Youssef Wahbi,Youssef Wahbi,director,wikidata
+Q7715170,Q113585888,Adeladeeb,Adeladeeb,director,wikidata
+Q7715170,Q12222170,Adel Adeeb,Adel Adeeb,director,wikidata
+Q7716309,Q12178582,Ahmed El-Sabawy,Ahmed El Sabawy,director,wikidata
+Q7716477,Q4118661,Samir Seif,Samir Seif,director,wikidata
+Q7728871,Q12227843,Ali Idrees,Ali Idrees,director,wikidata
+Q7740990,Q6818154,Ali Badrakhan,Ali Badrakhan,director,wikidata
+Q7752077,Q3469510,Salah Abu Seif,Salah Abu Seif,director,wikidata
+Q7761028,Q3380886,Ezz El Dine Zulficar,Ezz El Dine Zulficar,director,wikidata
+Q7769679,Q3469510,Salah Abu Seif,Salah Abu Seif,director,wikidata
+Q7770010,Q4695404,Ahmad Maher,Ahmad Maher,director,wikidata
+Q78803177,Q12208113,Hussein al-Imam,Hussein al Imam,director,wikidata
+Q7919806,Q12179022,Ahmed Awad,Ahmed Awad,director,wikidata
+Q7919811,Q3361991,Anwar Wagdi,Anwar Wagdi,director,wikidata
+Q79353296,Q64681578,Abdel Latif Zaky,Abdel Latif Zaky,director,wikidata
+Q79359841,Q79351454,Amjad Abu Alala,Amjad Abu Alala,director,wikidata
+Q7980486,Q7494940,Sherif Arafa,Sherif Arafa,director,wikidata
+Q7993228,Q12223419,Abdellah Mesbahi,Abdellah Mesbahi,director,wikidata
+Q7997601,Q3743671,Kamal El Sheikh,Kamal El Sheikh,director,wikidata
+Q80716356,Q54875372,Mohammed Shebl,Mohammed Shebl,director,wikidata
+Q85278458,Q106871732,حسن رمزي,حسن رمزي,director,wikidata
+Q85278461,Q5956791,Manoochehr Nozari,Manoochehr Nozari,director,wikidata
+Q85278511,Q112031853,تيسير عبود,تيسير عبود,director,wikidata
+Q85278532,Q2869336,Atef Salem,Atef Salem,director,wikidata
+Q85278558,Q13142066,Kamal Attia,Kamal Attia,director,wikidata
+Q85278577,Q114686193,Al-Saeed Mustafa,Al Saeed Mustafa,director,wikidata
+Q85278581,Q115079424,Mahmoud Kamel,Mahmoud Kamel,director,wikidata
+Q85278593,Q16124153,Ayman Makram,Ayman Makram,director,wikidata
+Q85278602,Q3339525,Niazi Mostafa,Niazi Mostafa,director,wikidata
+Q85757767,Q67823146,Sherif El Bendary,Sherif El Bendary,director,wikidata
+Q85870646,Q12243777,Moataz El Touni,Moataz El Touni,director,wikidata
+Q85871163,Q12198519,Bashir El Deek,Bashir El Deek,director,wikidata
+Q85871351,Q1302044,Seif Eddine Shawkat,Seif Eddine Shawkat,director,wikidata
+Q86529063,Q12247381,Nader Galal,Nader Galal,director,wikidata
+Q88874318,Q88691777,Sandra Gysi,Sandra Gysi,director,wikidata
+Q8973124,Q2749095,Fatin Abdelwehab,Fatin Abdelwehab,director,wikidata
+Q909465,Q12213023,Ramy Imam,Ramy Imam,director,wikidata
+Q91950946,Q3132612,Henry Barakat,Henry Barakat,director,wikidata
+Q94848236,Q4884383,Mahmoud Zulfikar,Mahmoud Zulfikar,director,wikidata
+Q95978865,Q95662191,Zeina Durra,Zeina Durra,director,wikidata
+Q96096564,Q12240707,Mohamed Abdelaziz,Mohamed Abdelaziz,director,wikidata
+Q96179282,Q5103067,Hassan Youssef,Hassan Youssef,director,wikidata
+Q96406049,Q19938246,Ayten Amin,Ayten Amin,director,wikidata
+Q97029944,Q3296104,Marwan Hamed,Marwan Hamed,director,wikidata
+Q97160259,Q2869336,Atef Salem,Atef Salem,director,wikidata
+Q97279226,Q97278894,يوسف أبو سيف,يوسف ابو سيف,director,wikidata
+Q97279789,Q12178582,Ahmed El-Sabawy,Ahmed El Sabawy,director,wikidata
+Q97365067,Q2869336,Atef Salem,Atef Salem,director,wikidata
+Q97487870,Q4884383,Mahmoud Zulfikar,Mahmoud Zulfikar,director,wikidata
+Q97607270,Q79351816,Mohamed Abou-Seif,Mohamed Abou Seif,director,wikidata
+Q97789154,Q106871732,حسن رمزي,حسن رمزي,director,wikidata
+Q98075925,Q4884383,Mahmoud Zulfikar,Mahmoud Zulfikar,director,wikidata
+Q98769572,Q3325940,Moumen Smihi,Moumen Smihi,director,wikidata
+Q98923549,Q28529605,Peter Mimi,Peter Mimi,director,wikidata
+Q99244116,Q120070229,Sara Wafiq,Sara Wafiq,director,wikidata
+Q99464029,Q110583686,Mustafa Abou Saif,Mustafa Abou Saif,director,wikidata
+Q99585942,Q11853328,Attiyat Al-Abnudi,Attiyat Al Abnudi,director,wikidata
+Q99586251,Q312611,Youssef Chahine,Youssef Chahine,director,wikidata
+Q99789001,Q2866572,Ashraf Fahmy,Ashraf Fahmy,director,wikidata
+Q7716477,,Nabila Ebeid,Nabila Ebeid,cast,wikipedia
+Q7716477,,Salah Qabeel,Salah Qabeel,cast,wikipedia
+Q12208984,,Adel Emam,Adel Emam,cast,wikipedia
+Q12208984,,Farouk Al Fishawy,Farouk Al Fishawy,cast,wikipedia
+Q2834256,,Hussein Fahmy,Hussein Fahmy,cast,wikipedia
+Q2834256,,Yousra,Yousra,cast,wikipedia
+Q12205409,,Adel Emam,Adel Emam,cast,wikipedia
+Q12205409,,Yousra,Yousra,cast,wikipedia
+Q12234158,,Ahmad Zaki,Ahmad Zaki,cast,wikipedia
+Q12234158,,Raghda,Raghda,cast,wikipedia
+Q100266714,,Sherihan,Sherihan,cast,wikipedia
+Q12191935,,Mahmoud Abdel Aziz,Mahmoud Abdel Aziz,cast,wikipedia
+Q12191935,,Sherif Mounir,Sherif Mounir,cast,wikipedia
+Q12191935,,Aida Reyad,Aida Reyad,cast,wikipedia
+Q12237264,,Salah Zulfikar,Salah Zulfikar,cast,wikipedia
+Q12237264,,Athar El-Hakim,Athar El Hakim,cast,wikipedia
+Q4703119,,Ahmed Zaki,Ahmed Zaki,cast,wikipedia
+Q4703119,,Soad Hosny,Soad Hosny,cast,wikipedia
+Q4703119,,Yousra,Yousra,cast,wikipedia
+Q12194661,,Ahmad Zaki,Ahmad Zaki,cast,wikipedia
+Q12242871,,Adel Emam,Adel Emam,cast,wikipedia
+Q12242871,,Salah Kabil,Salah Kabil,cast,wikipedia
+Q12193857,,Adel Emam,Adel Emam,cast,wikipedia
+Q12193857,,Yousra,Yousra,cast,wikipedia
+Q12193857,,Karam Mutawi,Karam Mutawi,cast,wikipedia
+Q17334881,,Salah Zulfikar,Salah Zulfikar,cast,wikipedia
+Q12242588,,Ahmad Zaki,Ahmad Zaki,cast,wikipedia
+Q12189684,,Salah Zulfikar,Salah Zulfikar,cast,wikipedia
+Q12189684,,Ezzat El Alaili,Ezzat El Alaili,cast,wikipedia
+Q12183747,,Adel Emam,Adel Emam,cast,wikipedia
+Q12183747,,Salah Zulfikar,Salah Zulfikar,cast,wikipedia
+Q12183747,,Madiha Yousri,Madiha Yousri,cast,wikipedia
+Q3205314,,Khaled El Nabawy,Khaled El Nabawy,cast,wikipedia
+Q3205314,,Hanan Tork,Hanan Tork,cast,wikipedia
+Q3205314,,Youssra,Youssra,cast,wikipedia
+Q12222009,,Adel Emam,Adel Emam,cast,wikipedia
+Q12222009,,Yousra,Yousra,cast,wikipedia
+Q12222009,,Ryad El Khouly,Ryad El Khouly,cast,wikipedia
+Q12194552,,Adel Emam,Adel Emam,cast,wikipedia
+Q12194552,,Shereen Seif El-Nasr,Shereen Seif El Nasr,cast,wikipedia
+Q12194552,,Dalal Abdel Aziz,Dalal Abdel Aziz,cast,wikipedia
+Q6967610,,Ahmad Zaki,Ahmad Zaki,cast,wikipedia
+Q1170237,,Nour El-Sherif,Nour El Sherif,cast,wikipedia
+Q1170237,,Laila Elwi,Laila Elwi,cast,wikipedia
+Q12183111,,Ahmad Zaki,Ahmad Zaki,cast,wikipedia
+Q12213315,,Adel Emam,Adel Emam,cast,wikipedia
+Q12213315,,Yousra,Yousra,cast,wikipedia
+Q12213315,,Mustafa Metwalli,Mustafa Metwalli,cast,wikipedia
+Q3202634,,Nabila Ebeid,Nabila Ebeid,cast,wikipedia
+Q3202634,,Mahmoud Hemida,Mahmoud Hemida,cast,wikipedia
+Q3202634,,Hanan Tork,Hanan Tork,cast,wikipedia
+Q3202634,,Hani Salama,Hani Salama,cast,wikipedia
+Q5351536,,Bassem Samra,Bassem Samra,cast,wikipedia
+Q12194786,,Adel Emam,Adel Emam,cast,wikipedia
+Q12194786,,Kamal el-Shennawi,Kamal el Shennawi,cast,wikipedia
+Q12194786,,Wafaa Amer,Wafaa Amer,cast,wikipedia

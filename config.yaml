@@ -16,6 +16,11 @@ paths:
   integrated_films_file: data/interim/integrated_films.csv
   pageviews_file: data/final/page_views.csv
   integration_report: reports/integration_report.md
+  final_films_file: data/final/films.csv
+  final_film_person_file: data/final/film_person.csv
+  final_title_match_review_file: data/final/title_match_review.csv
+  data_dictionary_file: data/final/data_dictionary.csv
+  validation_report: reports/validation_report.md
 
 source_urls:
   wikipedia_films: "https://en.wikipedia.org/wiki/List_of_Egyptian_films_of_{year}"
@@ -59,3 +64,19 @@ transform:                     # Role 5: dates, reshaping, aggregation, figures
   max_year: 2026
   top_n_directors: 15
   top_n_viewed: 5
+
+validation:                    # Role 6: validation thresholds and rules
+  min_release_year: 1895
+  max_release_year: 2026
+  min_validation_checks: 8
+  max_allowed_missing_title_pct: 5.0
+  require_manifest_verification: true
+  allowed_date_precisions:
+    - day
+    - year
+    - unknown
+  allowed_match_statuses:
+    - accepted
+    - review
+    - unmatched
+  required_figures_min: 5      # 6 when pageviews snapshot is present; 5 offline without pageviews
