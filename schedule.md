@@ -64,6 +64,6 @@ Create two scheduled tasks via PowerShell (`Register-ScheduledTask`) or Task Sch
 
 ### Pipeline-Level Failure Handling
 1. **Hash mismatch (fail-fast):** If `stage_manifest` detects genuine file corruption or missing raw files, the pipeline exits immediately with code `1` and logs an `ERROR` entry in `logs/pipeline.log`.
-2. **Validation failure (exit code `1`):** If any of the 10 checks in `src/validation.py` fails, `reports/validation_report.md` records the failing check name and `failing_rows`, and `src/pipeline.py` exits with non-zero status so cron/Task Scheduler triggers its retry policy.
+2. **Validation failure (exit code `1`):** If any of the 13 checks in `src/validation.py` fails, `reports/validation_report.md` records the failing check name and `failing_rows`, and `src/pipeline.py` exits with non-zero status so cron/Task Scheduler triggers its retry policy.
 3. **Safe rollback / no silent overwrites:** Raw files in `data/raw/` are never modified or overwritten (dated filenames + SHA-256 manifest). If a live `--fetch` run fails mid-way, the previous verified raw snapshots remain intact and the pipeline can always be re-run offline via `python -m src.pipeline`.
 4. **Monitoring:** Inspect `logs/pipeline.log` (all timestamps in UTC) and `reports/validation_report.md` after each scheduled run.
