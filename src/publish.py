@@ -12,11 +12,16 @@ interim/raw outputs (offline, no network calls):
 from __future__ import annotations
 
 import logging
+import sys
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
 import pandas as pd
+
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
 
 from src.text_features import normalize_arabic, split_names
 
@@ -417,3 +422,18 @@ def publish_final_dataset(cfg: dict[str, Any], project_root: Path) -> dict[str, 
         "title_match_review": review_df,
         "data_dictionary": data_dict,
     }
+
+
+if __name__ == "__main__":
+    import yaml
+
+    with (PROJECT_ROOT / "config.yaml").open("r", encoding="utf-8") as _f:
+        _cfg = yaml.safe_load(_f) or {}
+    _res = publish_final_dataset(_cfg, PROJECT_ROOT)
+    print(
+        f"Published data/final/: films={len(_res['films'])}, "
+        f"film_person={len(_res['film_person'])}, "
+        f"page_views={len(_res['page_views'])}, "
+        f"title_match_review={len(_res['title_match_review'])}, "
+        f"data_dictionary={len(_res['data_dictionary'])} cols"
+    )

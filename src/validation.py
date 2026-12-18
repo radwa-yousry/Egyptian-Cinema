@@ -11,12 +11,17 @@ from __future__ import annotations
 import hashlib
 import logging
 import re
+import sys
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
 import pandas as pd
+
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
 
 from src.integration import extract_wikidata_qid
 from src.raw_snapshot import verify_manifest
@@ -467,3 +472,20 @@ def write_validation_report(checks: list[ValidationCheck], report_path: Path) ->
     report_path.write_text("\n".join(lines), encoding="utf-8")
     logger.info("Wrote validation report to %s (%d/%d passed).", report_path, passed_count, len(checks))
     return report_path
+
+
+if __name__ == "__main__":
+    import yaml
+
+    with (PROJECT_ROOT / "config.yaml").open("r", encoding="utf-8") as _f:
+        _cfg = yaml.safe_load(_f) or {}
+    _checks = run_validation_checks(_cfg, PROJECT_ROOT)
+    _report = _resolve(PROJECT_ROOT, _cfg["paths"].get("validation_report", "reports/validation_report.md"))
+    write_validation_report(_checks, _report)
+    _passed = sum(1 for c in _checks if c.passed)
+    _failed = len(_checks) - _passed
+    for _c in _checks:
+        print(f"[{'PASS' if _c.passed else 'FAIL'}] {_c.name} (failing_rows={_c.failing_rows}): {_c.details}")
+    print(f"\nValidation summary: {_passed}/{len(_checks)} checks passed ({_failed} failed).")
+    if _failed:
+        sys.exit(1)
