@@ -1,6 +1,6 @@
-# Egyptian Cinema Dataset (Project 11)
+# Egyptian Cinema  (Project 11)
 
-> **Submission folder mapping:** This repository (`Egyptian-Cinema`) corresponds to `team_11_egyptian_cinema/` in the course submission skeleton.
+
 
 ## 1. Question
 
