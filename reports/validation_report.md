@@ -1,8 +1,8 @@
 # Validation Report
 
-- Generated (UTC): `2026-12-18T22:41:39Z`
-- Total checks: **10**
-- Passed: **10**
+- Generated (UTC): `2026-12-18T23:00:15Z`
+- Total checks: **13**
+- Passed: **13**
 - Failed: **0**
 
 ## Check Results
@@ -19,6 +19,9 @@
 | `title_match_review_validity` | PASS | 0 | Verified 39 review rows have valid match_status, score in [0, 100], and unique accepted film_id. |
 | `published_tables_and_data_dictionary` | PASS | 0 | Verified all 4 published CSVs exist and all 48 columns are documented in data_dictionary.csv. |
 | `required_reports_and_figures` | PASS | 0 | Found 6 numbered pipeline figures (min=5) and 4/4 required reports. |
+| `requirements_pinned_versions` | PASS | 0 | Verified all 7 packages in requirements.txt use exact `==` version pins. |
+| `pipeline_log_utc_timestamps` | PASS | 0 | Verified all 51 entries in logs/pipeline.log follow the unified UTC timestamp format. |
+| `readme_required_sections` | PASS | 0 | Verified 8/8 required sections are present in README.md. |
 
 ## Notes
 

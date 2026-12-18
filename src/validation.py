@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import hashlib
 import logging
+import re
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
@@ -332,6 +333,84 @@ def run_validation_checks(cfg: dict[str, Any], project_root: Path) -> list[Valid
             details=(
                 f"Found {len(fig_files)} numbered pipeline figures (min={min_figures}) and "
                 f"{len(required_reports) - len(missing_reports)}/{len(required_reports)} required reports."
+            ),
+        )
+    )
+
+    # Check 11: Pinned dependency versions in requirements.txt
+    req_path = project_root / "requirements.txt"
+    unpinned_reqs = 0
+    total_reqs = 0
+    if not req_path.exists():
+        unpinned_reqs = 1
+    else:
+        for raw_line in req_path.read_text(encoding="utf-8").splitlines():
+            line = raw_line.strip()
+            if not line or line.startswith("#"):
+                continue
+            total_reqs += 1
+            if not re.match(r"^[A-Za-z0-9_.-]+==[^\s]+$", line):
+                unpinned_reqs += 1
+    checks.append(
+        ValidationCheck(
+            name="requirements_pinned_versions",
+            passed=unpinned_reqs == 0 and total_reqs > 0,
+            failing_rows=unpinned_reqs,
+            details=f"Verified all {total_reqs} packages in requirements.txt use exact `==` version pins.",
+        )
+    )
+
+    # Check 12: Pipeline log uses consistent UTC timestamps
+    log_path = _resolve(project_root, paths["log_file"])
+    bad_log_lines = 0
+    total_log_lines = 0
+    utc_line_re = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2} UTC \| ")
+    if not log_path.exists() or log_path.stat().st_size == 0:
+        bad_log_lines = 1
+    else:
+        for raw_line in log_path.read_text(encoding="utf-8", errors="replace").splitlines():
+            if not raw_line.strip():
+                continue
+            total_log_lines += 1
+            if not utc_line_re.match(raw_line):
+                bad_log_lines += 1
+    checks.append(
+        ValidationCheck(
+            name="pipeline_log_utc_timestamps",
+            passed=bad_log_lines == 0 and total_log_lines > 0,
+            failing_rows=bad_log_lines,
+            details=f"Verified all {total_log_lines} entries in logs/pipeline.log follow the unified UTC timestamp format.",
+        )
+    )
+
+    # Check 13: README.md contains all 8 required course template sections
+    readme_path = project_root / "README.md"
+    required_sections = [
+        "1. Question",
+        "2. Sources",
+        "3. How to Run",
+        "4. Row Counts",
+        "5. Key Cleaning Decisions",
+        "6. Figures",
+        "7. Limitations",
+        "8. Team Roles",
+    ]
+    missing_sections = []
+    if not readme_path.exists():
+        missing_sections = list(required_sections)
+    else:
+        readme_text = readme_path.read_text(encoding="utf-8").lower()
+        for sec in required_sections:
+            if sec.lower() not in readme_text:
+                missing_sections.append(sec)
+    checks.append(
+        ValidationCheck(
+            name="readme_required_sections",
+            passed=len(missing_sections) == 0,
+            failing_rows=len(missing_sections),
+            details=(
+                f"Verified {len(required_sections) - len(missing_sections)}/{len(required_sections)} "
+                "required sections are present in README.md."
             ),
         )
     )

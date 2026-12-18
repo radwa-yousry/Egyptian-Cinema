@@ -38,18 +38,20 @@ Create two scheduled tasks via PowerShell (`Register-ScheduledTask`) or Task Sch
 1. **Task Name:** `EgyptianCinema_WeeklyOfflineValidation`
    - **Trigger:** Weekly, Sunday at `02:00` (UTC).
    - **Action:** Start a program:
-     - Program/script: `D:\desktop\Egyptian-Cinema-main\Egyptian-Cinema-main\.venv\Scripts\python.exe`
+     - Program/script: `<PROJECT_DIR>\.venv\Scripts\python.exe`
      - Arguments: `-m src.pipeline`
-     - Start in: `D:\desktop\Egyptian-Cinema-main\Egyptian-Cinema-main`
+     - Start in: `<PROJECT_DIR>`
    - **Settings:** Allow task to run on demand; stop if running longer than 1 hour; if task fails, restart every **15 minutes** up to **3 times**.
 
 2. **Task Name:** `EgyptianCinema_MonthlyLiveRefresh`
    - **Trigger:** Monthly, Day `3` at `03:00` (UTC).
    - **Action:** Start a program:
-     - Program/script: `D:\desktop\Egyptian-Cinema-main\Egyptian-Cinema-main\.venv\Scripts\python.exe`
+     - Program/script: `<PROJECT_DIR>\.venv\Scripts\python.exe`
      - Arguments: `-m src.pipeline --fetch`
-     - Start in: `D:\desktop\Egyptian-Cinema-main\Egyptian-Cinema-main`
+     - Start in: `<PROJECT_DIR>`
    - **Settings:** Restart on failure every **30 minutes** up to **3 times**.
+
+> Replace `<PROJECT_DIR>` with the local path to your cloned `Egyptian-Cinema` repository.
 
 ---
 
