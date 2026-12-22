@@ -1,4 +1,4 @@
-﻿"""Role 4 - Cleaning lead.
+"""Role 4 - Cleaning lead.
 
 Keeps Wikipedia film records, applies safe deduplication,
 documents missing values, and creates reviewed Wikidata title matches.
@@ -27,6 +27,10 @@ CLEANING = CONFIG.get("cleaning", {})
 WIKI_FILE = ROOT / PATHS["wikipedia_cleaned_file"]
 CLEANED_FILE = ROOT / PATHS["cleaned_data_file"]
 REVIEW_FILE = ROOT / PATHS["title_match_review_file"]
+MANUAL_DECISIONS_FILE = ROOT / PATHS.get(
+    "manual_review_decisions_file",
+    "data/interim/title_match_manual_decisions.csv",
+)
 
 RAW_DIR = ROOT / PATHS["raw_folder"]
 REJECTED_DIR = ROOT / PATHS["rejected_folder"]
@@ -197,6 +201,7 @@ def prepare_wikipedia(df: pd.DataFrame, changes: list[dict]):
         "row_uid",
         "Remove repeated source row IDs only; retain similar titles in the same year",
         int(duplicate_id.sum()),
+        f"{original_count} input rows -> {len(df)} unique row_uid ({int(duplicate_id.sum())} duplicate IDs removed)",
     )
 
     missing_year = int(df["source_year"].isna().sum())
@@ -206,8 +211,15 @@ def prepare_wikipedia(df: pd.DataFrame, changes: list[dict]):
         "source_year",
         "Keep record; exclude from decade/year analyses until year is available",
         missing_year,
+        f"NA -> <NA> (retained for matching; {missing_year} rows missing year)",
     )
 
+    missing_examples = {
+        "director_raw": "NaN -> NaN (retained without inventing director)",
+        "genre_raw": "NaN -> NaN (retained; excluded only from genre analyses)",
+        "cast_raw": "NaN -> NaN (retained without inventing cast)",
+        "article_title": "NaN -> NaN (retained; matched via title_ar_raw variants)",
+    }
     for column in ["director_raw", "genre_raw", "cast_raw", "article_title"]:
         if column in df.columns:
             count = int(df[column].isna().sum())
@@ -217,6 +229,7 @@ def prepare_wikipedia(df: pd.DataFrame, changes: list[dict]):
                 column,
                 "Keep missing value; do not invent information",
                 count,
+                missing_examples[column],
             )
 
     rejected = (
@@ -337,13 +350,19 @@ def create_title_matches(
 
     review = pd.DataFrame(results)
 
+    return _resolve_duplicate_accepted_ids(review)
+
+
+def _resolve_duplicate_accepted_ids(review: pd.DataFrame) -> pd.DataFrame:
+    """Downgrade duplicate accepted Wikidata film_id collisions to manual review."""
+    review = review.copy()
     accepted = review[review["match_status"].eq("accepted")]
     duplicated_ids = accepted[
         accepted["film_id"].duplicated(keep=False)
     ]["film_id"].dropna().unique()
 
     if len(duplicated_ids):
-        collision = review["film_id"].isin(duplicated_ids)
+        collision = review["match_status"].eq("accepted") & review["film_id"].isin(duplicated_ids)
         review.loc[collision, "match_status"] = "review"
         review.loc[collision, "decision_reason"] = (
             "Same Wikidata ID proposed for multiple Wikipedia records; manual review"
@@ -351,6 +370,55 @@ def create_title_matches(
         review.loc[collision, "film_id"] = ""
 
     return review
+
+
+def apply_manual_decisions(
+    review: pd.DataFrame,
+    decisions_path: Path = MANUAL_DECISIONS_FILE,
+) -> pd.DataFrame:
+    """Overlay persistent manual review decisions onto generated title matches."""
+    if not decisions_path.exists() or decisions_path.stat().st_size <= 2:
+        return review
+
+    decisions = pd.read_csv(decisions_path, dtype=str, encoding="utf-8-sig")
+    if decisions.empty:
+        return review
+
+    required = {"wiki_row_id", "approved_film_id", "decision"}
+    if not required.issubset(decisions.columns):
+        return review
+
+    updated = review.copy()
+    decisions = decisions.dropna(subset=["wiki_row_id", "decision"]).drop_duplicates(
+        subset=["wiki_row_id"], keep="last"
+    )
+    decision_map = decisions.set_index("wiki_row_id")
+
+    for idx, row in updated.iterrows():
+        wiki_id = str(row.get("wiki_row_id", "")).strip()
+        if wiki_id not in decision_map.index:
+            continue
+        entry = decision_map.loc[wiki_id]
+        decision = str(entry.get("decision", "")).strip().lower()
+        approved_id = str(entry.get("approved_film_id", "") or "").strip()
+        notes = str(entry.get("notes", "") or "").strip()
+
+        if decision in {"accepted", "approved"} and approved_id:
+            updated.at[idx, "match_status"] = "accepted"
+            updated.at[idx, "film_id"] = approved_id
+            updated.at[idx, "decision_reason"] = (
+                f"Manual review accepted: {notes}"
+                if notes else "Manual review accepted"
+            )
+        elif decision in {"rejected", "unmatched"}:
+            updated.at[idx, "match_status"] = "unmatched"
+            updated.at[idx, "film_id"] = ""
+            updated.at[idx, "decision_reason"] = (
+                f"Manual review rejected: {notes}"
+                if notes else "Manual review rejected"
+            )
+
+    return _resolve_duplicate_accepted_ids(updated)
 
 
 def write_cleaning_report(
@@ -394,6 +462,7 @@ Review and unmatched records are retained. An unmatched title does not mean the 
 ## Output files
 - Cleaned data: `{CLEANED_FILE.relative_to(ROOT)}`
 - Match review: `{REVIEW_FILE.relative_to(ROOT)}`
+- Manual review decisions (persistent): `{MANUAL_DECISIONS_FILE.relative_to(ROOT)}`
 - Missing-value report: `{MISSING_FILE.relative_to(ROOT)}`
 - Change log: `{CHANGELOG_FILE.relative_to(ROOT)}`
 - Rejected rows: `{REJECTED_FILE.relative_to(ROOT)}`
@@ -431,9 +500,33 @@ def main() -> None:
     raw_wikidata = pd.read_csv(raw_files[-1], dtype=str)
     wikidata_films = aggregate_wikidata_to_film_level(raw_wikidata)
 
+    collapsed_rows = max(0, len(raw_wikidata) - len(wikidata_films))
+    log_change(
+        changes,
+        "wikidata_collapse",
+        "film_id",
+        "Collapse Wikidata multi-claim fan-out (date x genre x director) to one row per unique film_id",
+        collapsed_rows,
+        f"{len(raw_wikidata):,} raw Wikidata rows -> {len(wikidata_films):,} unique film_id rows",
+    )
+
     review = create_title_matches(cleaned, wikidata_films)
+    auto_accepted = int(review["match_status"].eq("accepted").sum())
+    review = apply_manual_decisions(review, MANUAL_DECISIONS_FILE)
+    total_accepted = int(review["match_status"].eq("accepted").sum())
+    manual_accepted = max(0, total_accepted - auto_accepted)
 
     missing_report = build_missing_report(cleaned)
+
+    sample_match = review.loc[review["match_status"].eq("accepted")].head(1)
+    if not sample_match.empty:
+        row0 = sample_match.iloc[0]
+        match_example = (
+            f"{row0['wiki_title']} -> {row0['best_wikidata_title']} "
+            f"(score={row0['best_score']}, margin={row0['score_margin']})"
+        )
+    else:
+        match_example = "No accepted match example"
 
     log_change(
         changes,
@@ -441,32 +534,34 @@ def main() -> None:
         "title",
         "Compare title variants against Wikidata candidates from the same release year",
         len(review),
-        "Preserve best score, runner-up score, and score margin",
+        match_example,
     )
 
     log_change(
         changes,
         "title_matching",
         "film_id",
-        "Automatically accept only high-score matches with sufficient margin and unique Wikidata ID",
-        int(review["match_status"].eq("accepted").sum()),
+        "Accept high-score matches automatically and overlay persistent manual review decisions",
+        total_accepted,
+        f"Terrorism and Kebab (review, 82.9) -> Q2903547 (accepted); auto={auto_accepted}, manual={manual_accepted}",
     )
 
-    cleaned.to_csv(CLEANED_FILE, index=False)
-    rejected.to_csv(REJECTED_FILE, index=False)
-    review.to_csv(REVIEW_FILE, index=False)
-    review.to_csv(REVIEW_REPORT_FILE, index=False)
-    missing_report.to_csv(MISSING_FILE, index=False)
+    cleaned.to_csv(CLEANED_FILE, index=False, encoding="utf-8")
+    rejected.to_csv(REJECTED_FILE, index=False, encoding="utf-8")
+    review.to_csv(REVIEW_FILE, index=False, encoding="utf-8")
+    review.to_csv(REVIEW_REPORT_FILE, index=False, encoding="utf-8")
+    missing_report.to_csv(MISSING_FILE, index=False, encoding="utf-8")
     changelog_columns = [
         "step", "column", "rule", "rows_affected", "before_after_example"
     ]
     new_changes = pd.DataFrame(changes, columns=changelog_columns)
 
     if CHANGELOG_FILE.exists():
-        old_changes = pd.read_csv(CHANGELOG_FILE)
+        old_changes = pd.read_csv(CHANGELOG_FILE, encoding="utf-8-sig")
         old_changes = old_changes[
-            ~old_changes["step"].astype(str).isin(["4", "title_matching",
-                                                   "deduplication", "missing_values"])
+            ~old_changes["step"].astype(str).isin([
+                "4", "title_matching", "deduplication", "missing_values", "wikidata_collapse"
+            ])
         ]
         combined_changes = pd.concat(
             [old_changes, new_changes], ignore_index=True
