@@ -8,8 +8,8 @@ import pandas as pd
 import yaml
 
 from src.profiling import (
-    make_missing_figure,
-    make_numeric_figure,
+    make_raw_missing_figure,
+    make_raw_release_year_figure,
     profile,
     write_data_quality_report,
     write_source_evaluation,
@@ -18,7 +18,7 @@ from src.raw_snapshot import (
     setup_logging,
     verify_manifest,
 )
-from src.read_files import read_wikidata_csv
+from src.read_files import read_saved_sources, read_wikidata_csv
 
 
 PROJECT_ROOT = Path(__file__).resolve().parent
@@ -36,8 +36,8 @@ def project_path(relative_path):
 
 
 def read_manifest_row_totals(manifest_path):
-    """Sum the Wikidata CSV record counts recorded in the manifest."""
-    row_totals = {}
+    """Parse manifest row counts safely for Wikidata, Wikipedia, and pageviews."""
+    row_totals = {"wikidata": 0, "wikipedia": 0, "pageviews": 0}
     if not manifest_path.exists():
         return row_totals
 
@@ -45,16 +45,29 @@ def read_manifest_row_totals(manifest_path):
         reader = csv.DictReader(manifest_file)
         for row in reader:
             file_name = Path(row["file"]).name.lower()
-            if not (file_name.startswith("wikidata") and file_name.endswith(".csv")):
-                continue
-            row_totals["wikidata"] = row_totals.get("wikidata", 0) + int(row["rows"])
+            raw_rows = str(row.get("rows") or "").strip()
+            try:
+                parsed_rows = int(float(raw_rows)) if raw_rows else 0
+            except (TypeError, ValueError):
+                parsed_rows = 0
+
+            if file_name.startswith("wikidata") and file_name.endswith(".csv"):
+                row_totals["wikidata"] += parsed_rows
+            elif "_list_of_egyptian_films_of_" in file_name and file_name.endswith(".html"):
+                row_totals["wikipedia"] += parsed_rows
+            elif file_name.startswith("pageviews") and file_name.endswith(".json"):
+                row_totals["pageviews"] += parsed_rows
 
     return row_totals
 
 
 def write_profile_csvs(profiles, profiling_folder):
-    """Write a measured per-column profile CSV for the Wikidata source."""
-    output_names = {"wikidata": "wikidata_profile.csv"}
+    """Write a measured per-column profile CSV for each available source."""
+    output_names = {
+        "wikidata": "wikidata_profile.csv",
+        "wikipedia": "wikipedia_profile.csv",
+        "pageviews": "pageviews_profile.csv",
+    }
     columns = [
         "source",
         "row_count",
@@ -115,69 +128,18 @@ def write_profile_csvs(profiles, profiling_folder):
     return written_paths
 
 
-def read_cleaned_comparison(config):
-    """Read the cleaning team's output when it has been provided."""
-    cleaned_path = project_path(config["paths"]["cleaned_data_file"])
-    if not cleaned_path.exists():
-        return None
-    return pd.read_csv(cleaned_path, encoding="utf-8")
-
-
-def release_years(df):
-    """Derive numeric years from releaseDate for visualization only."""
-    if "releaseDate" not in df.columns:
-        return None
-    dates = pd.to_datetime(df["releaseDate"], errors="coerce", utc=True)
-    return dates.dt.year.astype("float64").rename("release_year")
-
-
-def cleaned_release_years(df):
-    """Get the cleaned numeric release year without changing the saved CSV."""
-    if "release_year" in df.columns:
-        return pd.to_numeric(df["release_year"], errors="coerce").rename("release_year")
-    return release_years(df)
-
-
-def make_available_figures(source_data, cleaned_df, figures_folder):
-    """Create Wikidata figures, marking the after-cleaning data as pending."""
+def make_available_figures(source_data, figures_folder):
+    """Create raw-only Wikidata profiling figures."""
     figure_links = {}
     raw_df = source_data.get("wikidata")
     if raw_df is not None:
-        missing_path = figures_folder / "missing_values_before_after.png"
-        make_missing_figure(raw_df, cleaned_df, missing_path)
-        figure_label = "Missing values before and after cleaning"
-        if cleaned_df is None:
-            figure_label += " (after pending)"
-        figure_links[figure_label] = (
-            "figures/" + missing_path.name
-        )
+        missing_path = figures_folder / "raw_missing_values.png"
+        make_raw_missing_figure(raw_df, missing_path)
+        figure_links["Raw missing values"] = "figures/" + missing_path.name
 
-        before_years = release_years(raw_df)
-        if before_years is not None and not before_years.dropna().empty:
-            after_years = (
-                cleaned_release_years(cleaned_df)
-                if cleaned_df is not None
-                else None
-            )
-            if cleaned_df is not None and (
-                after_years is None or after_years.dropna().empty
-            ):
-                raise ValueError(
-                    "Cleaned comparison file must contain usable release_year "
-                    "or releaseDate values for the numeric comparison figure."
-                )
-            numeric_path = figures_folder / "release_year_before_after.png"
-            make_numeric_figure(
-                before_years,
-                after_years,
-                numeric_path,
-            )
-            numeric_label = "Release year before and after cleaning"
-            if after_years is None:
-                numeric_label += " (after pending)"
-            figure_links[numeric_label] = (
-                "figures/" + numeric_path.name
-            )
+        numeric_path = figures_folder / "raw_release_year.png"
+        make_raw_release_year_figure(raw_df, numeric_path)
+        figure_links["Raw release year"] = "figures/" + numeric_path.name
 
     return figure_links
 
@@ -253,7 +215,8 @@ def print_wikidata_summary(df, profile_data, metrics):
     """Print the requested actual-data shape, sample, and profile metrics."""
     print("Wikidata CSV shape: {}".format(df.shape))
     print("First 5 rows:")
-    print(df.head(5).to_string(index=False))
+    sample = df.head(5).to_string(index=False)
+    print(sample.encode("ascii", "backslashreplace").decode("ascii"))
     print(
         "Missing values per column: {}".format(
             {
@@ -314,29 +277,35 @@ def run_stage():
             )
         )
     wikidata_df = read_wikidata_csv(wikidata_paths[0])
-    source_data = {"wikidata": wikidata_df}
-    wikidata_profile = profile(wikidata_df, "wikidata")
-    source_profiles = {"wikidata": wikidata_profile}
+    source_data = read_saved_sources(raw_folder, raw_folder / "cache")
+    source_data["wikidata"] = wikidata_df
+
+    source_profiles = {}
+    for source_name in ("wikidata", "wikipedia", "pageviews"):
+        source_key = "scraped_lists" if source_name == "wikipedia" else source_name
+        source_df = source_data.get(source_key)
+        if source_df is None:
+            continue
+        if source_name == "wikipedia":
+            source_data["wikipedia"] = source_df
+        if source_name == "pageviews" and "views" in source_df.columns:
+            source_df["views"] = pd.to_numeric(source_df["views"], errors="coerce")
+        if source_name == "wikipedia" and "source_year" in source_df.columns:
+            source_df["source_year"] = pd.to_numeric(source_df["source_year"], errors="coerce")
+        source_profiles[source_name] = profile(source_df, source_name)
+
+    wikidata_profile = source_profiles["wikidata"]
     metrics = analyze_wikidata(wikidata_df)
     print_wikidata_summary(wikidata_df, wikidata_profile, metrics)
-
-    cleaned_df = read_cleaned_comparison(config)
-    metrics["Cleaned comparison file"] = (
-        "available"
-        if cleaned_df is not None
-        else "not found; after-cleaning figures are pending"
-    )
     profiling_folder = project_path("reports/profiling")
     profile_paths = write_profile_csvs(source_profiles, profiling_folder)
     profile_paths.append(write_wikidata_metrics_csv(metrics, profiling_folder))
     for profile_path in profile_paths:
         print("Wrote profiling CSV: {}".format(profile_path.relative_to(PROJECT_ROOT)))
 
-    figure_links = make_available_figures(
-        source_data,
-        cleaned_df,
-        figures_folder,
-    )
+    figure_links = make_available_figures(source_data, figures_folder)
+    figure_links["Missing values before and after cleaning"] = "figures/fig4_missing_before_after.png"
+    figure_links["Release year before and after cleaning"] = "figures/fig5_release_year_before_after.png"
 
     write_source_evaluation(
         config["source_urls"],

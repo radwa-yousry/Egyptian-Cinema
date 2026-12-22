@@ -1,9 +1,12 @@
 """Read local source snapshots for the Egyptian cinema project."""
 
 import json
+import re
+from io import StringIO
 from pathlib import Path
 
 import pandas as pd
+from bs4 import BeautifulSoup
 
 
 def read_wikidata_csv(csv_path):
@@ -17,34 +20,76 @@ def read_wikidata_csv(csv_path):
 
 
 def read_html_cache(cache_folder):
-    """Read saved HTML tables from disk and return them by page filename."""
+    """Read only wikitable tables from saved Wikipedia list pages."""
     cache_folder = Path(cache_folder)
     saved_pages = {}
 
-    # Look only at saved HTML files; this function never makes a request.
-    html_paths = list(cache_folder.glob("*.html"))
-    html_paths.extend(cache_folder.glob("*.htm"))
+    html_paths = sorted(cache_folder.glob("*_list_of_egyptian_films_of_*.html"))
     for html_path in sorted(html_paths):
-        page_tables = pd.read_html(html_path, encoding="utf-8")
-        saved_pages[str(html_path)] = page_tables
+        year_match = re.search(r"_of_(\d{4})\.html$", html_path.name)
+        source_year = int(year_match.group(1)) if year_match else None
+        with open(html_path, "r", encoding="utf-8") as html_file:
+            soup = BeautifulSoup(html_file.read(), "lxml")
+
+        page_tables = []
+        for table_tag in soup.find_all("table"):
+            classes = table_tag.get("class", [])
+            if "wikitable" not in classes:
+                continue
+            try:
+                tables = pd.read_html(StringIO(str(table_tag)), encoding="utf-8")
+            except ValueError:
+                continue
+            for table in tables:
+                if isinstance(table.columns, pd.MultiIndex):
+                    table.columns = [
+                        " ".join(
+                            str(part)
+                            for part in column
+                            if str(part).strip() and str(part).lower() != "nan"
+                        ).strip()
+                        for column in table.columns.to_flat_index()
+                    ]
+                table["source_year"] = source_year
+                page_tables.append(table)
+        if page_tables:
+            saved_pages[str(html_path)] = page_tables
 
     return saved_pages
 
 
 def read_pageviews_json(json_path):
-    """Read a saved pageviews response and return its records as a DataFrame."""
+    """Read one pageviews envelope and return one row per article-month."""
     with open(json_path, "r", encoding="utf-8") as json_file:
         response_data = json.load(json_file)
 
-    # The Wikimedia response normally stores monthly records in its items list.
-    if isinstance(response_data, dict) and isinstance(response_data.get("items"), list):
-        records = response_data["items"]
-    elif isinstance(response_data, list):
-        records = response_data
-    else:
-        records = [response_data]
+    records = response_data.get("records", []) if isinstance(response_data, dict) else []
+    rows = []
+    for record in records:
+        if not isinstance(record, dict):
+            continue
+        base = {
+            "film_id": record.get("film_id"),
+            "article_title": record.get("article_title"),
+            "resolved_title": record.get("resolved_title"),
+            "was_redirected": record.get("was_redirected"),
+            "status": record.get("status"),
+            "retrieved_at_utc": record.get("retrieved_at_utc"),
+        }
+        items = record.get("items") or []
+        if not items:
+            rows.append({**base, "timestamp": None, "views": None})
+            continue
+        for item in items:
+            if not isinstance(item, dict):
+                continue
+            rows.append({
+                **base,
+                "timestamp": item.get("timestamp"),
+                "views": item.get("views"),
+            })
 
-    return pd.json_normalize(records)
+    return pd.DataFrame(rows)
 
 
 def combine_tables(table_groups):
@@ -100,14 +145,8 @@ def read_saved_sources(raw_folder, cache_folder):
 
     # Read all saved pageviews JSON snapshots.
     pageviews_paths = sorted(raw_folder.glob("pageviews*.json"))
-    pageviews_tables = []
-    for pageviews_path in pageviews_paths:
-        pageviews_tables.append(read_pageviews_json(pageviews_path))
-    if pageviews_tables:
-        source_data["pageviews"] = pd.concat(
-            pageviews_tables,
-            ignore_index=True,
-            sort=False,
-        )
+    if pageviews_paths:
+        # Dated filenames sort by date, so the last file is the latest snapshot.
+        source_data["pageviews"] = read_pageviews_json(pageviews_paths[-1])
 
     return source_data

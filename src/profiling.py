@@ -74,27 +74,12 @@ def missing_percentages(df):
     return df.isna().mean() * 100
 
 
-def make_missing_figure(before_df, after_df, path):
-    """Save missingness before cleaning, and after cleaning when available."""
-    before_missing = missing_percentages(before_df)
-    after_missing = (
-        missing_percentages(after_df) if after_df is not None else pd.Series(dtype=float)
-    )
-    all_columns = sorted(set(before_missing.index).union(set(after_missing.index)))
-    figure_data = pd.DataFrame(index=all_columns)
-    figure_data["Before cleaning"] = before_missing.reindex(all_columns).fillna(100)
-    if after_df is not None:
-        figure_data["After cleaning"] = after_missing.reindex(all_columns).fillna(100)
-    figure_data["sort_value"] = figure_data.mean(axis=1)
-    figure_data = figure_data.sort_values("sort_value", ascending=True)
-    figure_data = figure_data.drop(columns=["sort_value"])
-
-    axis = figure_data.plot.barh(figsize=(9, max(4, len(all_columns) * 0.35)))
-    title = "Missing values before and after cleaning"
-    if after_df is None:
-        title += " (after cleaning pending)"
-    axis.set_title(title)
-    axis.set_xlabel("Rows with missing values (%)")
+def make_raw_missing_figure(raw_df, path):
+    """Plot sorted missing percentages for one raw source."""
+    missing = missing_percentages(raw_df).sort_values()
+    axis = missing.plot.barh(figsize=(9, max(4, len(missing) * 0.35)))
+    axis.set_title("Raw Wikidata missing values")
+    axis.set_xlabel("Missing values (%)")
     axis.set_ylabel("Column")
     figure = axis.get_figure()
     figure.tight_layout()
@@ -102,44 +87,29 @@ def make_missing_figure(before_df, after_df, path):
     path.parent.mkdir(parents=True, exist_ok=True)
     figure.savefig(path)
     figure.clear()
-    logging.info("Saved missingness figure: %s", path)
+    logging.info("Saved raw missingness figure: %s", path)
     return path
 
 
-def make_numeric_figure(before_series, after_series, path):
-    """Save a numeric histogram before cleaning and after when available."""
-    if before_series.dropna().empty:
-        raise ValueError("The before-cleaning numeric series has no values.")
-    if after_series is not None and after_series.dropna().empty:
-        raise ValueError("The after-cleaning numeric series has no values.")
-
-    axis = before_series.dropna().plot.hist(
-        bins=10,
-        alpha=0.6,
-        label="Before cleaning",
-    )
-    if after_series is not None:
-        after_series.dropna().plot.hist(
-            bins=10,
-            alpha=0.6,
-            label="After cleaning",
-            ax=axis,
-        )
-    column_name = before_series.name or "Numeric column"
-    title = str(column_name) + " distribution before and after cleaning"
-    if after_series is None:
-        title += " (after cleaning pending)"
-    axis.set_title(title)
-    axis.set_xlabel(str(column_name) + " (original units)")
+def make_raw_release_year_figure(raw_df, path):
+    """Plot a histogram of parsed release years in the raw Wikidata snapshot."""
+    if "releaseDate" not in raw_df.columns:
+        raise ValueError("Raw Wikidata data does not contain releaseDate.")
+    dates = pd.to_datetime(raw_df["releaseDate"], errors="coerce", utc=True)
+    years = dates.dt.year.dropna()
+    if years.empty:
+        raise ValueError("Raw Wikidata data has no usable release years.")
+    axis = years.plot.hist(bins=10)
+    axis.set_title("Raw Wikidata release year distribution")
+    axis.set_xlabel("Release year")
     axis.set_ylabel("Number of rows (count)")
-    axis.legend()
     figure = axis.get_figure()
     figure.tight_layout()
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
     figure.savefig(path)
     figure.clear()
-    logging.info("Saved numeric figure: %s", path)
+    logging.info("Saved raw release-year figure: %s", path)
     return path
 
 
@@ -301,15 +271,28 @@ def write_data_quality_report(
         "",
         "## Raw row counts by source",
         "",
-        "| Source | Raw rows recorded in manifest |",
-        "| --- | ---: |",
+        "| Source | Measured rows | Manifest rows | Units |",
+        "| --- | ---: | ---: | --- |",
     ]
 
-    # Include source totals directly from the manifest row-count field.
-    for source_name, row_total in manifest_rows_by_source.items():
-        lines.append("| " + source_name + " | " + str(row_total) + " |")
-    if not manifest_rows_by_source:
-        lines.append("| No manifest rows yet | 0 |")
+    source_units = {
+        "wikidata": "records",
+        "wikipedia": "HTML table rows",
+        "pageviews": "article-month rows; manifest counts articles",
+    }
+    for source_name in ("wikidata", "wikipedia", "pageviews"):
+        measured = profiles[source_name]["row_count"] if source_name in profiles else "not available"
+        manifest_rows = manifest_rows_by_source.get(source_name, 0)
+        if source_name == "wikipedia" and manifest_rows == 0:
+            manifest_label = "0 (or empty; not recorded)"
+        elif source_name == "pageviews" and manifest_rows == 0:
+            manifest_label = "0 (no recorded count)"
+        else:
+            manifest_label = str(manifest_rows)
+        lines.append(
+            "| " + source_name + " | " + str(measured) + " | "
+            + manifest_label + " | " + source_units[source_name] + " |"
+        )
 
     lines.extend(["", "## Profiles", ""])
     for source_name in profiles:
@@ -317,6 +300,11 @@ def write_data_quality_report(
         lines.append("")
         lines.extend(format_profile(profiles[source_name]))
         lines.append("")
+
+    if "wikipedia" not in profiles:
+        lines.extend(["### Wikipedia", "", "Snapshot not available yet", ""])
+    if "pageviews" not in profiles:
+        lines.extend(["### Page Views", "", "Snapshot not available yet", ""])
 
     if additional_metrics:
         lines.extend(["## Wikidata analysis", ""])
@@ -331,17 +319,22 @@ def write_data_quality_report(
     else:
         lines.append("No profiling figures were created.")
 
-    lines.extend(
-        [
-            "",
-            "## Reconciliation",
-            "",
-            "This Files and profiling stage analyzes the Wikidata CSV only. The "
-            "cleaned comparison file is not present, so the figures show the raw "
-            "distribution and mark the after-cleaning comparison as pending.",
-            "",
-        ]
-    )
+    lines.extend(["", "## Reconciliation", ""])
+    wikidata_profile = profiles.get("wikidata")
+    if wikidata_profile is not None:
+        raw_rows = wikidata_profile["row_count"]
+        unique_films = (
+            additional_metrics.get("Unique films", 0)
+            if additional_metrics
+            else 0
+        )
+        repeated_rows = raw_rows - int(unique_films)
+        lines.append("- Raw Wikidata rows: " + str(raw_rows))
+        lines.append("- Unique films: " + str(unique_films))
+        lines.append("- Difference (repeated rows for the same film): " + str(repeated_rows))
+    else:
+        lines.append("- Wikidata snapshot not available")
+    lines.append("")
 
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
