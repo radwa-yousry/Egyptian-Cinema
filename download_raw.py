@@ -5,7 +5,7 @@ import logging
 import time
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.error import URLError
+from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode, urlsplit
 from urllib.request import Request, urlopen
 
@@ -26,6 +26,8 @@ from src.raw_snapshot import (
 PROJECT_ROOT = Path(__file__).resolve().parent
 REQUEST_DELAY_SECONDS = 1.0
 REQUEST_TIMEOUT_SECONDS = 180
+MAX_ATTEMPTS = 4
+RETRY_STATUSES = {429, 500, 502, 503, 504}
 
 
 def load_config():
@@ -68,6 +70,25 @@ def request_bytes(url, user_agent, headers=None):
     request_bytes.last_request = time.monotonic()
     with urlopen(request, timeout=REQUEST_TIMEOUT_SECONDS) as response:
         return response.status, response.read(), response.headers.get("Content-Type", "")
+
+
+def request_with_retries(url, user_agent, headers=None):
+    """Try a request up to MAX_ATTEMPTS times, waiting 2, 4, then 8 seconds."""
+    for attempt in range(1, MAX_ATTEMPTS + 1):
+        try:
+            return request_bytes(url, user_agent, headers=headers)
+        except (URLError, TimeoutError, OSError) as error:
+            # A wrong query (such as HTTP 400) will not succeed on a retry.
+            if isinstance(error, HTTPError) and error.code not in RETRY_STATUSES:
+                raise
+            if attempt == MAX_ATTEMPTS:
+                raise
+            wait_seconds = 2 ** attempt
+            logging.warning(
+                "Request attempt %s of %s failed (%s); retrying in %s seconds.",
+                attempt, MAX_ATTEMPTS, error, wait_seconds,
+            )
+            time.sleep(wait_seconds)
 
 
 def read_manifest(manifest_path):
@@ -171,7 +192,7 @@ def query_wikidata(config, raw_folder, manifest_path):
     url = endpoint + "?" + urlencode({"query": query_text})
     logging.info("Submitting the saved SPARQL query once to %s.", endpoint)
     try:
-        status, content, _ = request_bytes(
+        status, content, _ = request_with_retries(
             url,
             user_agent,
             headers={"Accept": "text/csv"},
