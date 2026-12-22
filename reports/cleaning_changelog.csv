@@ -1,12 +1,13 @@
-﻿step,column,rule,rows_affected,before_after_example
-3,"title_ar, title_en, cast, director",normalize_arabic (tashkeel/alef/teh-marbuta/digits/footnotes),39,Ø§Ù„Ø£Ø±Ø¶ â†’ Ø§Ù„Ø§Ø±Ø¶
-3,"director_raw, cast_raw",split_names (commas + spaced-waw; unspaced-waw flagged ambiguous),123,"Ø£Ø­Ù…Ø¯ Ø²ÙƒÙŠØŒ Ù…Ø­Ù…Ø¯ Ù‡Ù†ÙŠØ¯ÙŠ â†’ [Ø£Ø­Ù…Ø¯ Ø²ÙƒÙŠ, Ù…Ø­Ù…Ø¯ Ù‡Ù†ÙŠØ¯ÙŠ]"
-3,genre_raw,map_genre to fixed list; unmapped rejected,46,Ø¯Ø±Ø§Ù…Ø§ â†’ drama; Romantic drama â†’ drama|romance
-deduplication,row_uid,Remove repeated source row IDs only; retain similar titles in the same year,0,
-missing_values,source_year,Keep record; exclude from decade/year analyses until year is available,0,
-missing_values,director_raw,Keep missing value; do not invent information,1,
-missing_values,genre_raw,Keep missing value; do not invent information,2,
-missing_values,cast_raw,Keep missing value; do not invent information,1,
-missing_values,article_title,Keep missing value; do not invent information,21,
-title_matching,title,Compare title variants against Wikidata candidates from the same release year,39,"Preserve best score, runner-up score, and score margin"
-title_matching,film_id,Automatically accept only high-score matches with sufficient margin and unique Wikidata ID,27,
+step,column,rule,rows_affected,before_after_example
+3,"title_ar, title_en, cast, director",normalize_arabic (tashkeel/alef/teh-marbuta/digits/footnotes),39,الأرض → الارض
+3,"director_raw, cast_raw",split_names (commas + spaced-waw; unspaced-waw flagged ambiguous),123,"أحمد زكي، محمد هنيدي → [أحمد زكي, محمد هنيدي]"
+3,genre_raw,map_genre to fixed list; unmapped rejected,46,دراما → drama; Romantic drama → drama|romance
+deduplication,row_uid,Remove repeated source row IDs only; retain similar titles in the same year,0,39 input rows -> 39 unique row_uid (0 duplicate IDs removed)
+missing_values,source_year,Keep record; exclude from decade/year analyses until year is available,0,NA -> <NA> (retained for matching; 0 rows missing year)
+missing_values,director_raw,Keep missing value; do not invent information,1,NaN -> NaN (retained without inventing director)
+missing_values,genre_raw,Keep missing value; do not invent information,2,NaN -> NaN (retained; excluded only from genre analyses)
+missing_values,cast_raw,Keep missing value; do not invent information,1,NaN -> NaN (retained without inventing cast)
+missing_values,article_title,Keep missing value; do not invent information,21,NaN -> NaN (retained; matched via title_ar_raw variants)
+wikidata_collapse,film_id,Collapse Wikidata multi-claim fan-out (date x genre x director) to one row per unique film_id,701,"3,840 raw Wikidata rows -> 3,139 unique film_id rows"
+title_matching,title,Compare title variants against Wikidata candidates from the same release year,39,"Al-raqissa wa-l-siyasi (The Belly Dancer and the Politician) -> The Belly Dancer and the Politician (score=100.0, margin=60.0)"
+title_matching,film_id,Accept high-score matches automatically and overlay persistent manual review decisions,33,"Terrorism and Kebab (review, 82.9) -> Q2903547 (accepted); auto=27, manual=6"

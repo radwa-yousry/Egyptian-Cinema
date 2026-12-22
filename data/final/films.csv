@@ -875,7 +875,7 @@ Q12181942,إحنا أصحاب المطار,2001-01-01 00:00:00+00:00,2001,2000,y
 Q12181943,إحنا التلامذة,,,,unknown,,0,,0,False,,,,,0,not_applicable_unmatched
 Q12181945,We Are the Bus People,1979-10-22 00:00:00+00:00,1979,1970,day,,0,Hussein Kamal,1,False,,,,,0,not_applicable_unmatched
 Q12182079,Eza'at Hubb,2011-06-28 00:00:00+00:00,2011,2010,day,comedy | romance,2,Ahmad Samir Farag,1,False,,,,,0,not_applicable_unmatched
-Q12182165,Estakoza,1996-02-20 00:00:00+00:00,1996,1990,day,comedy | romance,2,Inas El Dighade,1,False,,,,,0,not_applicable_unmatched
+Q12182165,Estakoza,1996-02-20 00:00:00+00:00,1996,1990,day,comedy | romance,2,Inas El Dighade,1,True,wiki_1996_0_2,Istakoza (Lobsters),,,0,missing_article_title
 Q12182260,Esmail Yasin Tarazan,1958-01-01 00:00:00+00:00,1958,1950,year,,0,Niazi Mostafa,1,False,,,,,0,not_applicable_unmatched
 Q12182261,إسماعيل يس في جنينة الحيوانات,1957-09-16 00:00:00+00:00,1957,1950,day,,0,Seif Eddine Shawkat,1,False,,,,,0,not_applicable_unmatched
 Q12182263,إسماعيل يس في دمشق,1958-01-01 00:00:00+00:00,1958,1950,year,,0,Helmy Rafla,1,False,,,,,0,not_applicable_unmatched
@@ -1058,7 +1058,7 @@ Q12191739,Karnak,1975-01-01 00:00:00+00:00,1975,1970,year,other,1,Ali Badrakhan,
 Q12191852,الكمساريات الفاتنات,1957-03-11 00:00:00+00:00,1957,1950,day,comedy,1,Hasan Elsifi,1,False,,,,,0,not_applicable_unmatched
 Q12191935,Al-Kit Kat,1991-01-01 00:00:00+00:00,1991,1990,year,comedy | drama,2,Daoud Abdel Sayed,1,True,wiki_1991_0_1,Al-Kit Kat,Al-Kit Kat,,0,pending_api_snapshot
 Q12191939,الكيف,1985-01-01 00:00:00+00:00,1985,1980,year,,0,Ali Abdel-Khalek,1,False,,,,,0,not_applicable_unmatched
-Q12192009,Al-La'ib Ma'a Al-Kibar,1991-01-01 00:00:00+00:00,1991,1990,year,,0,Sherif Arafa,1,False,,,,,0,not_applicable_unmatched
+Q12192009,Al-La'ib Ma'a Al-Kibar,1991-01-01 00:00:00+00:00,1991,1990,year,,0,Sherif Arafa,1,True,wiki_1991_0_4,Allaeb Ma'a Alkebar (Playing With the Great),,,0,missing_article_title
 Q12192014,اللعيبة,1987-01-01 00:00:00+00:00,1987,1980,year,,0,Omar Abdel Aziz,1,False,,,,,0,not_applicable_unmatched
 Q12192036,El-Limby,2002-10-07 00:00:00+00:00,2002,2000,day,comedy,1,Wael Ehsan,1,False,,,,,0,not_applicable_unmatched
 Q12192037,El-Limby 8 GB,2010-06-16 00:00:00+00:00,2010,2010,day,comedy,1,,0,False,,,,,0,not_applicable_unmatched
@@ -1133,7 +1133,7 @@ Q12196060,"I Love You, Me Too",2003-11-26 00:00:00+00:00,2003,2000,day,,0,Mohamm
 Q12196062,بحبك وبموت فيك,2005-06-20 00:00:00+00:00,2005,2000,day,,0,,0,False,,,,,0,not_applicable_unmatched
 Q12196068,بحر الأوهام,1984-01-01 00:00:00+00:00,1984,1980,year,,0,,0,False,,,,,0,not_applicable_unmatched
 Q12196079,Bahr al nojoum,2008-07-30 00:00:00+00:00,2008,2000,day,other,1,Ahmed Mahdi | Ahmed Mahdy,2,False,,,,,0,not_applicable_unmatched
-Q12197625,Bekhit and Adila,1995-01-01 00:00:00+00:00,1995,1990,year,comedy,1,Nader Galal,1,False,,,,,0,not_applicable_unmatched
+Q12197625,Bekhit and Adila,1995-01-01 00:00:00+00:00,1995,1990,year,comedy,1,Nader Galal,1,True,wiki_1995_0_1,Bakhit Wa Adeela (Bakhit and Adeela),,,0,missing_article_title
 Q12197734,Replacement,2009-06-03 00:00:00+00:00,2009,2000,day,,0,Ahmad Ala El-Dib,1,False,,,,,0,not_applicable_unmatched
 Q12197750,بدون رقابة,2009-01-15 00:00:00+00:00,2009,2000,day,,0,,0,False,,,,,0,not_applicable_unmatched
 Q12197762,بديعة مصابني,1975-12-21 00:00:00+00:00,1975,1970,day,biography,1,Hassan el-Imam,1,False,,,,,0,not_applicable_unmatched
@@ -1352,7 +1352,7 @@ Q12218975,شقاوة بنات,1963-01-01 00:00:00+00:00,1963,1960,year,,0,Hosame
 Q12218976,The Awful Men,1966-01-01 00:00:00+00:00,1966,1960,year,,0,Hosameldin Mostafa,1,False,,,,,0,not_applicable_unmatched
 Q12218980,شقة الطلبة,1967-01-01 00:00:00+00:00,1967,1960,year,comedy,1,,0,False,,,,,0,not_applicable_unmatched
 Q12219045,شلة المراهقين,1973-01-01 00:00:00+00:00,1973,1970,year,,0,,0,False,,,,,0,not_applicable_unmatched
-Q12219091,Shams el-Zanati,1991-01-01 00:00:00+00:00,1991,1990,year,,0,Samir Seif,1,False,,,,,0,not_applicable_unmatched
+Q12219091,Shams el-Zanati,1991-01-01 00:00:00+00:00,1991,1990,year,,0,Samir Seif,1,True,wiki_1991_0_7,Shams Elzanaty,,,0,missing_article_title
 Q12219190,شهداء الغرام,1944-10-19 00:00:00+00:00,1944,1940,day,,0,Kamal Selim,1,False,,,,,0,not_applicable_unmatched
 Q12219222,Streets of Fire,1984-03-12 00:00:00+00:00,1984,1980,day,,0,Samir Seif,1,False,,,,,0,not_applicable_unmatched
 Q12219246,Short and Shirt and Cap,2000-07-01 00:00:00+00:00,2000,2000,day,comedy | romance,2,Said Hamed,1,False,,,,,0,not_applicable_unmatched
@@ -2494,7 +2494,7 @@ Q28923534,أريد حبا وحنانا,1978-01-01 00:00:00+00:00,1978,1970,year,
 Q28923535,A Man Wanted,2017-01-01 00:00:00+00:00,2017,2010,year,comedy,1,Mohamed Ali,1,False,,,,,0,not_applicable_unmatched
 Q28923536,أبو حلموس,1947-01-01 00:00:00+00:00,1947,1940,year,comedy,1,,0,False,,,,,0,not_applicable_unmatched
 Q2893901,Behind the Rainbow,2009-01-01 00:00:00+00:00,2009,2000,year,documentary,1,Jihan El-Tahri,1,False,,,,,0,not_applicable_unmatched
-Q2903547,Terrorism and Barbeque,1992-06-11 00:00:00+00:00,1992,1990,day,comedy,1,Sherif Arafa,1,False,,,,,0,not_applicable_unmatched
+Q2903547,Terrorism and Barbeque,1992-06-11 00:00:00+00:00,1992,1990,day,comedy,1,Sherif Arafa,1,True,wiki_1992_0_1,Al-Irhab Wal Kabab (Terrorism and Kebab),Terrorism and Kebab,,0,pending_api_snapshot
 Q29245629,El Achrar,1970-01-01 00:00:00+00:00,1970,1970,year,,0,Hosameldin Mostafa,1,False,,,,,0,not_applicable_unmatched
 Q29245636,Yom men el-Ayyam,2017-01-01 00:00:00+00:00,2017,2010,year,romance,1,,0,False,,,,,0,not_applicable_unmatched
 Q29245643,ياتهدي ياتعدي,2017-01-01 00:00:00+00:00,2017,2010,year,comedy,1,Khaled El Halafawy,1,False,,,,,0,not_applicable_unmatched
@@ -3095,7 +3095,7 @@ Q87121283,Marry Me Again?,2021-07-07 00:00:00+00:00,2021,2020,day,comedy,1,,0,Fa
 Q88874318,Q88874318,2011-01-01 00:00:00+00:00,2011,2010,year,,0,Sandra Gysi,1,False,,,,,0,not_applicable_unmatched
 Q8973124,El Gharib,1956-02-26 00:00:00+00:00,1956,1950,day,drama,1,Fatin Abdelwehab,1,False,,,,,0,not_applicable_unmatched
 Q909465,Hassan and Marcus,2008-01-01 00:00:00+00:00,2008,2000,year,comedy,1,Ramy Imam,1,False,,,,,0,not_applicable_unmatched
-Q91950946,The Accused (1992),1992-05-18 00:00:00+00:00,1992,1990,day,,0,Henry Barakat,1,False,,,,,0,not_applicable_unmatched
+Q91950946,The Accused (1992),1992-05-18 00:00:00+00:00,1992,1990,day,,0,Henry Barakat,1,True,wiki_1992_0_2,The Accused (El-Mottahama),,,0,missing_article_title
 Q94044749,The Most Dangerous Man,2018-07-11 00:00:00+00:00,2018,2010,day,comedy,1,,0,False,,,,,0,not_applicable_unmatched
 Q94838258,Q94838258,,,,unknown,,0,,0,False,,,,,0,not_applicable_unmatched
 Q94848236,Virgo,,,,unknown,,0,Mahmoud Zulfikar,1,False,,,,,0,not_applicable_unmatched

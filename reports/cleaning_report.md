@@ -17,8 +17,8 @@ Only repeated source row IDs are automatically removed.
 Similar titles in the same year are retained because they may represent different films.
 
 ## Wikidata title matching
-- Accepted: 27
-- Review: 6
+- Accepted: 33
+- Review: 0
 - Unmatched: 6
 
 Automatic acceptance requires:
@@ -31,6 +31,7 @@ Review and unmatched records are retained. An unmatched title does not mean the 
 ## Output files
 - Cleaned data: `data\interim\films_cleaned.csv`
 - Match review: `data\interim\title_match_review.csv`
+- Manual review decisions (persistent): `data\interim\title_match_manual_decisions.csv`
 - Missing-value report: `reports\missing_value_report.csv`
 - Change log: `reports\cleaning_changelog.csv`
 - Rejected rows: `data\rejected\rejected_rows.csv`
