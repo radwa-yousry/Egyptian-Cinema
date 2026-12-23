@@ -19,7 +19,11 @@ PKG_ROOT = Path(__file__).resolve().parents[1]
 if str(PKG_ROOT) not in sys.path:
     sys.path.insert(0, str(PKG_ROOT))
 
-from run_api_integration_stage import run_stage
+from run_api_integration_stage import (
+    _build_articles_for_fetch,
+    _load_wikipedia_films,
+    run_stage,
+)
 from src.api_pageviews import (
     build_date_pages,
     build_identifying_headers,
@@ -162,13 +166,44 @@ class TestApiPageviews(unittest.TestCase):
             self.assertEqual(manifest_rows[0]["rows"], "2")
 
             parsed_df = parse_pageviews_raw(raw_dir, output_csv=tmp_path / "data" / "final" / "page_views.csv")
-            # 2 monthly rows for Q1 + 1 sentinel row for Q2 missing_article
             self.assertEqual(len(parsed_df), 3)
             q2_status = parsed_df.loc[parsed_df["film_id"] == "Q2", "status"].iloc[0]
             self.assertEqual(q2_status, "missing_article")
 
 
 class TestIntegrationAndRunner(unittest.TestCase):
+    def test_prefers_films_cleaned_over_wikipedia_cleaned(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            interim = root / "data" / "interim"
+            interim.mkdir(parents=True)
+            cleaned = interim / "films_cleaned.csv"
+            wiki_cleaned = interim / "wikipedia_films_cleaned.csv"
+            pd.DataFrame([{"title_en": "Correct File", "release_year": "1991"}]).to_csv(cleaned, index=False)
+            pd.DataFrame([{"title_en": "Wrong File", "release_year": "1991"}]).to_csv(wiki_cleaned, index=False)
+
+            cfg = {
+                "paths": {
+                    "cleaned_data_file": str(cleaned),
+                    "wikipedia_cleaned_file": str(wiki_cleaned),
+                }
+            }
+            loaded = _load_wikipedia_films(cfg)
+            self.assertEqual(loaded["title_en"].iloc[0], "Correct File")
+
+    def test_build_articles_uses_real_film_id_and_flexible_title_col(self) -> None:
+        merged_main = pd.DataFrame(
+            [
+                {"film_id": "Q101", "title_en": "Kit Kat", "release_year": "1991"},
+                {"film_id": "UNMATCHED_WIKI_0", "title_en": "Orphan Film", "release_year": "1995"},
+            ]
+        )
+        wd_films = pd.DataFrame([{"film_id": "Q101", "wikidata_title": "Kit Kat"}])
+        articles = _build_articles_for_fetch(merged_main, wd_films)
+        self.assertEqual(len(articles), 1)
+        self.assertEqual(articles.loc[0, "film_id"], "Q101")
+        self.assertEqual(articles.loc[0, "article_title"], "Kit Kat")
+
     def test_wikidata_aggregation_and_merges(self) -> None:
         wd_raw = pd.DataFrame(
             [
@@ -252,7 +287,6 @@ class TestIntegrationAndRunner(unittest.TestCase):
             (root / "data" / "final").mkdir(parents=True)
             (root / "reports" / "figures").mkdir(parents=True)
 
-            # Seed raw Wikidata CSV (matching Member 1's schema)
             pd.DataFrame(
                 [
                     {
@@ -267,12 +301,10 @@ class TestIntegrationAndRunner(unittest.TestCase):
                 ]
             ).to_csv(root / "data" / "raw" / "wikidata_films_2026-12-08.csv", index=False)
 
-            # Seed cleaned Wikipedia table
             pd.DataFrame(
                 [{"title_en": "Kit Kat", "release_year": "1991", "article_title": "Kit Kat (film)"}]
-            ).to_csv(root / "data" / "interim" / "wikipedia_films_cleaned.csv", index=False)
+            ).to_csv(root / "data" / "interim" / "films_cleaned.csv", index=False)
 
-            # Seed cached raw pageviews JSON
             pv_json = {
                 "records": [
                     {
@@ -298,7 +330,7 @@ class TestIntegrationAndRunner(unittest.TestCase):
                     "figures_folder": str(root / "reports" / "figures"),
                     "manifest_file": str(root / "data" / "raw" / "MANIFEST.csv"),
                     "log_file": str(root / "logs" / "pipeline.log"),
-                    "wikipedia_cleaned_file": str(root / "data" / "interim" / "wikipedia_films_cleaned.csv"),
+                    "cleaned_data_file": str(root / "data" / "interim" / "films_cleaned.csv"),
                     "integrated_films_file": str(root / "data" / "interim" / "integrated_films.csv"),
                     "pageviews_file": str(root / "data" / "final" / "page_views.csv"),
                     "integration_report": str(root / "reports" / "integration_report.md"),

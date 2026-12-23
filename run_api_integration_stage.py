@@ -1,4 +1,6 @@
-"""
+"""Runner for Team Role 2 (API and Integration Lead) — Project 11: Egyptian Cinema.
+
+Supports two modes required by the course verification rules:
   1. Offline mode (default): ``python run_api_integration_stage.py --offline``
      Reads only from saved raw snapshots in ``data/raw/`` (no network calls).
   2. Online fetch mode: ``python run_api_integration_stage.py --fetch``
@@ -57,21 +59,103 @@ def _load_latest_wikidata_csv(raw_folder: Path) -> pd.DataFrame:
 
 
 def _load_wikipedia_films(config: dict[str, Any]) -> pd.DataFrame:
-    """Load cleaned Wikipedia films if produced by Role 3/4, or return empty typed frame."""
+    """Load the team's cleaned films table, prioritizing ``films_cleaned.csv``.
+
+    Fix: previously checked ``wikipedia_films_cleaned.csv`` first, which could
+    pick an older/different intermediate file lacking expected columns.
+    """
     paths_cfg = config.get("paths", {})
     candidates = [
-        Path(paths_cfg.get("wikipedia_cleaned_file", "data/interim/wikipedia_films_cleaned.csv")),
         Path(paths_cfg.get("cleaned_data_file", "data/interim/films_cleaned.csv")),
+        Path(paths_cfg.get("wikipedia_cleaned_file", "data/interim/wikipedia_films_cleaned.csv")),
     ]
+    seen: set[Path] = set()
     for cand in candidates:
+        if cand in seen:
+            continue
+        seen.add(cand)
         if cand.exists():
-            logger.info("Loading Wikipedia films table: %s", cand)
+            logger.info("Loading cleaned films table: %s", cand)
             return pd.read_csv(cand, dtype=str, encoding="utf-8")
     logger.warning(
-        "No cleaned Wikipedia film file found (%s); proceeding with empty left table for schema-safe integration.",
+        "No cleaned film file found (%s); proceeding with empty left table for schema-safe integration.",
         [str(c) for c in candidates],
     )
     return pd.DataFrame(columns=["film_id", "title_en", "release_year", "article_title"])
+
+
+def _pick_first_present_column(df: pd.DataFrame, candidates: list[str]) -> str | None:
+    """Return the first column name in ``candidates`` that exists in ``df``."""
+    for col in candidates:
+        if col in df.columns:
+            return col
+    return None
+
+
+def _build_articles_for_fetch(
+    merged_main: pd.DataFrame,
+    wikidata_films: pd.DataFrame,
+) -> pd.DataFrame:
+    """Build ``(film_id, article_title)`` rows for the Wikimedia Pageviews API.
+
+    Fixes:
+      - Uses ``merged_main`` (post Wikipedia <-> Wikidata merge) so every matched
+        film carries its real Wikidata ``film_id`` (e.g. ``Q101``) instead of a
+        fake row index (``0, 1, 2, ...``).
+      - Resolves the title column safely across schemas (``article_title``,
+        ``wiki_title``, ``title_en``, ``title``, ``wikidata_title``, ``filmLabel``)
+        instead of raising ``KeyError: 'title'``.
+    """
+    title_candidates = [
+        "article_title",
+        "wiki_title",
+        "wikipedia_title",
+        "title_en",
+        "title",
+        "wikidata_title",
+        "filmLabel",
+    ]
+    rows_df = merged_main.copy()
+
+    # Keep only rows that have a real Wikidata film_id (not synthetic UNMATCHED_WIKI_*)
+    if "film_id" in rows_df.columns:
+        valid_id = (
+            rows_df["film_id"].notna()
+            & rows_df["film_id"].astype(str).str.strip().ne("")
+            & ~rows_df["film_id"].astype(str).str.startswith("UNMATCHED_")
+        )
+        matched_df = rows_df.loc[valid_id].copy()
+    else:
+        matched_df = pd.DataFrame()
+
+    if matched_df.empty:
+        # Fallback to Wikidata films (still using real Q-IDs, never row indices)
+        title_col = _pick_first_present_column(wikidata_films, title_candidates)
+        if not title_col or "film_id" not in wikidata_films.columns:
+            raise KeyError(
+                f"Could not find both 'film_id' and a title column in wikidata_films. "
+                f"Available columns: {list(wikidata_films.columns)}"
+            )
+        articles = wikidata_films[["film_id", title_col]].rename(columns={title_col: "article_title"})
+    else:
+        title_col = _pick_first_present_column(matched_df, title_candidates)
+        if not title_col:
+            raise KeyError(
+                f"Could not find a title column in merged_main. "
+                f"Available columns: {list(matched_df.columns)}"
+            )
+        articles = matched_df[["film_id", title_col]].rename(columns={title_col: "article_title"})
+
+    articles = articles.copy()
+    articles["film_id"] = articles["film_id"].astype(str).str.strip()
+    articles["article_title"] = articles["article_title"].astype(str).str.strip()
+    articles = articles[
+        (articles["film_id"] != "")
+        & (articles["article_title"] != "")
+        & (articles["article_title"].str.lower() != "nan")
+    ].drop_duplicates(subset=["article_title"])
+
+    return articles.reset_index(drop=True)
 
 
 def run_stage(
@@ -108,28 +192,26 @@ def run_stage(
     review_path = Path(paths_cfg.get("title_match_review_file", interim_folder / "title_match_review.csv"))
     review_df = pd.read_csv(review_path, dtype=str, encoding="utf-8") if review_path.exists() else None
 
-    if fetch:
-        # Build article list from Wikipedia films (or Wikidata titles if Wiki not yet scraped)
-        if not wiki_films.empty and "article_title" in wiki_films.columns:
-            articles_input = wiki_films[["article_title"]].copy()
-            articles_input["film_id"] = wiki_films.get("film_id", pd.Series(range(len(wiki_films))))
-        else:
-            articles_input = wikidata_films[["film_id", "wikidata_title"]].rename(
-                columns={"wikidata_title": "article_title"}
-            )
-        if sample_size is not None and sample_size > 0:
-            articles_input = articles_input.head(sample_size)
-            logger.info("Running API fetch in sample mode: %d articles", len(articles_input))
-        fetch_pageviews_for_articles(articles_input, config)
-
-    pageviews_csv = Path(paths_cfg.get("pageviews_file", final_folder / "page_views.csv"))
-    pageviews_df = parse_pageviews_raw(raw_folder, output_csv=pageviews_csv)
-
+    # 1. Perform main merge FIRST so every matched film carries its real Wikidata film_id
     merged_main, main_audit = merge_wikipedia_and_wikidata(
         wiki_films,
         wikidata_films,
         title_match_review_df=review_df,
     )
+
+    # 2. Optionally fetch Wikimedia Pageviews using real film_id + resolved article_title
+    if fetch:
+        articles_input = _build_articles_for_fetch(merged_main, wikidata_films)
+        if sample_size is not None and sample_size > 0:
+            articles_input = articles_input.head(sample_size)
+            logger.info("Running API fetch in sample mode: %d articles", len(articles_input))
+        logger.info("Fetching pageviews for %d unique articles with real film_id values.", len(articles_input))
+        fetch_pageviews_for_articles(articles_input, config)
+
+    # 3. Parse cached pageviews JSON offline and attach to integrated films
+    pageviews_csv = Path(paths_cfg.get("pageviews_file", final_folder / "page_views.csv"))
+    pageviews_df = parse_pageviews_raw(raw_folder, output_csv=pageviews_csv)
+
     integrated_df, pv_audit = merge_films_with_pageviews(merged_main, pageviews_df)
 
     integrated_out = Path(paths_cfg.get("integrated_films_file", interim_folder / "integrated_films.csv"))
