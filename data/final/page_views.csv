@@ -1,34 +1,1798 @@
 film_id,article_title,resolved_title,was_redirected,year_month,timestamp_utc,views,status,retrieved_at_utc
-Q7716477,The Belly Dancer and the Politician (film),,False,,,,pending_api_snapshot,2026-12-22T23:26:50Z
-Q12208984,,,False,,,,missing_article_title,2026-12-22T23:26:50Z
-Q2834256,Alexandria Again and Forever,,False,,,,pending_api_snapshot,2026-12-22T23:26:50Z
-Q12205409,,,False,,,,missing_article_title,2026-12-22T23:26:50Z
-Q12234158,Kaboria (film),,False,,,,pending_api_snapshot,2026-12-22T23:26:50Z
-Q100266714,,,False,,,,missing_article_title,2026-12-22T23:26:50Z
-Q12191935,Al-Kit Kat,,False,,,,pending_api_snapshot,2026-12-22T23:26:50Z
-Q12237264,Wicked Game (film),,False,,,,pending_api_snapshot,2026-12-22T23:26:50Z
-Q4703119,Al-Ra'i wal Nisaa,,False,,,,pending_api_snapshot,2026-12-22T23:26:50Z
-Q12192009,,,False,,,,missing_article_title,2026-12-22T23:26:50Z
-Q12194661,,,False,,,,missing_article_title,2026-12-22T23:26:50Z
-Q12242871,,,False,,,,missing_article_title,2026-12-22T23:26:50Z
-Q12219091,,,False,,,,missing_article_title,2026-12-22T23:26:50Z
-Q5989189,War in the Land of Egypt,,False,,,,pending_api_snapshot,2026-12-22T23:26:50Z
-Q2903547,Terrorism and Kebab,,False,,,,pending_api_snapshot,2026-12-22T23:26:50Z
-Q91950946,,,False,,,,missing_article_title,2026-12-22T23:26:50Z
-Q12193857,,,False,,,,missing_article_title,2026-12-22T23:26:50Z
-Q17334881,,,False,,,,missing_article_title,2026-12-22T23:26:50Z
-Q12242588,Mr Karate,,False,,,,pending_api_snapshot,2026-12-22T23:26:50Z
-Q12189684,Road to Eilat,,False,,,,pending_api_snapshot,2026-12-22T23:26:50Z
-Q12183747,The Terrorist (1994 film),,False,,,,pending_api_snapshot,2026-12-22T23:26:50Z
-Q3205314,Al-Mohager,,False,,,,pending_api_snapshot,2026-12-22T23:26:50Z
-Q12197625,,,False,,,,missing_article_title,2026-12-22T23:26:50Z
-Q12222009,,,False,,,,missing_article_title,2026-12-22T23:26:50Z
-Q12194552,,,False,,,,missing_article_title,2026-12-22T23:26:50Z
-Q12182165,,,False,,,,missing_article_title,2026-12-22T23:26:50Z
-Q6967610,Nasser 56,,False,,,,pending_api_snapshot,2026-12-22T23:26:50Z
-Q1170237,Destiny (1997 film),,False,,,,pending_api_snapshot,2026-12-22T23:26:50Z
-Q12183111,,,False,,,,missing_article_title,2026-12-22T23:26:50Z
-Q12213315,,,False,,,,missing_article_title,2026-12-22T23:26:50Z
-Q3202634,The Other (1999 film),,False,,,,pending_api_snapshot,2026-12-22T23:26:50Z
-Q5351536,El Madina,,False,,,,pending_api_snapshot,2026-12-22T23:26:50Z
-Q12194786,,,False,,,,missing_article_title,2026-12-22T23:26:50Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2015-07,2015070100,746,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2015-08,2015080100,891,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2015-09,2015090100,837,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2015-10,2015100100,803,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2015-11,2015110100,902,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2015-12,2015120100,886,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2016-01,2016010100,863,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2016-02,2016020100,975,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2016-03,2016030100,961,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2016-04,2016040100,993,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2016-05,2016050100,828,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2016-06,2016060100,700,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2016-07,2016070100,672,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2016-08,2016080100,629,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2016-09,2016090100,899,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2016-10,2016100100,829,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2016-11,2016110100,870,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2016-12,2016120100,919,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2017-01,2017010100,915,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2017-02,2017020100,855,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2017-03,2017030100,1018,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2017-04,2017040100,910,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2017-05,2017050100,835,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2017-06,2017060100,646,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2017-07,2017070100,618,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2017-08,2017080100,660,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2017-09,2017090100,741,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2017-10,2017100100,749,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2017-11,2017110100,743,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2017-12,2017120100,667,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2018-01,2018010100,755,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2018-02,2018020100,659,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2018-03,2018030100,732,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2018-04,2018040100,805,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2018-05,2018050100,704,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2018-06,2018060100,721,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2018-07,2018070100,608,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2018-08,2018080100,729,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2018-09,2018090100,733,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2018-10,2018100100,732,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2018-11,2018110100,784,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2018-12,2018120100,770,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2019-01,2019010100,738,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2019-02,2019020100,733,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2019-03,2019030100,821,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2019-04,2019040100,727,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2019-05,2019050100,531,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2019-06,2019060100,535,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2019-07,2019070100,583,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2019-08,2019080100,526,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2019-09,2019090100,664,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2019-10,2019100100,683,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2019-11,2019110100,764,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2019-12,2019120100,730,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2020-01,2020010100,687,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2020-02,2020020100,610,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2020-03,2020030100,602,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2020-04,2020040100,914,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2020-05,2020050100,988,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2020-06,2020060100,2044,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2020-07,2020070100,1829,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2020-08,2020080100,1353,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2020-09,2020090100,1307,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2020-10,2020100100,1345,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2020-11,2020110100,1296,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2020-12,2020120100,1317,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2021-01,2021010100,1286,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2021-02,2021020100,1145,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2021-03,2021030100,1478,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2021-04,2021040100,1346,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2021-05,2021050100,1104,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2021-06,2021060100,868,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2021-07,2021070100,887,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2021-08,2021080100,849,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2021-09,2021090100,943,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2021-10,2021100100,942,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2021-11,2021110100,1409,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2021-12,2021120100,1385,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2022-01,2022010100,1108,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2022-02,2022020100,1030,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2022-03,2022030100,1091,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2022-04,2022040100,1180,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2022-05,2022050100,986,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2022-06,2022060100,1052,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2022-07,2022070100,1011,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2022-08,2022080100,1157,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2022-09,2022090100,1152,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2022-10,2022100100,1048,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2022-11,2022110100,1051,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2022-12,2022120100,1027,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2023-01,2023010100,1262,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2023-02,2023020100,1233,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2023-03,2023030100,1304,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2023-04,2023040100,1022,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2023-05,2023050100,1172,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2023-06,2023060100,1260,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2023-07,2023070100,842,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2023-08,2023080100,780,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2023-09,2023090100,878,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2023-10,2023100100,959,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2023-11,2023110100,900,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2023-12,2023120100,1034,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2024-01,2024010100,1132,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2024-02,2024020100,1015,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2024-03,2024030100,986,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2024-04,2024040100,884,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2024-05,2024050100,746,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2024-06,2024060100,589,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2024-07,2024070100,632,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2024-08,2024080100,722,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2024-09,2024090100,683,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2024-10,2024100100,827,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2024-11,2024110100,678,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2024-12,2024120100,819,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2025-01,2025010100,822,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2025-02,2025020100,804,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2025-03,2025030100,661,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2025-04,2025040100,800,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2025-05,2025050100,915,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2025-06,2025060100,739,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2025-07,2025070100,740,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2025-08,2025080100,799,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2025-09,2025090100,813,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2025-10,2025100100,840,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2025-11,2025110100,850,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2025-12,2025120100,854,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2026-01,2026010100,933,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2026-02,2026020100,847,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2026-03,2026030100,760,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2026-04,2026040100,700,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2026-05,2026050100,843,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2026-06,2026060100,680,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2026-07,2026070100,644,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2026-08,2026080100,755,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2026-09,2026090100,788,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2026-10,2026100100,841,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2026-11,2026110100,855,ok,2026-12-23T11:04:04Z
+Q1170237,Destiny (1997 film),Destiny (1997 film),False,2026-12,2026120100,28,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2015-07,2015070100,284,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2015-08,2015080100,262,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2015-09,2015090100,219,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2015-10,2015100100,254,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2015-11,2015110100,261,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2015-12,2015120100,336,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2016-01,2016010100,281,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2016-02,2016020100,267,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2016-03,2016030100,254,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2016-04,2016040100,306,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2016-05,2016050100,258,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2016-06,2016060100,212,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2016-07,2016070100,246,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2016-08,2016080100,281,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2016-09,2016090100,254,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2016-10,2016100100,238,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2016-11,2016110100,252,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2016-12,2016120100,287,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2017-01,2017010100,293,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2017-02,2017020100,298,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2017-03,2017030100,289,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2017-04,2017040100,392,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2017-05,2017050100,324,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2017-06,2017060100,245,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2017-07,2017070100,303,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2017-08,2017080100,255,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2017-09,2017090100,228,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2017-10,2017100100,248,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2017-11,2017110100,276,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2017-12,2017120100,249,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2018-01,2018010100,282,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2018-02,2018020100,253,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2018-03,2018030100,295,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2018-04,2018040100,223,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2018-05,2018050100,282,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2018-06,2018060100,166,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2018-07,2018070100,240,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2018-08,2018080100,314,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2018-09,2018090100,289,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2018-10,2018100100,341,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2018-11,2018110100,388,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2018-12,2018120100,336,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2019-01,2019010100,281,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2019-02,2019020100,300,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2019-03,2019030100,305,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2019-04,2019040100,268,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2019-05,2019050100,238,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2019-06,2019060100,209,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2019-07,2019070100,230,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2019-08,2019080100,227,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2019-09,2019090100,194,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2019-10,2019100100,275,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2019-11,2019110100,333,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2019-12,2019120100,288,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2020-01,2020010100,248,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2020-02,2020020100,1266,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2020-03,2020030100,372,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2020-04,2020040100,405,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2020-05,2020050100,381,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2020-06,2020060100,386,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2020-07,2020070100,252,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2020-08,2020080100,293,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2020-09,2020090100,272,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2020-10,2020100100,266,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2020-11,2020110100,290,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2020-12,2020120100,249,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2021-01,2021010100,342,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2021-02,2021020100,259,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2021-03,2021030100,250,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2021-04,2021040100,237,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2021-05,2021050100,275,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2021-06,2021060100,220,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2021-07,2021070100,276,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2021-08,2021080100,284,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2021-09,2021090100,273,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2021-10,2021100100,180,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2021-11,2021110100,243,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2021-12,2021120100,227,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2022-01,2022010100,228,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2022-02,2022020100,234,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2022-03,2022030100,195,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2022-04,2022040100,230,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2022-05,2022050100,296,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2022-06,2022060100,238,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2022-07,2022070100,266,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2022-08,2022080100,277,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2022-09,2022090100,453,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2022-10,2022100100,280,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2022-11,2022110100,270,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2022-12,2022120100,262,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2023-01,2023010100,227,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2023-02,2023020100,230,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2023-03,2023030100,324,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2023-04,2023040100,293,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2023-05,2023050100,329,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2023-06,2023060100,301,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2023-07,2023070100,326,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2023-08,2023080100,341,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2023-09,2023090100,257,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2023-10,2023100100,330,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2023-11,2023110100,341,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2023-12,2023120100,340,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2024-01,2024010100,368,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2024-02,2024020100,347,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2024-03,2024030100,288,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2024-04,2024040100,342,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2024-05,2024050100,364,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2024-06,2024060100,299,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2024-07,2024070100,338,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2024-08,2024080100,340,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2024-09,2024090100,376,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2024-10,2024100100,324,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2024-11,2024110100,358,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2024-12,2024120100,420,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2025-01,2025010100,406,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2025-02,2025020100,493,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2025-03,2025030100,316,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2025-04,2025040100,371,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2025-05,2025050100,435,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2025-06,2025060100,385,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2025-07,2025070100,370,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2025-08,2025080100,417,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2025-09,2025090100,379,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2025-10,2025100100,382,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2025-11,2025110100,472,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2025-12,2025120100,531,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2026-01,2026010100,545,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2026-02,2026020100,345,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2026-03,2026030100,424,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2026-04,2026040100,331,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2026-05,2026050100,372,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2026-06,2026060100,420,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2026-07,2026070100,411,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2026-08,2026080100,375,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2026-09,2026090100,434,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2026-10,2026100100,411,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2026-11,2026110100,440,ok,2026-12-23T11:04:04Z
+Q12183747,The Terrorist (1994 film),The Terrorist (1994 film),False,2026-12,2026120100,20,ok,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2021-09,2021090100,165,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2021-10,2021100100,170,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2021-11,2021110100,141,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2021-12,2021120100,118,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2022-01,2022010100,167,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2022-02,2022020100,130,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2022-03,2022030100,92,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2022-04,2022040100,150,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2022-05,2022050100,165,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2022-06,2022060100,156,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2022-07,2022070100,197,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2022-08,2022080100,197,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2022-09,2022090100,218,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2022-10,2022100100,198,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2022-11,2022110100,161,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2022-12,2022120100,163,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2023-01,2023010100,213,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2023-02,2023020100,173,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2023-03,2023030100,173,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2023-04,2023040100,271,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2023-05,2023050100,224,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2023-06,2023060100,188,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2023-07,2023070100,205,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2023-08,2023080100,219,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2023-09,2023090100,213,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2023-10,2023100100,566,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2023-11,2023110100,294,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2023-12,2023120100,239,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2024-01,2024010100,366,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2024-02,2024020100,295,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2024-03,2024030100,252,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2024-04,2024040100,217,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2024-05,2024050100,240,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2024-06,2024060100,244,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2024-07,2024070100,288,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2024-08,2024080100,292,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2024-09,2024090100,263,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2024-10,2024100100,368,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2024-11,2024110100,289,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2024-12,2024120100,552,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2025-01,2025010100,456,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2025-02,2025020100,408,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2025-03,2025030100,422,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2025-04,2025040100,395,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2025-05,2025050100,380,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2025-06,2025060100,532,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2025-07,2025070100,415,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2025-08,2025080100,446,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2025-09,2025090100,464,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2025-10,2025100100,522,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2025-11,2025110100,371,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2025-12,2025120100,455,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2026-01,2026010100,513,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2026-02,2026020100,359,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2026-03,2026030100,400,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2026-04,2026040100,271,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2026-05,2026050100,268,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2026-06,2026060100,246,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2026-07,2026070100,274,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2026-08,2026080100,275,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2026-09,2026090100,237,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2026-10,2026100100,307,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2026-11,2026110100,259,missing_article,2026-12-23T11:04:04Z
+Q12189684,Road to Eilat,Road to Eilat,False,2026-12,2026120100,3,missing_article,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2017-10,2017100100,171,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2017-11,2017110100,220,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2017-12,2017120100,213,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2018-01,2018010100,221,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2018-02,2018020100,244,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2018-03,2018030100,259,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2018-04,2018040100,180,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2018-05,2018050100,161,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2018-06,2018060100,163,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2018-07,2018070100,197,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2018-08,2018080100,189,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2018-09,2018090100,148,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2018-10,2018100100,159,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2018-11,2018110100,297,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2018-12,2018120100,244,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2019-01,2019010100,237,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2019-02,2019020100,202,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2019-03,2019030100,281,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2019-04,2019040100,204,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2019-05,2019050100,172,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2019-06,2019060100,183,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2019-07,2019070100,202,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2019-08,2019080100,222,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2019-09,2019090100,182,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2019-10,2019100100,254,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2019-11,2019110100,283,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2019-12,2019120100,291,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2020-01,2020010100,242,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2020-02,2020020100,286,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2020-03,2020030100,204,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2020-04,2020040100,383,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2020-05,2020050100,432,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2020-06,2020060100,332,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2020-07,2020070100,305,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2020-08,2020080100,234,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2020-09,2020090100,264,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2020-10,2020100100,205,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2020-11,2020110100,217,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2020-12,2020120100,206,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2021-01,2021010100,249,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2021-02,2021020100,193,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2021-03,2021030100,216,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2021-04,2021040100,217,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2021-05,2021050100,175,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2021-06,2021060100,155,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2021-07,2021070100,176,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2021-08,2021080100,216,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2021-09,2021090100,201,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2021-10,2021100100,292,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2021-11,2021110100,325,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2021-12,2021120100,306,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2022-01,2022010100,334,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2022-02,2022020100,264,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2022-03,2022030100,262,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2022-04,2022040100,224,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2022-05,2022050100,290,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2022-06,2022060100,374,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2022-07,2022070100,241,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2022-08,2022080100,340,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2022-09,2022090100,260,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2022-10,2022100100,261,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2022-11,2022110100,298,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2022-12,2022120100,244,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2023-01,2023010100,301,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2023-02,2023020100,396,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2023-03,2023030100,364,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2023-04,2023040100,285,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2023-05,2023050100,416,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2023-06,2023060100,310,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2023-07,2023070100,279,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2023-08,2023080100,315,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2023-09,2023090100,301,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2023-10,2023100100,292,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2023-11,2023110100,258,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2023-12,2023120100,323,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2024-01,2024010100,377,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2024-02,2024020100,275,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2024-03,2024030100,277,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2024-04,2024040100,280,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2024-05,2024050100,335,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2024-06,2024060100,262,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2024-07,2024070100,283,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2024-08,2024080100,363,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2024-09,2024090100,348,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2024-10,2024100100,345,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2024-11,2024110100,367,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2024-12,2024120100,304,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2025-01,2025010100,306,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2025-02,2025020100,288,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2025-03,2025030100,394,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2025-04,2025040100,526,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2025-05,2025050100,402,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2025-06,2025060100,387,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2025-07,2025070100,324,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2025-08,2025080100,358,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2025-09,2025090100,353,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2025-10,2025100100,281,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2025-11,2025110100,358,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2025-12,2025120100,1255,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2026-01,2026010100,568,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2026-02,2026020100,317,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2026-03,2026030100,546,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2026-04,2026040100,322,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2026-05,2026050100,351,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2026-06,2026060100,436,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2026-07,2026070100,382,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2026-08,2026080100,436,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2026-09,2026090100,359,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2026-10,2026100100,427,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2026-11,2026110100,451,ok,2026-12-23T11:04:04Z
+Q12191935,Al-Kit Kat,The Kit Kat,True,2026-12,2026120100,13,ok,2026-12-23T11:04:04Z
+Q12234158,Kaboria (film),Kaboria,True,2026-10,2026100100,55,missing_article,2026-12-23T11:04:04Z
+Q12234158,Kaboria (film),Kaboria,True,2026-11,2026110100,158,missing_article,2026-12-23T11:04:04Z
+Q12234158,Kaboria (film),Kaboria,True,2026-12,2026120100,16,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2021-08,2021080100,132,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2021-09,2021090100,282,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2021-10,2021100100,75,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2021-11,2021110100,118,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2021-12,2021120100,72,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2022-01,2022010100,103,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2022-02,2022020100,112,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2022-03,2022030100,113,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2022-04,2022040100,115,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2022-05,2022050100,152,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2022-06,2022060100,118,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2022-07,2022070100,184,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2022-08,2022080100,178,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2022-09,2022090100,255,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2022-10,2022100100,264,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2022-11,2022110100,223,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2022-12,2022120100,196,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2023-01,2023010100,182,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2023-02,2023020100,143,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2023-03,2023030100,232,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2023-04,2023040100,306,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2023-05,2023050100,260,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2023-06,2023060100,338,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2023-07,2023070100,253,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2023-08,2023080100,197,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2023-09,2023090100,144,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2023-10,2023100100,174,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2023-11,2023110100,155,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2023-12,2023120100,169,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2024-01,2024010100,165,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2024-02,2024020100,118,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2024-03,2024030100,152,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2024-04,2024040100,141,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2024-05,2024050100,143,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2024-06,2024060100,128,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2024-07,2024070100,122,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2024-08,2024080100,112,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2024-09,2024090100,119,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2024-10,2024100100,139,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2024-11,2024110100,149,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2024-12,2024120100,158,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2025-01,2025010100,168,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2025-02,2025020100,153,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2025-03,2025030100,214,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2025-04,2025040100,198,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2025-05,2025050100,212,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2025-06,2025060100,203,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2025-07,2025070100,200,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2025-08,2025080100,207,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2025-09,2025090100,202,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2025-10,2025100100,240,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2025-11,2025110100,185,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2025-12,2025120100,234,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2026-01,2026010100,296,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2026-02,2026020100,171,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2026-03,2026030100,154,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2026-04,2026040100,138,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2026-05,2026050100,159,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2026-06,2026060100,136,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2026-07,2026070100,152,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2026-08,2026080100,157,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2026-09,2026090100,188,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2026-10,2026100100,154,missing_article,2026-12-23T11:04:04Z
+Q12237264,Wicked Game (film),Wicked Game (film),False,2026-11,2026110100,107,missing_article,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2015-07,2015070100,148,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2015-08,2015080100,135,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2015-09,2015090100,143,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2015-10,2015100100,145,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2015-11,2015110100,109,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2015-12,2015120100,111,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2016-01,2016010100,110,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2016-02,2016020100,117,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2016-03,2016030100,109,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2016-04,2016040100,117,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2016-05,2016050100,153,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2016-06,2016060100,115,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2016-07,2016070100,656,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2016-08,2016080100,235,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2016-09,2016090100,146,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2016-10,2016100100,162,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2016-11,2016110100,142,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2016-12,2016120100,151,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2017-01,2017010100,153,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2017-02,2017020100,145,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2017-03,2017030100,160,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2017-04,2017040100,217,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2017-05,2017050100,133,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2017-06,2017060100,136,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2017-07,2017070100,190,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2017-08,2017080100,144,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2017-09,2017090100,117,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2017-10,2017100100,156,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2017-11,2017110100,116,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2017-12,2017120100,150,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2018-01,2018010100,183,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2018-02,2018020100,132,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2018-03,2018030100,122,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2018-04,2018040100,132,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2018-05,2018050100,151,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2018-06,2018060100,124,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2018-07,2018070100,157,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2018-08,2018080100,128,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2018-09,2018090100,134,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2018-10,2018100100,117,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2018-11,2018110100,136,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2018-12,2018120100,118,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2019-01,2019010100,134,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2019-02,2019020100,138,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2019-03,2019030100,156,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2019-04,2019040100,133,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2019-05,2019050100,124,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2019-06,2019060100,100,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2019-07,2019070100,137,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2019-08,2019080100,115,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2019-09,2019090100,124,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2019-10,2019100100,141,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2019-11,2019110100,177,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2019-12,2019120100,191,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2020-01,2020010100,217,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2020-02,2020020100,159,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2020-03,2020030100,180,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2020-04,2020040100,257,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2020-05,2020050100,263,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2020-06,2020060100,199,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2020-07,2020070100,164,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2020-08,2020080100,166,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2020-09,2020090100,128,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2020-10,2020100100,115,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2020-11,2020110100,295,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2020-12,2020120100,126,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2021-01,2021010100,176,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2021-02,2021020100,153,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2021-03,2021030100,141,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2021-04,2021040100,128,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2021-05,2021050100,144,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2021-06,2021060100,127,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2021-07,2021070100,162,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2021-08,2021080100,170,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2021-09,2021090100,129,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2021-10,2021100100,113,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2021-11,2021110100,119,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2021-12,2021120100,116,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2022-01,2022010100,119,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2022-02,2022020100,103,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2022-03,2022030100,96,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2022-04,2022040100,74,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2022-05,2022050100,100,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2022-06,2022060100,98,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2022-07,2022070100,229,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2022-08,2022080100,132,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2022-09,2022090100,96,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2022-10,2022100100,110,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2022-11,2022110100,142,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2022-12,2022120100,87,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2023-01,2023010100,99,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2023-02,2023020100,126,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2023-03,2023030100,147,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2023-04,2023040100,91,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2023-05,2023050100,109,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2023-06,2023060100,108,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2023-07,2023070100,109,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2023-08,2023080100,99,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2023-09,2023090100,122,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2023-10,2023100100,153,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2023-11,2023110100,98,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2023-12,2023120100,130,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2024-01,2024010100,152,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2024-02,2024020100,113,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2024-03,2024030100,146,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2024-04,2024040100,115,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2024-05,2024050100,153,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2024-06,2024060100,99,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2024-07,2024070100,156,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2024-08,2024080100,142,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2024-09,2024090100,145,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2024-10,2024100100,127,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2024-11,2024110100,135,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2024-12,2024120100,130,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2025-01,2025010100,123,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2025-02,2025020100,104,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2025-03,2025030100,147,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2025-04,2025040100,186,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2025-05,2025050100,225,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2025-06,2025060100,212,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2025-07,2025070100,158,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2025-08,2025080100,192,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2025-09,2025090100,249,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2025-10,2025100100,132,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2025-11,2025110100,143,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2025-12,2025120100,139,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2026-01,2026010100,153,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2026-02,2026020100,157,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2026-03,2026030100,167,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2026-04,2026040100,135,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2026-05,2026050100,329,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2026-06,2026060100,207,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2026-07,2026070100,249,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2026-08,2026080100,196,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2026-09,2026090100,178,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2026-10,2026100100,192,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2026-11,2026110100,165,ok,2026-12-23T11:04:04Z
+Q12242588,Mr Karate,Mr Karate,False,2026-12,2026120100,5,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2015-07,2015070100,115,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2015-08,2015080100,97,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2015-09,2015090100,122,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2015-10,2015100100,148,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2015-11,2015110100,235,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2015-12,2015120100,114,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2016-01,2016010100,114,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2016-02,2016020100,124,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2016-03,2016030100,130,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2016-04,2016040100,146,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2016-05,2016050100,107,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2016-06,2016060100,103,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2016-07,2016070100,144,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2016-08,2016080100,167,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2016-09,2016090100,146,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2016-10,2016100100,163,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2016-11,2016110100,191,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2016-12,2016120100,182,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2017-01,2017010100,190,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2017-02,2017020100,200,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2017-03,2017030100,225,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2017-04,2017040100,332,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2017-05,2017050100,233,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2017-06,2017060100,235,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2017-07,2017070100,198,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2017-08,2017080100,154,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2017-09,2017090100,185,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2017-10,2017100100,186,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2017-11,2017110100,151,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2017-12,2017120100,190,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2018-01,2018010100,152,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2018-02,2018020100,164,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2018-03,2018030100,189,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2018-04,2018040100,192,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2018-05,2018050100,169,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2018-06,2018060100,143,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2018-07,2018070100,229,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2018-08,2018080100,302,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2018-09,2018090100,266,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2018-10,2018100100,235,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2018-11,2018110100,230,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2018-12,2018120100,240,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2019-01,2019010100,246,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2019-02,2019020100,249,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2019-03,2019030100,365,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2019-04,2019040100,231,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2019-05,2019050100,336,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2019-06,2019060100,358,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2019-07,2019070100,211,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2019-08,2019080100,215,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2019-09,2019090100,168,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2019-10,2019100100,242,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2019-11,2019110100,226,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2019-12,2019120100,240,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2020-01,2020010100,264,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2020-02,2020020100,259,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2020-03,2020030100,263,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2020-04,2020040100,313,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2020-05,2020050100,441,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2020-06,2020060100,1370,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2020-07,2020070100,899,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2020-08,2020080100,1891,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2020-09,2020090100,977,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2020-10,2020100100,597,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2020-11,2020110100,570,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2020-12,2020120100,554,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2021-01,2021010100,624,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2021-02,2021020100,506,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2021-03,2021030100,505,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2021-04,2021040100,513,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2021-05,2021050100,525,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2021-06,2021060100,452,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2021-07,2021070100,421,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2021-08,2021080100,415,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2021-09,2021090100,906,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2021-10,2021100100,423,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2021-11,2021110100,426,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2021-12,2021120100,465,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2022-01,2022010100,441,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2022-02,2022020100,370,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2022-03,2022030100,769,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2022-04,2022040100,460,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2022-05,2022050100,423,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2022-06,2022060100,432,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2022-07,2022070100,416,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2022-08,2022080100,440,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2022-09,2022090100,506,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2022-10,2022100100,442,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2022-11,2022110100,358,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2022-12,2022120100,447,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2023-01,2023010100,493,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2023-02,2023020100,433,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2023-03,2023030100,533,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2023-04,2023040100,506,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2023-05,2023050100,582,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2023-06,2023060100,653,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2023-07,2023070100,424,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2023-08,2023080100,430,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2023-09,2023090100,375,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2023-10,2023100100,397,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2023-11,2023110100,274,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2023-12,2023120100,343,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2024-01,2024010100,373,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2024-02,2024020100,350,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2024-03,2024030100,281,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2024-04,2024040100,256,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2024-05,2024050100,372,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2024-06,2024060100,331,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2024-07,2024070100,337,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2024-08,2024080100,401,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2024-09,2024090100,389,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2024-10,2024100100,357,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2024-11,2024110100,448,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2024-12,2024120100,377,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2025-01,2025010100,345,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2025-02,2025020100,311,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2025-03,2025030100,329,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2025-04,2025040100,472,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2025-05,2025050100,471,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2025-06,2025060100,517,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2025-07,2025070100,561,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2025-08,2025080100,533,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2025-09,2025090100,559,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2025-10,2025100100,559,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2025-11,2025110100,501,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2025-12,2025120100,681,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2026-01,2026010100,608,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2026-02,2026020100,485,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2026-03,2026030100,509,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2026-04,2026040100,374,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2026-05,2026050100,342,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2026-06,2026060100,384,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2026-07,2026070100,329,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2026-08,2026080100,350,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2026-09,2026090100,372,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2026-10,2026100100,455,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2026-11,2026110100,361,ok,2026-12-23T11:04:04Z
+Q2834256,Alexandria Again and Forever,Alexandria Again and Forever,False,2026-12,2026120100,10,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2015-07,2015070100,869,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2015-08,2015080100,820,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2015-09,2015090100,634,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2015-10,2015100100,674,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2015-11,2015110100,920,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2015-12,2015120100,973,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2016-01,2016010100,876,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2016-02,2016020100,800,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2016-03,2016030100,848,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2016-04,2016040100,1026,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2016-05,2016050100,892,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2016-06,2016060100,570,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2016-07,2016070100,617,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2016-08,2016080100,541,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2016-09,2016090100,582,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2016-10,2016100100,854,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2016-11,2016110100,739,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2016-12,2016120100,876,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2017-01,2017010100,681,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2017-02,2017020100,715,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2017-03,2017030100,739,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2017-04,2017040100,882,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2017-05,2017050100,827,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2017-06,2017060100,520,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2017-07,2017070100,578,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2017-08,2017080100,550,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2017-09,2017090100,616,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2017-10,2017100100,614,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2017-11,2017110100,595,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2017-12,2017120100,839,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2018-01,2018010100,660,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2018-02,2018020100,516,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2018-03,2018030100,670,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2018-04,2018040100,613,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2018-05,2018050100,535,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2018-06,2018060100,384,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2018-07,2018070100,466,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2018-08,2018080100,529,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2018-09,2018090100,466,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2018-10,2018100100,673,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2018-11,2018110100,421,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2018-12,2018120100,563,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2019-01,2019010100,473,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2019-02,2019020100,630,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2019-03,2019030100,730,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2019-04,2019040100,657,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2019-05,2019050100,455,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2019-06,2019060100,375,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2019-07,2019070100,461,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2019-08,2019080100,468,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2019-09,2019090100,427,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2019-10,2019100100,543,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2019-11,2019110100,681,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2019-12,2019120100,436,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2020-01,2020010100,487,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2020-02,2020020100,510,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2020-03,2020030100,566,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2020-04,2020040100,716,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2020-05,2020050100,1010,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2020-06,2020060100,583,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2020-07,2020070100,563,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2020-08,2020080100,544,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2020-09,2020090100,452,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2020-10,2020100100,482,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2020-11,2020110100,559,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2020-12,2020120100,505,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2021-01,2021010100,1298,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2021-02,2021020100,642,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2021-03,2021030100,696,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2021-04,2021040100,606,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2021-05,2021050100,642,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2021-06,2021060100,1121,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2021-07,2021070100,596,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2021-08,2021080100,510,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2021-09,2021090100,491,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2021-10,2021100100,584,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2021-11,2021110100,638,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2021-12,2021120100,586,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2022-01,2022010100,597,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2022-02,2022020100,602,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2022-03,2022030100,654,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2022-04,2022040100,638,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2022-05,2022050100,527,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2022-06,2022060100,450,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2022-07,2022070100,538,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2022-08,2022080100,481,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2022-09,2022090100,676,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2022-10,2022100100,547,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2022-11,2022110100,553,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2022-12,2022120100,555,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2023-01,2023010100,515,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2023-02,2023020100,601,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2023-03,2023030100,604,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2023-04,2023040100,525,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2023-05,2023050100,497,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2023-06,2023060100,430,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2023-07,2023070100,422,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2023-08,2023080100,407,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2023-09,2023090100,446,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2023-10,2023100100,545,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2023-11,2023110100,507,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2023-12,2023120100,559,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2024-01,2024010100,624,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2024-02,2024020100,479,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2024-03,2024030100,603,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2024-04,2024040100,532,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2024-05,2024050100,634,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2024-06,2024060100,380,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2024-07,2024070100,442,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2024-08,2024080100,419,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2024-09,2024090100,492,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2024-10,2024100100,454,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2024-11,2024110100,581,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2024-12,2024120100,574,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2025-01,2025010100,485,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2025-02,2025020100,478,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2025-03,2025030100,622,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2025-04,2025040100,742,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2025-05,2025050100,676,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2025-06,2025060100,737,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2025-07,2025070100,527,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2025-08,2025080100,577,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2025-09,2025090100,544,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2025-10,2025100100,630,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2025-11,2025110100,559,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2025-12,2025120100,691,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2026-01,2026010100,760,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2026-02,2026020100,747,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2026-03,2026030100,726,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2026-04,2026040100,613,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2026-05,2026050100,593,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2026-06,2026060100,483,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2026-07,2026070100,456,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2026-08,2026080100,754,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2026-09,2026090100,573,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2026-10,2026100100,644,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2026-11,2026110100,603,ok,2026-12-23T11:04:04Z
+Q2903547,Terrorism and Kebab,Terrorism and Kebab,False,2026-12,2026120100,29,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2015-07,2015070100,218,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2015-08,2015080100,203,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2015-09,2015090100,252,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2015-10,2015100100,267,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2015-11,2015110100,212,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2015-12,2015120100,268,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2016-01,2016010100,275,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2016-02,2016020100,248,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2016-03,2016030100,274,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2016-04,2016040100,273,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2016-05,2016050100,301,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2016-06,2016060100,187,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2016-07,2016070100,230,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2016-08,2016080100,187,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2016-09,2016090100,206,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2016-10,2016100100,206,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2016-11,2016110100,220,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2016-12,2016120100,206,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2017-01,2017010100,210,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2017-02,2017020100,241,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2017-03,2017030100,253,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2017-04,2017040100,279,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2017-05,2017050100,381,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2017-06,2017060100,232,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2017-07,2017070100,161,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2017-08,2017080100,178,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2017-09,2017090100,188,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2017-10,2017100100,200,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2017-11,2017110100,141,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2017-12,2017120100,235,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2018-01,2018010100,225,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2018-02,2018020100,208,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2018-03,2018030100,188,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2018-04,2018040100,208,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2018-05,2018050100,202,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2018-06,2018060100,184,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2018-07,2018070100,190,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2018-08,2018080100,209,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2018-09,2018090100,226,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2018-10,2018100100,168,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2018-11,2018110100,229,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2018-12,2018120100,285,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2019-01,2019010100,262,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2019-02,2019020100,250,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2019-03,2019030100,311,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2019-04,2019040100,220,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2019-05,2019050100,222,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2019-06,2019060100,214,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2019-07,2019070100,241,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2019-08,2019080100,215,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2019-09,2019090100,188,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2019-10,2019100100,243,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2019-11,2019110100,281,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2019-12,2019120100,218,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2020-01,2020010100,264,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2020-02,2020020100,276,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2020-03,2020030100,247,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2020-04,2020040100,275,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2020-05,2020050100,532,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2020-06,2020060100,797,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2020-07,2020070100,461,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2020-08,2020080100,327,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2020-09,2020090100,352,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2020-10,2020100100,341,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2020-11,2020110100,341,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2020-12,2020120100,360,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2021-01,2021010100,331,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2021-02,2021020100,267,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2021-03,2021030100,320,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2021-04,2021040100,295,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2021-05,2021050100,339,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2021-06,2021060100,260,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2021-07,2021070100,258,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2021-08,2021080100,235,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2021-09,2021090100,233,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2021-10,2021100100,206,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2021-11,2021110100,247,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2021-12,2021120100,201,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2022-01,2022010100,233,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2022-02,2022020100,263,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2022-03,2022030100,200,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2022-04,2022040100,255,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2022-05,2022050100,286,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2022-06,2022060100,219,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2022-07,2022070100,292,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2022-08,2022080100,239,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2022-09,2022090100,225,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2022-10,2022100100,269,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2022-11,2022110100,236,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2022-12,2022120100,201,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2023-01,2023010100,203,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2023-02,2023020100,203,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2023-03,2023030100,274,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2023-04,2023040100,222,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2023-05,2023050100,368,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2023-06,2023060100,240,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2023-07,2023070100,245,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2023-08,2023080100,198,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2023-09,2023090100,190,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2023-10,2023100100,187,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2023-11,2023110100,234,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2023-12,2023120100,237,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2024-01,2024010100,274,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2024-02,2024020100,181,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2024-03,2024030100,204,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2024-04,2024040100,195,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2024-05,2024050100,227,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2024-06,2024060100,189,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2024-07,2024070100,211,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2024-08,2024080100,362,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2024-09,2024090100,209,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2024-10,2024100100,281,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2024-11,2024110100,245,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2024-12,2024120100,250,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2025-01,2025010100,273,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2025-02,2025020100,298,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2025-03,2025030100,287,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2025-04,2025040100,254,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2025-05,2025050100,299,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2025-06,2025060100,266,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2025-07,2025070100,241,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2025-08,2025080100,286,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2025-09,2025090100,285,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2025-10,2025100100,261,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2025-11,2025110100,270,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2025-12,2025120100,381,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2026-01,2026010100,302,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2026-02,2026020100,249,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2026-03,2026030100,222,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2026-04,2026040100,196,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2026-05,2026050100,280,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2026-06,2026060100,437,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2026-07,2026070100,271,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2026-08,2026080100,313,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2026-09,2026090100,265,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2026-10,2026100100,281,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2026-11,2026110100,257,ok,2026-12-23T11:04:04Z
+Q3202634,The Other (1999 film),The Other (1999 film),False,2026-12,2026120100,15,ok,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2019-06,2019060100,53,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2019-07,2019070100,145,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2019-08,2019080100,97,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2019-09,2019090100,110,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2019-10,2019100100,130,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2019-11,2019110100,164,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2019-12,2019120100,186,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2020-01,2020010100,168,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2020-02,2020020100,128,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2020-03,2020030100,149,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2020-04,2020040100,221,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2020-05,2020050100,261,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2020-06,2020060100,1946,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2020-07,2020070100,1336,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2020-08,2020080100,537,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2020-09,2020090100,520,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2020-10,2020100100,490,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2020-11,2020110100,470,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2020-12,2020120100,505,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2021-01,2021010100,565,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2021-02,2021020100,499,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2021-03,2021030100,589,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2021-04,2021040100,914,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2021-05,2021050100,836,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2021-06,2021060100,520,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2021-07,2021070100,460,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2021-08,2021080100,454,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2021-09,2021090100,354,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2021-10,2021100100,466,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2021-11,2021110100,402,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2021-12,2021120100,354,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2022-01,2022010100,459,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2022-02,2022020100,365,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2022-03,2022030100,354,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2022-04,2022040100,534,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2022-05,2022050100,504,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2022-06,2022060100,517,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2022-07,2022070100,470,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2022-08,2022080100,408,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2022-09,2022090100,450,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2022-10,2022100100,472,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2022-11,2022110100,479,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2022-12,2022120100,456,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2023-01,2023010100,488,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2023-02,2023020100,407,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2023-03,2023030100,524,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2023-04,2023040100,876,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2023-05,2023050100,535,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2023-06,2023060100,566,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2023-07,2023070100,354,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2023-08,2023080100,294,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2023-09,2023090100,259,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2023-10,2023100100,288,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2023-11,2023110100,280,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2023-12,2023120100,317,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2024-01,2024010100,349,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2024-02,2024020100,322,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2024-03,2024030100,352,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2024-04,2024040100,318,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2024-05,2024050100,293,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2024-06,2024060100,257,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2024-07,2024070100,251,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2024-08,2024080100,337,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2024-09,2024090100,306,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2024-10,2024100100,243,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2024-11,2024110100,301,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2024-12,2024120100,290,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2025-01,2025010100,324,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2025-02,2025020100,272,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2025-03,2025030100,337,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2025-04,2025040100,368,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2025-05,2025050100,405,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2025-06,2025060100,378,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2025-07,2025070100,344,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2025-08,2025080100,318,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2025-09,2025090100,303,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2025-10,2025100100,424,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2025-11,2025110100,467,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2025-12,2025120100,430,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2026-01,2026010100,443,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2026-02,2026020100,452,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2026-03,2026030100,490,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2026-04,2026040100,278,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2026-05,2026050100,372,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2026-06,2026060100,417,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2026-07,2026070100,496,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2026-08,2026080100,366,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2026-09,2026090100,347,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2026-10,2026100100,387,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2026-11,2026110100,522,missing_article,2026-12-23T11:04:04Z
+Q3205314,Al-Mohager,The Emigrant (1994 film),True,2026-12,2026120100,15,missing_article,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2017-10,2017100100,96,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2017-11,2017110100,100,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2017-12,2017120100,101,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2018-01,2018010100,118,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2018-02,2018020100,61,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2018-03,2018030100,111,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2018-04,2018040100,82,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2018-05,2018050100,129,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2018-06,2018060100,103,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2018-07,2018070100,134,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2018-08,2018080100,123,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2018-09,2018090100,101,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2018-10,2018100100,101,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2018-11,2018110100,82,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2018-12,2018120100,108,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2019-01,2019010100,124,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2019-02,2019020100,129,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2019-03,2019030100,146,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2019-04,2019040100,124,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2019-05,2019050100,153,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2019-06,2019060100,72,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2019-07,2019070100,136,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2019-08,2019080100,129,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2019-09,2019090100,111,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2019-10,2019100100,181,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2019-11,2019110100,226,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2019-12,2019120100,201,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2020-01,2020010100,207,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2020-02,2020020100,216,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2020-03,2020030100,292,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2020-04,2020040100,333,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2020-05,2020050100,304,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2020-06,2020060100,333,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2020-07,2020070100,348,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2020-08,2020080100,281,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2020-09,2020090100,195,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2020-10,2020100100,189,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2020-11,2020110100,231,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2020-12,2020120100,196,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2021-01,2021010100,267,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2021-02,2021020100,211,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2021-03,2021030100,235,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2021-04,2021040100,166,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2021-05,2021050100,194,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2021-06,2021060100,265,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2021-07,2021070100,229,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2021-08,2021080100,187,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2021-09,2021090100,194,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2021-10,2021100100,151,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2021-11,2021110100,137,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2021-12,2021120100,104,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2022-01,2022010100,725,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2022-02,2022020100,150,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2022-03,2022030100,136,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2022-04,2022040100,146,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2022-05,2022050100,139,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2022-06,2022060100,162,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2022-07,2022070100,146,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2022-08,2022080100,180,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2022-09,2022090100,161,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2022-10,2022100100,169,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2022-11,2022110100,174,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2022-12,2022120100,164,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2023-01,2023010100,173,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2023-02,2023020100,159,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2023-03,2023030100,158,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2023-04,2023040100,144,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2023-05,2023050100,189,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2023-06,2023060100,236,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2023-07,2023070100,173,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2023-08,2023080100,172,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2023-09,2023090100,194,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2023-10,2023100100,173,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2023-11,2023110100,182,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2023-12,2023120100,386,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2024-01,2024010100,222,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2024-02,2024020100,189,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2024-03,2024030100,160,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2024-04,2024040100,179,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2024-05,2024050100,180,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2024-06,2024060100,166,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2024-07,2024070100,208,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2024-08,2024080100,157,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2024-09,2024090100,155,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2024-10,2024100100,201,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2024-11,2024110100,205,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2024-12,2024120100,180,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2025-01,2025010100,170,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2025-02,2025020100,172,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2025-03,2025030100,149,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2025-04,2025040100,132,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2025-05,2025050100,198,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2025-06,2025060100,182,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2025-07,2025070100,148,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2025-08,2025080100,170,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2025-09,2025090100,135,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2025-10,2025100100,106,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2025-11,2025110100,131,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2025-12,2025120100,155,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2026-01,2026010100,170,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2026-02,2026020100,135,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2026-03,2026030100,170,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2026-04,2026040100,235,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2026-05,2026050100,124,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2026-06,2026060100,163,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2026-07,2026070100,195,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2026-08,2026080100,229,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2026-09,2026090100,169,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2026-10,2026100100,134,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2026-11,2026110100,150,ok,2026-12-23T11:04:04Z
+Q4703119,Al-Ra'i wal Nisaa,The Shepherd and the Women,True,2026-12,2026120100,9,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2017-10,2017100100,67,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2017-11,2017110100,63,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2017-12,2017120100,64,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2018-01,2018010100,96,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2018-02,2018020100,60,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2018-03,2018030100,78,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2018-04,2018040100,78,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2018-05,2018050100,57,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2018-06,2018060100,75,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2018-07,2018070100,66,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2018-08,2018080100,79,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2018-09,2018090100,80,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2018-10,2018100100,75,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2018-11,2018110100,67,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2018-12,2018120100,107,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2019-01,2019010100,82,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2019-02,2019020100,101,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2019-03,2019030100,83,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2019-04,2019040100,95,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2019-05,2019050100,71,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2019-06,2019060100,72,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2019-07,2019070100,92,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2019-08,2019080100,119,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2019-09,2019090100,124,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2019-10,2019100100,187,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2019-11,2019110100,157,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2019-12,2019120100,120,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2020-01,2020010100,129,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2020-02,2020020100,141,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2020-03,2020030100,163,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2020-04,2020040100,158,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2020-05,2020050100,243,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2020-06,2020060100,337,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2020-07,2020070100,187,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2020-08,2020080100,133,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2020-09,2020090100,139,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2020-10,2020100100,129,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2020-11,2020110100,119,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2020-12,2020120100,105,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2021-01,2021010100,163,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2021-02,2021020100,170,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2021-03,2021030100,114,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2021-04,2021040100,146,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2021-05,2021050100,105,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2021-06,2021060100,112,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2021-07,2021070100,114,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2021-08,2021080100,122,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2021-09,2021090100,98,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2021-10,2021100100,124,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2021-11,2021110100,121,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2021-12,2021120100,111,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2022-01,2022010100,98,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2022-02,2022020100,93,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2022-03,2022030100,128,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2022-04,2022040100,110,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2022-05,2022050100,118,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2022-06,2022060100,115,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2022-07,2022070100,123,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2022-08,2022080100,137,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2022-09,2022090100,143,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2022-10,2022100100,115,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2022-11,2022110100,115,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2022-12,2022120100,82,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2023-01,2023010100,79,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2023-02,2023020100,102,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2023-03,2023030100,91,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2023-04,2023040100,88,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2023-05,2023050100,143,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2023-06,2023060100,108,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2023-07,2023070100,131,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2023-08,2023080100,94,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2023-09,2023090100,150,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2023-10,2023100100,129,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2023-11,2023110100,175,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2023-12,2023120100,129,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2024-01,2024010100,115,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2024-02,2024020100,111,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2024-03,2024030100,137,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2024-04,2024040100,121,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2024-05,2024050100,169,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2024-06,2024060100,117,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2024-07,2024070100,138,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2024-08,2024080100,124,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2024-09,2024090100,125,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2024-10,2024100100,142,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2024-11,2024110100,122,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2024-12,2024120100,193,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2025-01,2025010100,378,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2025-02,2025020100,355,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2025-03,2025030100,401,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2025-04,2025040100,375,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2025-05,2025050100,420,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2025-06,2025060100,389,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2025-07,2025070100,336,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2025-08,2025080100,380,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2025-09,2025090100,413,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2025-10,2025100100,442,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2025-11,2025110100,408,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2025-12,2025120100,384,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2026-01,2026010100,382,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2026-02,2026020100,344,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2026-03,2026030100,370,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2026-04,2026040100,321,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2026-05,2026050100,354,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2026-06,2026060100,377,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2026-07,2026070100,429,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2026-08,2026080100,459,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2026-09,2026090100,459,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2026-10,2026100100,445,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2026-11,2026110100,410,ok,2026-12-23T11:04:04Z
+Q5351536,El Madina,The City (1999 film),True,2026-12,2026120100,14,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2015-07,2015070100,644,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2015-08,2015080100,238,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2015-09,2015090100,232,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2015-10,2015100100,232,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2015-11,2015110100,192,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2015-12,2015120100,265,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2016-01,2016010100,259,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2016-02,2016020100,221,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2016-03,2016030100,280,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2016-04,2016040100,275,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2016-05,2016050100,224,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2016-06,2016060100,186,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2016-07,2016070100,206,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2016-08,2016080100,219,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2016-09,2016090100,216,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2016-10,2016100100,203,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2016-11,2016110100,210,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2016-12,2016120100,195,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2017-01,2017010100,229,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2017-02,2017020100,218,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2017-03,2017030100,209,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2017-04,2017040100,357,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2017-05,2017050100,272,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2017-06,2017060100,218,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2017-07,2017070100,217,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2017-08,2017080100,200,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2017-09,2017090100,154,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2017-10,2017100100,202,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2017-11,2017110100,158,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2017-12,2017120100,183,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2018-01,2018010100,216,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2018-02,2018020100,187,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2018-03,2018030100,203,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2018-04,2018040100,772,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2018-05,2018050100,227,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2018-06,2018060100,181,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2018-07,2018070100,181,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2018-08,2018080100,190,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2018-09,2018090100,165,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2018-10,2018100100,169,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2018-11,2018110100,210,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2018-12,2018120100,177,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2019-01,2019010100,226,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2019-02,2019020100,226,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2019-03,2019030100,256,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2019-04,2019040100,233,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2019-05,2019050100,199,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2019-06,2019060100,219,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2019-07,2019070100,243,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2019-08,2019080100,203,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2019-09,2019090100,190,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2019-10,2019100100,277,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2019-11,2019110100,236,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2019-12,2019120100,234,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2020-01,2020010100,252,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2020-02,2020020100,193,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2020-03,2020030100,189,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2020-04,2020040100,337,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2020-05,2020050100,432,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2020-06,2020060100,293,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2020-07,2020070100,258,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2020-08,2020080100,224,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2020-09,2020090100,206,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2020-10,2020100100,197,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2020-11,2020110100,187,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2020-12,2020120100,205,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2021-01,2021010100,265,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2021-02,2021020100,839,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2021-03,2021030100,244,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2021-04,2021040100,216,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2021-05,2021050100,206,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2021-06,2021060100,192,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2021-07,2021070100,244,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2021-08,2021080100,189,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2021-09,2021090100,194,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2021-10,2021100100,205,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2021-11,2021110100,153,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2021-12,2021120100,190,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2022-01,2022010100,195,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2022-02,2022020100,182,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2022-03,2022030100,172,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2022-04,2022040100,193,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2022-05,2022050100,209,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2022-06,2022060100,169,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2022-07,2022070100,198,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2022-08,2022080100,207,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2022-09,2022090100,252,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2022-10,2022100100,200,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2022-11,2022110100,196,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2022-12,2022120100,190,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2023-01,2023010100,257,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2023-02,2023020100,166,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2023-03,2023030100,222,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2023-04,2023040100,219,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2023-05,2023050100,242,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2023-06,2023060100,207,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2023-07,2023070100,247,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2023-08,2023080100,229,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2023-09,2023090100,211,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2023-10,2023100100,280,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2023-11,2023110100,246,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2023-12,2023120100,264,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2024-01,2024010100,268,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2024-02,2024020100,280,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2024-03,2024030100,313,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2024-04,2024040100,235,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2024-05,2024050100,377,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2024-06,2024060100,258,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2024-07,2024070100,253,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2024-08,2024080100,219,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2024-09,2024090100,238,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2024-10,2024100100,230,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2024-11,2024110100,281,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2024-12,2024120100,255,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2025-01,2025010100,268,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2025-02,2025020100,261,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2025-03,2025030100,306,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2025-04,2025040100,307,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2025-05,2025050100,286,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2025-06,2025060100,321,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2025-07,2025070100,220,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2025-08,2025080100,277,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2025-09,2025090100,277,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2025-10,2025100100,235,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2025-11,2025110100,292,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2025-12,2025120100,346,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2026-01,2026010100,421,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2026-02,2026020100,280,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2026-03,2026030100,347,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2026-04,2026040100,292,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2026-05,2026050100,299,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2026-06,2026060100,290,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2026-07,2026070100,340,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2026-08,2026080100,363,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2026-09,2026090100,272,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2026-10,2026100100,248,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2026-11,2026110100,248,ok,2026-12-23T11:04:04Z
+Q5989189,War in the Land of Egypt,War in the Land of Egypt,False,2026-12,2026120100,7,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2015-07,2015070100,438,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2015-08,2015080100,420,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2015-09,2015090100,419,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2015-10,2015100100,484,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2015-11,2015110100,441,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2015-12,2015120100,429,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2016-01,2016010100,473,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2016-02,2016020100,1173,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2016-03,2016030100,506,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2016-04,2016040100,526,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2016-05,2016050100,449,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2016-06,2016060100,359,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2016-07,2016070100,385,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2016-08,2016080100,368,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2016-09,2016090100,412,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2016-10,2016100100,433,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2016-11,2016110100,431,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2016-12,2016120100,367,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2017-01,2017010100,373,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2017-02,2017020100,361,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2017-03,2017030100,407,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2017-04,2017040100,443,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2017-05,2017050100,426,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2017-06,2017060100,405,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2017-07,2017070100,340,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2017-08,2017080100,338,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2017-09,2017090100,408,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2017-10,2017100100,398,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2017-11,2017110100,364,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2017-12,2017120100,409,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2018-01,2018010100,406,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2018-02,2018020100,409,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2018-03,2018030100,367,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2018-04,2018040100,340,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2018-05,2018050100,364,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2018-06,2018060100,333,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2018-07,2018070100,456,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2018-08,2018080100,454,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2018-09,2018090100,299,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2018-10,2018100100,382,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2018-11,2018110100,331,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2018-12,2018120100,337,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2019-01,2019010100,337,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2019-02,2019020100,361,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2019-03,2019030100,361,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2019-04,2019040100,327,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2019-05,2019050100,304,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2019-06,2019060100,270,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2019-07,2019070100,288,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2019-08,2019080100,239,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2019-09,2019090100,317,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2019-10,2019100100,349,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2019-11,2019110100,469,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2019-12,2019120100,314,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2020-01,2020010100,379,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2020-02,2020020100,318,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2020-03,2020030100,314,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2020-04,2020040100,468,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2020-05,2020050100,838,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2020-06,2020060100,486,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2020-07,2020070100,319,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2020-08,2020080100,295,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2020-09,2020090100,319,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2020-10,2020100100,308,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2020-11,2020110100,572,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2020-12,2020120100,331,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2021-01,2021010100,420,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2021-02,2021020100,475,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2021-03,2021030100,466,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2021-04,2021040100,296,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2021-05,2021050100,325,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2021-06,2021060100,269,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2021-07,2021070100,322,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2021-08,2021080100,298,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2021-09,2021090100,312,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2021-10,2021100100,300,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2021-11,2021110100,261,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2021-12,2021120100,195,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2022-01,2022010100,364,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2022-02,2022020100,331,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2022-03,2022030100,257,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2022-04,2022040100,355,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2022-05,2022050100,340,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2022-06,2022060100,309,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2022-07,2022070100,286,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2022-08,2022080100,278,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2022-09,2022090100,352,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2022-10,2022100100,331,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2022-11,2022110100,277,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2022-12,2022120100,334,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2023-01,2023010100,330,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2023-02,2023020100,273,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2023-03,2023030100,340,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2023-04,2023040100,325,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2023-05,2023050100,314,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2023-06,2023060100,324,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2023-07,2023070100,322,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2023-08,2023080100,360,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2023-09,2023090100,347,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2023-10,2023100100,548,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2023-11,2023110100,438,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2023-12,2023120100,326,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2024-01,2024010100,418,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2024-02,2024020100,471,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2024-03,2024030100,440,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2024-04,2024040100,399,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2024-05,2024050100,382,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2024-06,2024060100,337,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2024-07,2024070100,371,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2024-08,2024080100,356,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2024-09,2024090100,348,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2024-10,2024100100,413,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2024-11,2024110100,356,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2024-12,2024120100,489,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2025-01,2025010100,420,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2025-02,2025020100,344,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2025-03,2025030100,358,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2025-04,2025040100,457,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2025-05,2025050100,570,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2025-06,2025060100,408,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2025-07,2025070100,376,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2025-08,2025080100,497,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2025-09,2025090100,449,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2025-10,2025100100,437,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2025-11,2025110100,437,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2025-12,2025120100,482,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2026-01,2026010100,506,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2026-02,2026020100,391,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2026-03,2026030100,407,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2026-04,2026040100,367,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2026-05,2026050100,399,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2026-06,2026060100,337,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2026-07,2026070100,437,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2026-08,2026080100,525,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2026-09,2026090100,403,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2026-10,2026100100,392,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2026-11,2026110100,336,ok,2026-12-23T11:04:04Z
+Q6967610,Nasser 56,Nasser 56,False,2026-12,2026120100,13,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2015-07,2015070100,105,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2015-08,2015080100,96,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2015-09,2015090100,82,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2015-10,2015100100,125,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2015-11,2015110100,71,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2015-12,2015120100,92,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2016-01,2016010100,111,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2016-02,2016020100,85,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2016-03,2016030100,116,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2016-04,2016040100,145,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2016-05,2016050100,105,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2016-06,2016060100,92,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2016-07,2016070100,101,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2016-08,2016080100,108,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2016-09,2016090100,114,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2016-10,2016100100,112,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2016-11,2016110100,107,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2016-12,2016120100,130,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2017-01,2017010100,113,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2017-02,2017020100,133,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2017-03,2017030100,162,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2017-04,2017040100,328,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2017-05,2017050100,192,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2017-06,2017060100,152,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2017-07,2017070100,136,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2017-08,2017080100,139,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2017-09,2017090100,153,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2017-10,2017100100,127,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2017-11,2017110100,106,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2017-12,2017120100,133,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2018-01,2018010100,185,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2018-02,2018020100,124,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2018-03,2018030100,152,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2018-04,2018040100,142,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2018-05,2018050100,126,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2018-06,2018060100,104,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2018-07,2018070100,139,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2018-08,2018080100,160,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2018-09,2018090100,126,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2018-10,2018100100,143,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2018-11,2018110100,137,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2018-12,2018120100,162,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2019-01,2019010100,143,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2019-02,2019020100,142,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2019-03,2019030100,149,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2019-04,2019040100,158,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2019-05,2019050100,122,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2019-06,2019060100,110,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2019-07,2019070100,118,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2019-08,2019080100,136,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2019-09,2019090100,139,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2019-10,2019100100,136,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2019-11,2019110100,160,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2019-12,2019120100,197,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2020-01,2020010100,173,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2020-02,2020020100,161,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2020-03,2020030100,157,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2020-04,2020040100,227,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2020-05,2020050100,250,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2020-06,2020060100,266,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2020-07,2020070100,225,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2020-08,2020080100,234,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2020-09,2020090100,191,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2020-10,2020100100,187,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2020-11,2020110100,145,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2020-12,2020120100,143,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2021-01,2021010100,224,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2021-02,2021020100,131,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2021-03,2021030100,134,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2021-04,2021040100,113,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2021-05,2021050100,132,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2021-06,2021060100,113,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2021-07,2021070100,163,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2021-08,2021080100,143,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2021-09,2021090100,136,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2021-10,2021100100,124,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2021-11,2021110100,138,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2021-12,2021120100,159,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2022-01,2022010100,126,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2022-02,2022020100,108,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2022-03,2022030100,112,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2022-04,2022040100,133,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2022-05,2022050100,112,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2022-06,2022060100,105,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2022-07,2022070100,161,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2022-08,2022080100,136,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2022-09,2022090100,144,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2022-10,2022100100,201,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2022-11,2022110100,195,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2022-12,2022120100,114,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2023-01,2023010100,163,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2023-02,2023020100,102,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2023-03,2023030100,100,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2023-04,2023040100,112,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2023-05,2023050100,141,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2023-06,2023060100,146,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2023-07,2023070100,141,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2023-08,2023080100,110,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2023-09,2023090100,137,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2023-10,2023100100,129,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2023-11,2023110100,102,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2023-12,2023120100,101,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2024-01,2024010100,137,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2024-02,2024020100,127,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2024-03,2024030100,95,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2024-04,2024040100,94,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2024-05,2024050100,212,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2024-06,2024060100,358,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2024-07,2024070100,146,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2024-08,2024080100,153,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2024-09,2024090100,177,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2024-10,2024100100,171,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2024-11,2024110100,259,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2024-12,2024120100,204,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2025-01,2025010100,193,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2025-02,2025020100,148,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2025-03,2025030100,204,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2025-04,2025040100,192,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2025-05,2025050100,296,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2025-06,2025060100,557,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2025-07,2025070100,201,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2025-08,2025080100,179,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2025-09,2025090100,127,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2025-10,2025100100,156,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2025-11,2025110100,158,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2025-12,2025120100,165,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2026-01,2026010100,233,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2026-02,2026020100,162,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2026-03,2026030100,127,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2026-04,2026040100,203,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2026-05,2026050100,189,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2026-06,2026060100,211,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2026-07,2026070100,222,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2026-08,2026080100,196,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2026-09,2026090100,178,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2026-10,2026100100,131,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2026-11,2026110100,105,ok,2026-12-23T11:04:04Z
+Q7716477,The Belly Dancer and the Politician (film),The Belly Dancer and the Politician,True,2026-12,2026120100,5,ok,2026-12-23T11:04:04Z
