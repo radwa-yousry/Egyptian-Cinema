@@ -205,3 +205,12 @@ def test_empty_manifest_file_is_handled(cfg, tmp_path):
     (tmp_path / "raw" / "manifest.csv").touch()
     fetch_and_parse(cfg)
     _check_manifest(cfg, tmp_path)
+
+
+def test_write_manifest_has_no_utf8_bom(tmp_path):
+    manifest = tmp_path / "MANIFEST.csv"
+    scraping._write_manifest(
+        pd.DataFrame([{"file": "cache/test.html", "rows": 1}]),
+        manifest,
+    )
+    assert not manifest.read_bytes().startswith(b"\xef\xbb\xbf")

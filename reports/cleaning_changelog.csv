@@ -1,4 +1,5 @@
-step,column,rule,rows_affected,before_after_example
+﻿step,column,rule,rows_affected,before_after_example
+date_precision,release_date_utc,"Retain as day precision; the saved CSV has no separate month precision, so do not guess or relabel",86,El Khaena (1965-12-01) is one of 86 non-January dates recorded on the 1st
 3,"title_ar, title_en, cast, director",normalize_arabic (tashkeel/alef/teh-marbuta/digits/footnotes),39,الأرض → الارض
 3,"director_raw, cast_raw",split_names (commas + spaced-waw; unspaced-waw flagged ambiguous),123,"أحمد زكي، محمد هنيدي → [أحمد زكي, محمد هنيدي]"
 3,genre_raw,map_genre to fixed list; unmapped rejected,46,دراما → drama; Romantic drama → drama|romance

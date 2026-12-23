@@ -7,8 +7,8 @@ This report is generated from local saved files. No live source is queried.
 | Source | Measured rows | Manifest rows | Units |
 | --- | ---: | ---: | --- |
 | wikidata | 3840 | 3840 | records |
-| wikipedia | not available | 0 (or empty; not recorded) | HTML table rows |
-| pageviews | not available | 0 (no recorded count) | article-month rows; manifest counts articles |
+| wikipedia | 48 | 0 (or empty; not recorded) | HTML table rows |
+| pageviews | 1797 | 16 | article-month rows; manifest counts articles |
 
 ## Profiles
 
@@ -31,11 +31,46 @@ ID column: not detected
 
 ### Wikipedia
 
-Snapshot not available yet
+Rows: 48
+Columns: 6
+Duplicate rows: 0
+ID column: not detected
 
-### Page Views
+| Column | Missing | Missing (%) | Unique |
+| --- | ---: | ---: | ---: |
+| Title | 9 | 18.75 | 39 |
+| Director | 10 | 20.83 | 21 |
+| Cast | 10 | 20.83 | 33 |
+| Genre | 11 | 22.92 | 18 |
+| Notes | 45 | 93.75 | 3 |
+| source_year | 0 | 0.00 | 10 |
 
-Snapshot not available yet
+| Numeric column | Minimum | Maximum | Mean |
+| --- | ---: | ---: | ---: |
+| source_year | 1990 | 1999 | 1993.85 |
+
+### Pageviews
+
+Rows: 1797
+Columns: 8
+Duplicate rows: 0
+Duplicate values in ID column film_id: 1781
+
+| Column | Missing | Missing (%) | Unique |
+| --- | ---: | ---: | ---: |
+| film_id | 0 | 0.00 | 16 |
+| article_title | 0 | 0.00 | 16 |
+| resolved_title | 0 | 0.00 | 16 |
+| was_redirected | 0 | 0.00 | 2 |
+| status | 0 | 0.00 | 2 |
+| retrieved_at_utc | 0 | 0.00 | 1 |
+| timestamp | 0 | 0.00 | 138 |
+| views | 0 | 0.00 | 665 |
+
+| Numeric column | Minimum | Maximum | Mean |
+| --- | ---: | ---: | ---: |
+| was_redirected | False | True | 0.31 |
+| views | 3 | 2044 | 335.20 |
 
 ## Wikidata analysis
 

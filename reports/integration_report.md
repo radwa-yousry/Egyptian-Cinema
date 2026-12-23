@@ -1,6 +1,6 @@
 # Integration Report — Egyptian Cinema Dataset (Project 11)
 
-Generated at (UTC): `2026-12-23T11:08:46Z`
+Generated at (UTC): `2026-12-23T16:11:02Z`
 
 ## Summary of Merges
 
@@ -28,6 +28,5 @@ Generated at (UTC): `2026-12-23T11:08:46Z`
 | Pageview Status | Film Count |
 | :--- | ---: |
 | `no_wikipedia_article` | 3,127 |
-| `ok` | 12 |
-| `missing_article` | 4 |
+| `ok` | 16 |
 | `not_fetched` | 2 |

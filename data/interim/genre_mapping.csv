@@ -1,0 +1,19 @@
+﻿genre_raw,canonical,count
+Drama,drama,11
+Comedy,comedy,6
+Adventure / Comedy,adventure|comedy,1
+Thriller,thriller,1
+Drama / Comedy,drama|comedy,4
+Crime / Comedy,crime|comedy,1
+Action / Adventure,action|adventure,1
+Political Comedy,comedy,1
+Crime,crime,1
+Action,action,1
+War,war,1
+Suspense,,1
+Political / Drama,drama,2
+Horror,horror,1
+"Biographical , Drama , Historical",drama|historical,1
+Historical Drama,historical|drama,1
+Social Drama,drama,1
+Crime / Thriller,crime|thriller,1

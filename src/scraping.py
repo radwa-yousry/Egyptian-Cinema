@@ -71,7 +71,7 @@ def _write_manifest(df: pd.DataFrame, manifest_path: Path) -> None:
     manifest_path.parent.mkdir(parents=True, exist_ok=True)
     if "rows" in df.columns:
         df["rows"] = pd.to_numeric(df["rows"], errors="coerce").astype("Int64")
-    df.to_csv(manifest_path, index=False, encoding="utf-8-sig")
+    df.to_csv(manifest_path, index=False, encoding="utf-8")
 
 
 def append_manifest(manifest_path: Path, row: dict) -> None:

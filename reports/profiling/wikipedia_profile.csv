@@ -1,0 +1,7 @@
+source,row_count,column_count,duplicate_rows,id_column,duplicate_id_values,column,missing_count,missing_percent,unique_count,numeric_min,numeric_max,numeric_mean
+wikipedia,48,6,0,,,Title,9,18.75,39,,,
+wikipedia,48,6,0,,,Director,10,20.833333333333336,21,,,
+wikipedia,48,6,0,,,Cast,10,20.833333333333336,33,,,
+wikipedia,48,6,0,,,Genre,11,22.916666666666664,18,,,
+wikipedia,48,6,0,,,Notes,45,93.75,3,,,
+wikipedia,48,6,0,,,source_year,0,0.0,10,1990,1999,1993.8541666666667

@@ -392,6 +392,7 @@ def fetch_pageviews_for_articles(
             )
             if http_status == 200 and payload:
                 all_items.extend(payload.get("items", []))
+                final_status = "ok"
             elif http_status == 404:
                 if not all_items:
                     final_status = "missing_article"
@@ -492,6 +493,11 @@ def parse_pageviews_raw(
             status = rec.get("status", "ok")
             retrieved_at = rec.get("retrieved_at_utc")
             items = rec.get("items", [])
+            retrieval_month = (
+                str(retrieved_at)[:7]
+                if retrieved_at and len(str(retrieved_at)) >= 7
+                else None
+            )
 
             if not items:
                 rows.append(
@@ -511,6 +517,9 @@ def parse_pageviews_raw(
                 for item in items:
                     ts = str(item.get("timestamp", ""))
                     ym = f"{ts[:4]}-{ts[4:6]}" if len(ts) >= 6 else pd.NA
+                    if retrieval_month and ym is not pd.NA and str(ym) >= retrieval_month:
+                        continue
+                    item_status = "ok" if status == "missing_article" else status
                     rows.append(
                         {
                             "film_id": film_id,
@@ -520,7 +529,7 @@ def parse_pageviews_raw(
                             "year_month": ym,
                             "timestamp_utc": ts,
                             "views": item.get("views", pd.NA),
-                            "status": status,
+                            "status": item_status,
                             "retrieved_at_utc": retrieved_at,
                         }
                     )

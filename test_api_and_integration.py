@@ -94,6 +94,56 @@ class TestApiPageviews(unittest.TestCase):
         self.assertEqual(status, 200)
         self.assertEqual(session.get.call_count, 2)
 
+    def test_parse_skips_retrieval_month_and_normalizes_missing_article_status(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            raw_dir = Path(tmp) / "raw"
+            raw_dir.mkdir()
+            (raw_dir / "pageviews_test.json").write_text(
+                json.dumps({
+                    "records": [{
+                        "film_id": "Q1",
+                        "article_title": "A Film",
+                        "status": "missing_article",
+                        "retrieved_at_utc": "2026-12-23T10:51:42Z",
+                        "items": [
+                            {"timestamp": "2026110100", "views": 100},
+                            {"timestamp": "2026120100", "views": 999},
+                        ],
+                    }],
+                }),
+                encoding="utf-8",
+            )
+            parsed = parse_pageviews_raw(raw_dir)
+            self.assertEqual(len(parsed), 1)
+            self.assertEqual(parsed.iloc[0]["year_month"], "2026-11")
+            self.assertEqual(parsed.iloc[0]["status"], "ok")
+
+    def test_fetch_404_then_200_does_not_remain_missing_article(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            raw_dir = Path(tmp) / "raw"
+            cfg = {
+                "paths": {"raw_folder": str(raw_dir), "manifest_file": str(raw_dir / "MANIFEST.csv")},
+                "pageviews_api": {
+                    "start_date": "20220101",
+                    "end_date": "20241201",
+                    "years_per_page": 2,
+                    "rate_limit_seconds": 0,
+                },
+            }
+            articles = pd.DataFrame([{"film_id": "Q1", "article_title": "A Film"}])
+            session = MagicMock(spec=requests.Session)
+            session.headers = {}
+            redir_resp = MagicMock(status_code=200)
+            redir_resp.json.return_value = {"query": {"pages": [{"title": "A Film"}]}}
+            not_found = MagicMock(status_code=404)
+            found = MagicMock(status_code=200)
+            found.json.return_value = {"items": [{"timestamp": "2024110100", "views": 42}]}
+            session.get.side_effect = [redir_resp, not_found, found]
+
+            raw_json = fetch_pageviews_for_articles(articles, cfg, session=session)
+            data = json.loads(raw_json.read_text(encoding="utf-8"))
+            self.assertEqual(data["records"][0]["status"], "ok")
+
     def test_resolve_redirects_and_missing(self) -> None:
         session = MagicMock(spec=requests.Session)
         resp = MagicMock(status_code=200)
