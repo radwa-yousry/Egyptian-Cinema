@@ -13,6 +13,7 @@ paths:
   wikipedia_parsed_file: data/interim/wikipedia_parsed.csv
   wikipedia_cleaned_file: data/interim/wikipedia_films_cleaned.csv
   title_match_review_file: data/interim/title_match_review.csv
+  manual_review_decisions_file: data/interim/title_match_manual_decisions.csv
   integrated_films_file: data/interim/integrated_films.csv
   pageviews_file: data/final/page_views.csv
   integration_report: reports/integration_report.md

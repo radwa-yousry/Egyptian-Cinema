@@ -4,9 +4,11 @@ This report is generated from local saved files. No live source is queried.
 
 ## Raw row counts by source
 
-| Source | Raw rows recorded in manifest |
-| --- | ---: |
-| wikidata | 3840 |
+| Source | Measured rows | Manifest rows | Units |
+| --- | ---: | ---: | --- |
+| wikidata | 3840 | 3840 | records |
+| wikipedia | not available | 0 (or empty; not recorded) | HTML table rows |
+| pageviews | not available | 0 (no recorded count) | article-month rows; manifest counts articles |
 
 ## Profiles
 
@@ -27,6 +29,14 @@ ID column: not detected
 | director | 742 | 19.32 | 446 |
 | directorLabel | 742 | 19.32 | 445 |
 
+### Wikipedia
+
+Snapshot not available yet
+
+### Page Views
+
+Snapshot not available yet
+
 ## Wikidata analysis
 
 - Unique films: 3139
@@ -38,13 +48,16 @@ ID column: not detected
 - Distinct titles that are only a Q-number: 27
 - Rows with a Q-number-only title: 30
 - Q-number-only titles: Q100265111, Q100265346, Q106719358, Q125927264, Q13141939, Q131746548, Q131752905, Q132775118, Q132819843, Q132820587, Q132860927, Q134435032, Q135293768, Q136644016, Q137809979, Q140298557, Q15271047, Q18070506, Q20495010, Q25633377, Q3324474, Q56419261, Q71421636, Q88874318, Q94838258, Q95160818, Q99981768
-- Cleaned comparison file: not found; after-cleaning figures are pending
 
 ## Figures
 
-- Missing values before and after cleaning (after pending): ![Missing values before and after cleaning (after pending)](figures/missing_values_before_after.png)
-- Release year before and after cleaning (after pending): ![Release year before and after cleaning (after pending)](figures/release_year_before_after.png)
+- Raw missing values: ![Raw missing values](figures/raw_missing_values.png)
+- Raw release year: ![Raw release year](figures/raw_release_year.png)
+- Missing values before and after cleaning: ![Missing values before and after cleaning](figures/fig4_missing_before_after.png)
+- Release year before and after cleaning: ![Release year before and after cleaning](figures/fig5_release_year_before_after.png)
 
 ## Reconciliation
 
-This Files and profiling stage analyzes the Wikidata CSV only. The cleaned comparison file is not present, so the figures show the raw distribution and mark the after-cleaning comparison as pending.
+- Raw Wikidata rows: 3840
+- Unique films: 3139
+- Difference (repeated rows for the same film): 701

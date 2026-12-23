@@ -324,10 +324,11 @@ def run_validation_checks(cfg: dict[str, Any], project_root: Path) -> list[Valid
         reports_dir / "source_evaluation.md",
         reports_dir / "data_quality_report.md",
         reports_dir / "cleaning_changelog.csv",
+        reports_dir / "integration_report.md",
         reports_dir / "visualization_notes.md",
     ]
     missing_reports = [p.name for p in required_reports if not p.exists() or p.stat().st_size == 0]
-    fig_files = sorted(figures_dir.glob("fig*.png")) if figures_dir.exists() else []
+    fig_files = sorted(figures_dir.glob("fig[1-6]_*.png")) if figures_dir.exists() else []
     fig_shortfall = max(0, min_figures - len(fig_files))
     total_missing = len(missing_reports) + fig_shortfall
     checks.append(
@@ -489,3 +490,4 @@ if __name__ == "__main__":
     print(f"\nValidation summary: {_passed}/{len(_checks)} checks passed ({_failed} failed).")
     if _failed:
         sys.exit(1)
+

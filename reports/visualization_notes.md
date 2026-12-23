@@ -16,4 +16,4 @@ PENDING: no page-view data yet. Run `python run_api_integration_stage.py --fetch
 The dated values drop from 3,526 rows to 2,840 films, so raw rows over-count films that have several genres, directors or dates.
 
 ## fig6_matched_vs_one_source.png
-27 of 39 scraped films matched Wikidata. The large Wikidata-only count (3,112) is expected: the scraped lists cover 1990-1999 only.
+33 of 39 scraped films matched Wikidata. The large Wikidata-only count (3,106) is expected: the scraped lists cover 1990-1999 only.

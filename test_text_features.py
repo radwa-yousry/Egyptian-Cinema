@@ -1,6 +1,9 @@
-"""Unit tests for Role 3 text and pattern features."""
+import pandas as pd
 import pytest
+
 from src.text_features import (
+    GENRE_MAP,
+    append_changelog,
     normalize_arabic,
     split_names,
     map_genre,
@@ -11,8 +14,6 @@ from src.text_features import (
     is_documentary,
 )
 
-
-# ---------- normalize_arabic ----------
 
 def test_normalize_alef_variants():
     assert normalize_arabic("الأرض") == normalize_arabic("الارض")
@@ -39,12 +40,9 @@ def test_normalize_strips_footnotes_and_parens():
 
 
 def test_normalize_handles_none_and_nan():
-    import pandas as pd
     assert normalize_arabic(None) == ""
     assert normalize_arabic(float("nan")) == ""
 
-
-# ---------- split_names ----------
 
 def test_split_names_arabic_comma():
     names, amb = split_names("أحمد زكي، محمد هنيدي")
@@ -65,7 +63,6 @@ def test_split_names_unspaced_waw_ambiguous():
 
 
 def test_split_names_keeps_waw_initial_names():
-    # Single name starting with و must not be split
     names, amb = split_names("وليد طاهر")
     assert names == ["وليد طاهر"]
     assert amb is False
@@ -86,8 +83,6 @@ def test_split_names_empty():
     assert names == []
     assert amb is False
 
-
-# ---------- map_genre ----------
 
 def test_map_genre_arabic():
     g, u = map_genre("دراما")
@@ -125,8 +120,6 @@ def test_map_genre_empty():
     assert u == []
 
 
-# ---------- regex / keyword helpers ----------
-
 def test_strip_footnotes():
     assert strip_footnotes("الأرض[1]") == "الأرض"
 
@@ -145,3 +138,53 @@ def test_title_flags():
     assert is_short_film("فيلم قصير") is True
     assert is_documentary("وثائقي") is True
     assert is_documentary("Drama") is False
+
+# ---------- regressions ----------
+
+@pytest.mark.parametrize("raw, genres, unmapped", [
+    ("Drama, Sci-Fi", ["drama", "sci-fi"], []),
+    ("Romantic-comedy", ["romance", "comedy"], []),
+    ("Political / Drama", ["drama"], ["political"]),
+    ("Comedy, Biography, Xyz", ["comedy", "biography"], ["xyz"]),
+    ("Drama film", ["drama"], []),
+    ("دراما وكوميديا", ["drama", "comedy"], []),
+    ("دراما، رسوم متحركة", ["drama", "animation"], []),
+])
+def test_map_genre_keeps_every_token(raw, genres, unmapped):
+    assert map_genre(raw) == (genres, unmapped)
+
+
+def test_every_genre_key_is_reachable():
+    assert [k for k, v in GENRE_MAP.items() if map_genre(k) != ([v], [])] == []
+
+
+@pytest.mark.parametrize("raw, expected, ambiguous", [
+    ("محمود ياسين، وحيد حامد", ["محمود ياسين", "وحيد حامد"], False),
+    ("أحمد وفيق", ["أحمد وفيق"], False),
+    ("أحمد زكي ووحيد حامد", ["أحمد زكي", "وحيد حامد"], True),
+    ("عمرو واكد ومنى زكي", ["عمرو واكد", "منى زكي"], True),
+])
+def test_split_names_waw_names(raw, expected, ambiguous):
+    assert split_names(raw) == (expected, ambiguous)
+
+
+def test_changelog_rerun_replaces_own_rows_only(tmp_path):
+    path = tmp_path / "cleaning_changelog.csv"
+    broken = "الأرض".encode("utf-8").decode("latin-1")
+    pd.DataFrame([
+        {"step": 1, "column": "x", "rule": "teammate", "rows_affected": 5, "before_after_example": "a"},
+        {"step": 3, "column": "genre_raw", "rule": "r", "rows_affected": 1, "before_after_example": broken},
+    ]).to_csv(path, index=False, encoding="utf-8-sig")
+    row = {"step": 3, "column": "genre_raw", "rule": "r", "rows_affected": 2, "before_after_example": "دراما → drama"}
+    append_changelog(path, [row])
+    append_changelog(path, [row])
+    df = pd.read_csv(path, encoding="utf-8-sig")
+    assert df["rule"].tolist() == ["teammate", "r"]
+    assert df["before_after_example"].tolist() == ["a", "دراما → drama"]
+
+
+def test_changelog_empty_file_is_handled(tmp_path):
+    path = tmp_path / "cleaning_changelog.csv"
+    path.touch()
+    append_changelog(path, [{"step": 3, "column": "genre_raw", "rule": "r", "rows_affected": 1, "before_after_example": "x"}])
+    assert len(pd.read_csv(path, encoding="utf-8-sig")) == 1

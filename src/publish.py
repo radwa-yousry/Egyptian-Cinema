@@ -104,34 +104,70 @@ def _load_or_build_pageviews(
     pageviews_path: Path,
     accepted_matches: pd.DataFrame,
 ) -> pd.DataFrame:
-    """Use existing page_views.csv if populated, otherwise emit schema-valid status rows."""
+    """Use existing page_views.csv if populated, ensuring every matched film has views or a reason."""
+    now_utc = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+    def _status_row_for_match(row: pd.Series) -> dict[str, Any]:
+        article = "" if pd.isna(row.get("article_title")) else str(row.get("article_title")).strip()
+        status = "pending_api_snapshot" if article else "missing_article_title"
+        return {
+            "film_id": row["film_id"],
+            "article_title": article,
+            "resolved_title": "",
+            "was_redirected": False,
+            "year_month": "",
+            "timestamp_utc": "",
+            "views": pd.NA,
+            "status": status,
+            "retrieved_at_utc": now_utc,
+        }
+
     if pageviews_path.exists():
-        existing = pd.read_csv(pageviews_path, dtype={"timestamp_utc": str}, encoding="utf-8")
+        existing = pd.read_csv(
+            pageviews_path,
+            dtype={"film_id": str, "timestamp_utc": str},
+            encoding="utf-8",
+        )
         if not existing.empty and set(PAGEVIEW_COLUMNS).issubset(existing.columns):
             has_real_views = pd.to_numeric(existing["views"], errors="coerce").notna().any()
             if has_real_views:
+                # Map article_title -> Wikidata Q-ID if fetched rows used a non-Q-ID placeholder
+                if not accepted_matches.empty and "article_title" in accepted_matches.columns:
+                    title_to_qid = (
+                        accepted_matches.dropna(subset=["film_id", "article_title"])
+                        .assign(_t=lambda d: d["article_title"].astype(str).str.strip())
+                        .query("_t != ''")
+                        .drop_duplicates("_t")
+                        .set_index("_t")["film_id"]
+                        .astype(str)
+                        .to_dict()
+                    )
+                    fid_series = existing["film_id"].astype("string").str.strip()
+                    needs_qid = fid_series.isna() | ~fid_series.str.fullmatch(r"Q\d+")
+                    if needs_qid.any():
+                        mapped = existing.loc[needs_qid, "article_title"].astype(str).str.strip().map(title_to_qid)
+                        existing.loc[needs_qid & mapped.notna(), "film_id"] = mapped[mapped.notna()]
+
+                existing_ids = set(existing["film_id"].dropna().astype(str).str.strip())
+                missing_rows = [
+                    _status_row_for_match(row)
+                    for _, row in accepted_matches.iterrows()
+                    if str(row["film_id"]).strip() not in existing_ids
+                ]
+                if missing_rows:
+                    missing_df = pd.DataFrame(missing_rows, columns=PAGEVIEW_COLUMNS)
+                    combined = pd.concat([existing[PAGEVIEW_COLUMNS], missing_df], ignore_index=True)
+                    combined.to_csv(pageviews_path, index=False, encoding="utf-8")
+                    logger.info(
+                        "Using populated page_views.csv (%d rows) + appended %d explicit status rows for unmatched/no-article films.",
+                        len(existing),
+                        len(missing_rows),
+                    )
+                    return combined
                 logger.info("Using existing populated page_views.csv (%d rows).", len(existing))
                 return existing
 
-    now_utc = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    status_rows = []
-    for _, row in accepted_matches.iterrows():
-        article = "" if pd.isna(row.get("article_title")) else str(row.get("article_title")).strip()
-        status = "pending_api_snapshot" if article else "missing_article_title"
-        status_rows.append(
-            {
-                "film_id": row["film_id"],
-                "article_title": article,
-                "resolved_title": "",
-                "was_redirected": False,
-                "year_month": "",
-                "timestamp_utc": "",
-                "views": pd.NA,
-                "status": status,
-                "retrieved_at_utc": now_utc,
-            }
-        )
-
+    status_rows = [_status_row_for_match(row) for _, row in accepted_matches.iterrows()]
     pv_df = pd.DataFrame(status_rows, columns=PAGEVIEW_COLUMNS)
     pageviews_path.parent.mkdir(parents=True, exist_ok=True)
     pv_df.to_csv(pageviews_path, index=False, encoding="utf-8")

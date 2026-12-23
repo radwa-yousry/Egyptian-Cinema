@@ -9,7 +9,7 @@ This document specifies how the **Project 11 — Egyptian Cinema Dataset** pipel
 | Job | Frequency | Schedule (UTC) | Command | Rationale |
 | :--- | :--- | :--- | :--- | :--- |
 | **Monthly Full Refresh** | Monthly (3rd of each month) | `03:00 UTC` | `python -m src.pipeline --fetch` | Wikimedia Pageviews monthly aggregates finalize after month-end; running on the 3rd avoids incomplete final-month counts. |
-| **Weekly Offline Verification** | Weekly (Sunday) | `02:00 UTC` | `python -m src.pipeline` | Re-verifies `data/raw/MANIFEST.csv` SHA-256 hashes, rebuilds `data/final/`, and re-runs all 10 validation checks offline. |
+| **Weekly Offline Verification** | Weekly (Sunday) | `02:00 UTC` | `python -m src.pipeline` | Re-verifies `data/raw/MANIFEST.csv` SHA-256 hashes, rebuilds `data/final/`, and re-runs all 13 validation checks offline. |
 
 ---
 
