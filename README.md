@@ -64,6 +64,18 @@ python -m src.pipeline
 - **Live download demo on a 10-record sample:**  
   `python -m src.pipeline --stage integration --fetch --sample 10`
 
+### Dashboard
+
+With Python 3.12, double-click `landing/index.html` for the project landing page, or open `dashboard/index.html` for the six-page interactive dashboard. Both work offline from `file://`; no server, framework, CDN or build step is required.
+
+To regenerate the dashboard's local data payloads after the final CSVs change, run this from the repository root:
+
+```bash
+python dashboard/data/build_dashboard_data.py
+```
+
+The script reads `data/final/*.csv` and rewrites `dashboard/data/dashboard_data.json` and `dashboard/data/dashboard_data.js`. The final CSVs remain the single source of truth.
+
 ---
 
 ## 4. Row Counts & Reconciliation
@@ -100,7 +112,7 @@ All pipeline-generated figures are saved in `reports/figures/` with full notes i
 3. **Monthly page views for the 5 most viewed films** (`reports/figures/fig3_monthly_pageviews.png`): `Destiny (1997 film)` has the most views (122,796 total). The title, Month (UTC) axis, Views axis, and Article legend are present, and the line remains populated through 2026-11 without a false end-of-series drop to zero.
 4. **Share of missing values before and after cleaning** (`reports/figures/fig4_missing_before_after.png`): `genre` is the most incomplete field (65.7% of unique films); percentages shift after collapsing duplicate raw rows without imputing missing values.
 5. **Release year distribution before and after cleaning** (`reports/figures/fig5_release_year_before_after.png`): Dated records drop from 3,526 raw rows to 2,840 unique films, demonstrating how raw Wikidata rows over-count multi-genre and multi-director films.
-6. **Main merge match counts** (`reports/figures/fig6_matched_vs_one_source.png` / `fig_merge_match_counts.png`): 27 of 39 scraped 1990s Wikipedia films matched Wikidata (`69.23%`), while 3,112 Wikidata-only films fall outside the 1990–1999 scraped window.
+6. **Main merge match counts** (`reports/figures/fig6_matched_vs_one_source.png` / `fig_merge_match_counts.png`): 33 of 39 scraped 1990s Wikipedia films matched Wikidata (`84.62%`), while 3,106 Wikidata-only films fall outside the 1990–1999 scraped window.
 
 ---
 
