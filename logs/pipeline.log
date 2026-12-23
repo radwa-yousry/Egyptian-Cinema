@@ -1,155 +1,114 @@
-2026-12-22T23:26:39 UTC | INFO | egyptian_cinema.pipeline | Starting Egyptian Cinema pipeline (stage=all, fetch=False, sample=None)
-2026-12-22T23:26:39 UTC | INFO | egyptian_cinema.pipeline | === Stage 1/8: Manifest SHA-256 verification (MANIFEST.csv) ===
-2026-12-22T23:26:39 UTC | INFO | root | Hash verified: data\raw\wikidata_query.sparql
-2026-12-22T23:26:39 UTC | INFO | root | Hash verified: data\raw\wikidata_films_2026-12-08.csv
-2026-12-22T23:26:39 UTC | INFO | egyptian_cinema.pipeline | Manifest check passed: Verified 2 raw snapshot entries in MANIFEST.csv (exact byte SHA-256 match).
-2026-12-22T23:26:39 UTC | INFO | egyptian_cinema.pipeline | === Stage 2/8: Files & Profiling (Role 1) ===
-2026-12-22T23:26:39 UTC | INFO | root | Starting the offline files stage.
-2026-12-22T23:26:39 UTC | INFO | root | Hash verified: data\raw\wikidata_query.sparql
-2026-12-22T23:26:39 UTC | INFO | root | Hash verified: data\raw\wikidata_films_2026-12-08.csv
-2026-12-22T23:26:40 UTC | INFO | root | Wrote source profile CSV: reports\profiling\wikidata_profile.csv
-2026-12-22T23:26:40 UTC | INFO | root | Saved raw missingness figure: reports\figures\raw_missing_values.png
-2026-12-22T23:26:40 UTC | INFO | root | Saved raw release-year figure: reports\figures\raw_release_year.png
-2026-12-22T23:26:40 UTC | INFO | root | Updated source URLs without replacing judgments: reports\source_evaluation.md
-2026-12-22T23:26:40 UTC | INFO | root | Wrote data quality report: reports\data_quality_report.md
-2026-12-22T23:26:40 UTC | INFO | root | Files stage completed.
-2026-12-22T23:26:40 UTC | INFO | egyptian_cinema.pipeline | === Stage 3/8: Scraping & Text Features (Role 3) ===
-2026-12-22T23:26:40 UTC | INFO | egyptian_cinema.pipeline | No cached Wikipedia HTML files in data\raw\cache (offline mode); reusing saved interim Wikipedia outputs.
-2026-12-22T23:26:40 UTC | INFO | egyptian_cinema.pipeline | === Stage 4/8: Cleaning & Fuzzy Matching (Role 4) ===
-2026-12-22T23:26:40 UTC | INFO | egyptian_cinema.pipeline | wikipedia_films_cleaned.csv not present; reusing saved cleaned Wikipedia table and title_match_review.csv.
-2026-12-22T23:26:40 UTC | INFO | egyptian_cinema.pipeline | === Stage 5/8: API & Integration (Role 2) ===
-2026-12-22T23:26:41 UTC | INFO | egyptian_cinema.role2_runner | Loading Wikidata raw CSV: data\raw\wikidata_films_2026-12-08.csv
-2026-12-22T23:26:45 UTC | INFO | egyptian_cinema.role2_runner | Loading Wikipedia films table: data\interim\films_cleaned.csv
-2026-12-22T23:26:45 UTC | WARNING | egyptian_cinema.api_pageviews | No pageviews*.json files found in data\raw
-2026-12-22T23:26:45 UTC | INFO | egyptian_cinema.integration | Main Merge: Wikipedia Films <-> Wikidata Films | keys=['film_id'] | cardinality=one-to-one | both=33, left_only=6, right_only=3106
-2026-12-22T23:26:45 UTC | INFO | egyptian_cinema.integration | Secondary Merge: Integrated Films <-> Wikimedia Pageviews | keys=['article_title'] | cardinality=many-to-one | both=0, left_only=3145, right_only=0
-2026-12-22T23:26:45 UTC | INFO | egyptian_cinema.integration | Wrote integration report to reports\integration_report.md
-2026-12-22T23:26:45 UTC | INFO | egyptian_cinema.integration | Saved Common Figure 3 to reports\figures\fig_merge_match_counts.png
-2026-12-22T23:26:45 UTC | INFO | egyptian_cinema.role2_runner | Role 2 API & Integration stage completed successfully.
-2026-12-22T23:26:45 UTC | INFO | egyptian_cinema.pipeline | === Stage 6/8: Dates, Reshaping & Figures (Role 5) ===
-2026-12-22T23:26:45 UTC | INFO | root | Starting the dates and transformation stage.
-2026-12-22T23:26:46 UTC | INFO | src.transform | Wrote films_dated.csv rows=3139
-2026-12-22T23:26:46 UTC | INFO | src.transform | Wrote film_genre.csv rows=1396
-2026-12-22T23:26:46 UTC | INFO | src.transform | Wrote film_director.csv rows=2492
-2026-12-22T23:26:46 UTC | INFO | src.transform | Wrote films_per_decade.csv rows=11
-2026-12-22T23:26:46 UTC | INFO | src.transform | Wrote films_per_decade_genre.csv rows=133
-2026-12-22T23:26:46 UTC | INFO | src.transform | Wrote top_directors.csv rows=15
-2026-12-22T23:26:46 UTC | INFO | src.transform | Wikidata rows=3840 films=3139 invalid_dates=0 films_without_year=299
-2026-12-22T23:26:46 UTC | INFO | src.figures | Saved figure fig1_films_per_decade.png
-2026-12-22T23:26:46 UTC | INFO | src.figures | Saved figure fig2_top_directors.png
-2026-12-22T23:26:46 UTC | WARNING | src.figures | Figure 3 skipped: no page-view data in data\final\page_views.csv
-2026-12-22T23:26:47 UTC | INFO | src.figures | Saved figure fig4_missing_before_after.png
-2026-12-22T23:26:47 UTC | INFO | src.figures | Saved figure fig5_release_year_before_after.png
-2026-12-22T23:26:50 UTC | INFO | egyptian_cinema.integration | Main Merge: Wikipedia Films <-> Wikidata Films | keys=['film_id'] | cardinality=one-to-one | both=33, left_only=6, right_only=3106
-2026-12-22T23:26:50 UTC | INFO | egyptian_cinema.integration | Saved Common Figure 3 to reports\figures\fig6_matched_vs_one_source.png
-2026-12-22T23:26:50 UTC | INFO | root | Dates and transformation stage completed.
-2026-12-22T23:26:50 UTC | INFO | egyptian_cinema.pipeline | === Stage 7/8: Final Dataset Publishing (Role 6) ===
-2026-12-22T23:26:50 UTC | INFO | egyptian_cinema.publish | Wrote schema-valid page_views.csv with 33 explicit status rows (offline mode without API snapshot).
-2026-12-22T23:26:53 UTC | INFO | egyptian_cinema.publish | Published final dataset: films=3139, film_person=2562, page_views=33, review=39, dict_cols=48
-2026-12-22T23:26:53 UTC | INFO | egyptian_cinema.pipeline | === Stage 8/8: Automated Validation (Role 6) ===
-2026-12-22T23:26:53 UTC | INFO | root | Hash verified: data\raw\wikidata_query.sparql
-2026-12-22T23:26:53 UTC | INFO | root | Hash verified: data\raw\wikidata_films_2026-12-08.csv
-2026-12-22T23:26:53 UTC | INFO | egyptian_cinema.validation | VALIDATION [PASS] manifest_sha256_integrity (failing_rows=0): Verified 2 raw snapshot entries in MANIFEST.csv (exact byte SHA-256 match).
-2026-12-22T23:26:53 UTC | INFO | egyptian_cinema.validation | VALIDATION [PASS] unique_film_ids (failing_rows=0): Checked 3,139 published films for non-null, unique Q-ID format (`^Q\d+$`).
-2026-12-22T23:26:53 UTC | INFO | egyptian_cinema.validation | VALIDATION [PASS] release_year_realistic_range (failing_rows=0): Verified all non-null release_year values fall within [1895, 2026].
-2026-12-22T23:26:53 UTC | INFO | egyptian_cinema.validation | VALIDATION [PASS] valid_date_precision_and_utc (failing_rows=0): Verified date_precision in ['day', 'unknown', 'year'] and all non-null release_date_utc parse in UTC.
-2026-12-22T23:26:53 UTC | INFO | egyptian_cinema.validation | VALIDATION [PASS] matched_films_pageview_or_reason (failing_rows=0): Verified all 33 matched films appear in page_views.csv with either views or an explicit status reason.
-2026-12-22T23:26:53 UTC | INFO | egyptian_cinema.validation | VALIDATION [PASS] raw_to_final_row_reconciliation (failing_rows=0): Wikidata unique films: raw=3139 vs final=3139 (diff=0); Wikipedia: cleaned(39) + rejected(0) vs review(39) (diff=0).
-2026-12-22T23:26:53 UTC | INFO | egyptian_cinema.validation | VALIDATION [PASS] film_person_referential_integrity (failing_rows=0): Verified all 2,562 film-person links reference valid film_id, role in {director, cast}, and non-empty names.
-2026-12-22T23:26:53 UTC | INFO | egyptian_cinema.validation | VALIDATION [PASS] title_match_review_validity (failing_rows=0): Verified 39 review rows have valid match_status, score in [0, 100], and unique accepted film_id.
-2026-12-22T23:26:53 UTC | INFO | egyptian_cinema.validation | VALIDATION [PASS] published_tables_and_data_dictionary (failing_rows=0): Verified all 4 published CSVs exist and all 48 columns are documented in data_dictionary.csv.
-2026-12-22T23:26:53 UTC | INFO | egyptian_cinema.validation | VALIDATION [PASS] required_reports_and_figures (failing_rows=0): Found 5 numbered pipeline figures (min=5) and 5/5 required reports.
-2026-12-22T23:26:53 UTC | INFO | egyptian_cinema.validation | VALIDATION [PASS] requirements_pinned_versions (failing_rows=0): Verified all 7 packages in requirements.txt use exact `==` version pins.
-2026-12-22T23:26:53 UTC | INFO | egyptian_cinema.validation | VALIDATION [PASS] pipeline_log_utc_timestamps (failing_rows=0): Verified all 51 entries in logs/pipeline.log follow the unified UTC timestamp format.
-2026-12-22T23:26:53 UTC | INFO | egyptian_cinema.validation | VALIDATION [PASS] readme_required_sections (failing_rows=0): Verified 8/8 required sections are present in README.md.
-2026-12-22T23:26:53 UTC | INFO | egyptian_cinema.validation | Wrote validation report to reports\validation_report.md (13/13 passed).
-2026-12-22T23:26:53 UTC | INFO | egyptian_cinema.pipeline | Pipeline finished (all_valid=True).
-2026-12-23T10:42:08 UTC INFO Loading Wikidata raw CSV: data\raw\wikidata_films_2026-12-08.csv
-2026-12-23T10:42:09 UTC INFO Loading cleaned films table: data\interim\films_cleaned.csv
-2026-12-23T10:42:09 UTC INFO Main Merge: Wikipedia Films <-> Wikidata Films | keys=['film_id'] | cardinality=one-to-one | both=33, left_only=6, right_only=3106
-2026-12-23T10:42:09 UTC WARNING No pageviews*.json files found in data\raw
-2026-12-23T10:42:09 UTC INFO Secondary Merge: Integrated Films <-> Wikimedia Pageviews | keys=['article_title'] | cardinality=many-to-one | both=0, left_only=3145, right_only=0
-2026-12-23T10:42:09 UTC INFO Wrote integration report to reports\integration_report.md
-2026-12-23T10:42:09 UTC INFO Saved Common Figure 3 to reports\figures\fig_merge_match_counts.png
-2026-12-23T10:42:09 UTC INFO Role 2 API & Integration stage completed successfully.
-2026-12-23T10:51:41 UTC INFO Loading Wikidata raw CSV: data\raw\wikidata_films_2026-12-08.csv
-2026-12-23T10:51:42 UTC INFO Loading cleaned films table: data\interim\films_cleaned.csv
-2026-12-23T10:51:42 UTC INFO Main Merge: Wikipedia Films <-> Wikidata Films | keys=['film_id'] | cardinality=one-to-one | both=33, left_only=6, right_only=3106
-2026-12-23T10:51:42 UTC INFO Fetching pageviews for 16 unique articles with real film_id values.
-2026-12-23T10:51:42 UTC INFO Resolving Wikipedia redirects for 16 unique article titles...
-2026-12-23T10:51:42 UTC INFO Redirect resolution batch 1/1 complete (16 titles)
-2026-12-23T10:51:45 UTC INFO 404 Not Found for https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/Road_to_Eilat/monthly/2015070100/2018123100
-2026-12-23T10:51:47 UTC INFO 404 Not Found for https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/Kaboria/monthly/2015070100/2018123100
-2026-12-23T10:51:47 UTC INFO 404 Not Found for https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/Kaboria/monthly/2019010100/2022123100
-2026-12-23T10:51:48 UTC INFO 404 Not Found for https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/Wicked_Game_%28film%29/monthly/2015070100/2018123100
-2026-12-23T10:51:54 UTC INFO 404 Not Found for https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/The_Emigrant_%281994_film%29/monthly/2015070100/2018123100
-2026-12-23T10:52:01 UTC INFO Pageviews progress: 16/16 articles fetched
-2026-12-23T10:52:01 UTC INFO Added pageviews_2026-12-23.json to the manifest
-2026-12-23T10:52:01 UTC INFO Saved raw pageviews snapshot to data\raw\pageviews_2026-12-23.json (16 articles)
-2026-12-23T10:52:01 UTC INFO Wrote parsed page views table to data\final\page_views.csv (1797 rows)
-2026-12-23T10:52:01 UTC INFO Secondary Merge: Integrated Films <-> Wikimedia Pageviews | keys=['article_title'] | cardinality=one-to-one | both=16, left_only=3129, right_only=0
-2026-12-23T10:52:01 UTC INFO Wrote integration report to reports\integration_report.md
-2026-12-23T10:52:01 UTC INFO Saved Common Figure 3 to reports\figures\fig_merge_match_counts.png
-2026-12-23T10:52:01 UTC INFO Role 2 API & Integration stage completed successfully.
-2026-12-23T10:52:12 UTC INFO Loading Wikidata raw CSV: data\raw\wikidata_films_2026-12-08.csv
-2026-12-23T10:52:13 UTC INFO Loading cleaned films table: data\interim\films_cleaned.csv
-2026-12-23T10:52:13 UTC INFO Main Merge: Wikipedia Films <-> Wikidata Films | keys=['film_id'] | cardinality=one-to-one | both=33, left_only=6, right_only=3106
-2026-12-23T10:52:13 UTC INFO Wrote parsed page views table to data\final\page_views.csv (1797 rows)
-2026-12-23T10:52:13 UTC INFO Secondary Merge: Integrated Films <-> Wikimedia Pageviews | keys=['article_title'] | cardinality=one-to-one | both=16, left_only=3129, right_only=0
-2026-12-23T10:52:13 UTC INFO Wrote integration report to reports\integration_report.md
-2026-12-23T10:52:13 UTC INFO Saved Common Figure 3 to reports\figures\fig_merge_match_counts.png
-2026-12-23T10:52:13 UTC INFO Role 2 API & Integration stage completed successfully.
-2026-12-23T10:56:07 UTC INFO Loading Wikidata raw CSV: data\raw\wikidata_films_2026-12-08.csv
-2026-12-23T10:56:07 UTC INFO Loading cleaned films table: data\interim\films_cleaned.csv
-2026-12-23T10:56:07 UTC INFO Main Merge: Wikipedia Films <-> Wikidata Films | keys=['film_id'] | cardinality=one-to-one | both=33, left_only=6, right_only=3106
-2026-12-23T10:56:07 UTC INFO Fetching pageviews for 16 unique articles with real film_id values.
-2026-12-23T10:56:07 UTC INFO Resolving Wikipedia redirects for 16 unique article titles...
-2026-12-23T10:56:08 UTC INFO Redirect resolution batch 1/1 complete (16 titles)
-2026-12-23T10:56:09 UTC INFO 404 Not Found for https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/Road_to_Eilat/monthly/2015070100/2018123100
-2026-12-23T10:56:11 UTC INFO 404 Not Found for https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/Kaboria/monthly/2015070100/2018123100
-2026-12-23T10:56:11 UTC INFO 404 Not Found for https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/Kaboria/monthly/2019010100/2022123100
-2026-12-23T10:56:12 UTC INFO 404 Not Found for https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/Wicked_Game_%28film%29/monthly/2015070100/2018123100
-2026-12-23T10:56:15 UTC INFO 404 Not Found for https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/The_Emigrant_%281994_film%29/monthly/2015070100/2018123100
-2026-12-23T10:56:20 UTC INFO Pageviews progress: 16/16 articles fetched
-2026-12-23T10:56:20 UTC INFO Added pageviews_2026-12-23_1.json to the manifest
-2026-12-23T10:56:20 UTC INFO Saved raw pageviews snapshot to data\raw\pageviews_2026-12-23_1.json (16 articles)
-2026-12-23T10:56:20 UTC INFO Wrote parsed page views table to data\final\page_views.csv (1797 rows)
-2026-12-23T10:56:20 UTC INFO Secondary Merge: Integrated Films <-> Wikimedia Pageviews | keys=['article_title'] | cardinality=one-to-one | both=16, left_only=3129, right_only=0
-2026-12-23T10:56:20 UTC INFO Wrote integration report to reports\integration_report.md
-2026-12-23T10:56:20 UTC INFO Saved Common Figure 3 to reports\figures\fig_merge_match_counts.png
-2026-12-23T10:56:20 UTC INFO Role 2 API & Integration stage completed successfully.
-2026-12-23T10:56:47 UTC INFO Loading Wikidata raw CSV: data\raw\wikidata_films_2026-12-08.csv
-2026-12-23T10:56:48 UTC INFO Loading cleaned films table: data\interim\films_cleaned.csv
-2026-12-23T10:56:48 UTC INFO Main Merge: Wikipedia Films <-> Wikidata Films | keys=['film_id'] | cardinality=one-to-one | both=33, left_only=6, right_only=3106
-2026-12-23T10:56:48 UTC INFO Wrote parsed page views table to data\final\page_views.csv (1797 rows)
-2026-12-23T10:56:48 UTC INFO Secondary Merge: Integrated Films <-> Wikimedia Pageviews | keys=['article_title'] | cardinality=one-to-one | both=16, left_only=3129, right_only=0
-2026-12-23T10:56:48 UTC INFO Wrote integration report to reports\integration_report.md
-2026-12-23T10:56:48 UTC INFO Saved Common Figure 3 to reports\figures\fig_merge_match_counts.png
-2026-12-23T10:56:48 UTC INFO Role 2 API & Integration stage completed successfully.
-2026-12-23T11:04:03 UTC INFO Loading Wikidata raw CSV: data\raw\wikidata_films_2026-12-08.csv
-2026-12-23T11:04:04 UTC INFO Loading cleaned films table: data\interim\films_cleaned.csv
-2026-12-23T11:04:04 UTC INFO Main Merge: Wikipedia Films <-> Wikidata Films | keys=['film_id'] | cardinality=one-to-one | both=33, left_only=6, right_only=3106
-2026-12-23T11:04:04 UTC INFO Fetching pageviews for 16 unique articles with real film_id values.
-2026-12-23T11:04:04 UTC INFO Resolving Wikipedia redirects for 16 unique article titles...
-2026-12-23T11:04:04 UTC INFO Redirect resolution batch 1/1 complete (16 titles)
-2026-12-23T11:04:06 UTC INFO 404 Not Found for https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/Road_to_Eilat/monthly/2015070100/2018123100
-2026-12-23T11:04:08 UTC INFO 404 Not Found for https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/Kaboria/monthly/2015070100/2018123100
-2026-12-23T11:04:08 UTC INFO 404 Not Found for https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/Kaboria/monthly/2019010100/2022123100
-2026-12-23T11:04:08 UTC INFO 404 Not Found for https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/Wicked_Game_%28film%29/monthly/2015070100/2018123100
-2026-12-23T11:04:12 UTC INFO 404 Not Found for https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/The_Emigrant_%281994_film%29/monthly/2015070100/2018123100
-2026-12-23T11:04:17 UTC INFO Pageviews progress: 16/16 articles fetched
-2026-12-23T11:04:17 UTC INFO Added pageviews_2026-12-23_2.json to the manifest
-2026-12-23T11:04:17 UTC INFO Saved raw pageviews snapshot to data\raw\pageviews_2026-12-23_2.json (16 articles)
-2026-12-23T11:04:17 UTC INFO Wrote parsed page views table to data\final\page_views.csv (1797 rows)
-2026-12-23T11:04:17 UTC INFO Secondary Merge: Integrated Films <-> Wikimedia Pageviews | keys=['article_title'] | cardinality=one-to-one | both=16, left_only=3129, right_only=0
-2026-12-23T11:04:17 UTC INFO Wrote integration report to reports\integration_report.md
-2026-12-23T11:04:17 UTC INFO Saved Common Figure 3 to reports\figures\fig_merge_match_counts.png
-2026-12-23T11:04:17 UTC INFO Role 2 API & Integration stage completed successfully.
-2026-12-23T11:08:45 UTC INFO Loading Wikidata raw CSV: data\raw\wikidata_films_2026-12-08.csv
-2026-12-23T11:08:46 UTC INFO Loading cleaned films table: data\interim\films_cleaned.csv
-2026-12-23T11:08:46 UTC INFO Main Merge: Wikipedia Films <-> Wikidata Films | keys=['film_id'] | cardinality=one-to-one | both=33, left_only=6, right_only=3106
-2026-12-23T11:08:46 UTC INFO Wrote parsed page views table to data\final\page_views.csv (1797 rows)
-2026-12-23T11:08:46 UTC INFO Secondary Merge: Integrated Films <-> Wikimedia Pageviews | keys=['article_title'] | cardinality=one-to-one | both=16, left_only=3129, right_only=0
-2026-12-23T11:08:46 UTC INFO Wrote integration report to reports\integration_report.md
-2026-12-23T11:08:46 UTC INFO Saved Common Figure 3 to reports\figures\fig_merge_match_counts.png
-2026-12-23T11:08:46 UTC INFO Role 2 API & Integration stage completed successfully.
+2026-12-23T16:10:54 UTC | INFO | egyptian_cinema.pipeline | Starting Egyptian Cinema pipeline (stage=all, fetch=False, sample=None)
+2026-12-23T16:10:54 UTC | INFO | egyptian_cinema.pipeline | === Stage 1/8: Manifest SHA-256 verification (MANIFEST.csv) ===
+2026-12-23T16:10:54 UTC | INFO | root | Hash verified: data\raw\wikidata_query.sparql
+2026-12-23T16:10:54 UTC | INFO | root | Hash verified: data\raw\wikidata_films_2026-12-08.csv
+2026-12-23T16:10:54 UTC | INFO | root | Hash verified: data\raw\pageviews_2026-12-23.json
+2026-12-23T16:10:54 UTC | INFO | root | Hash verified: data\raw\cache\2026-12-23_robots_en_wikipedia_org.txt
+2026-12-23T16:10:54 UTC | INFO | root | Hash verified: data\raw\cache\2026-12-23_list_of_egyptian_films_of_1990.html
+2026-12-23T16:10:54 UTC | INFO | root | Hash verified: data\raw\cache\2026-12-23_list_of_egyptian_films_of_1991.html
+2026-12-23T16:10:54 UTC | INFO | root | Hash verified: data\raw\cache\2026-12-23_list_of_egyptian_films_of_1992.html
+2026-12-23T16:10:54 UTC | INFO | root | Hash verified: data\raw\cache\2026-12-23_list_of_egyptian_films_of_1993.html
+2026-12-23T16:10:54 UTC | INFO | root | Hash verified: data\raw\cache\2026-12-23_list_of_egyptian_films_of_1994.html
+2026-12-23T16:10:54 UTC | INFO | root | Hash verified: data\raw\cache\2026-12-23_list_of_egyptian_films_of_1995.html
+2026-12-23T16:10:54 UTC | INFO | root | Hash verified: data\raw\cache\2026-12-23_list_of_egyptian_films_of_1996.html
+2026-12-23T16:10:54 UTC | INFO | root | Hash verified: data\raw\cache\2026-12-23_list_of_egyptian_films_of_1997.html
+2026-12-23T16:10:54 UTC | INFO | root | Hash verified: data\raw\cache\2026-12-23_list_of_egyptian_films_of_1998.html
+2026-12-23T16:10:54 UTC | INFO | root | Hash verified: data\raw\cache\2026-12-23_list_of_egyptian_films_of_1999.html
+2026-12-23T16:10:54 UTC | INFO | egyptian_cinema.pipeline | Manifest check passed: Verified 14 raw snapshot entries in MANIFEST.csv (exact byte SHA-256 match).
+2026-12-23T16:10:54 UTC | INFO | egyptian_cinema.pipeline | === Stage 2/8: Files & Profiling (Role 1) ===
+2026-12-23T16:10:55 UTC | INFO | root | Starting the offline files stage.
+2026-12-23T16:10:55 UTC | INFO | root | Hash verified: data\raw\wikidata_query.sparql
+2026-12-23T16:10:55 UTC | INFO | root | Hash verified: data\raw\wikidata_films_2026-12-08.csv
+2026-12-23T16:10:55 UTC | INFO | root | Hash verified: data\raw\pageviews_2026-12-23.json
+2026-12-23T16:10:55 UTC | INFO | root | Hash verified: data\raw\cache\2026-12-23_robots_en_wikipedia_org.txt
+2026-12-23T16:10:55 UTC | INFO | root | Hash verified: data\raw\cache\2026-12-23_list_of_egyptian_films_of_1990.html
+2026-12-23T16:10:55 UTC | INFO | root | Hash verified: data\raw\cache\2026-12-23_list_of_egyptian_films_of_1991.html
+2026-12-23T16:10:55 UTC | INFO | root | Hash verified: data\raw\cache\2026-12-23_list_of_egyptian_films_of_1992.html
+2026-12-23T16:10:55 UTC | INFO | root | Hash verified: data\raw\cache\2026-12-23_list_of_egyptian_films_of_1993.html
+2026-12-23T16:10:55 UTC | INFO | root | Hash verified: data\raw\cache\2026-12-23_list_of_egyptian_films_of_1994.html
+2026-12-23T16:10:55 UTC | INFO | root | Hash verified: data\raw\cache\2026-12-23_list_of_egyptian_films_of_1995.html
+2026-12-23T16:10:55 UTC | INFO | root | Hash verified: data\raw\cache\2026-12-23_list_of_egyptian_films_of_1996.html
+2026-12-23T16:10:55 UTC | INFO | root | Hash verified: data\raw\cache\2026-12-23_list_of_egyptian_films_of_1997.html
+2026-12-23T16:10:55 UTC | INFO | root | Hash verified: data\raw\cache\2026-12-23_list_of_egyptian_films_of_1998.html
+2026-12-23T16:10:55 UTC | INFO | root | Hash verified: data\raw\cache\2026-12-23_list_of_egyptian_films_of_1999.html
+2026-12-23T16:10:56 UTC | INFO | root | Wrote source profile CSV: reports\profiling\wikidata_profile.csv
+2026-12-23T16:10:56 UTC | INFO | root | Wrote source profile CSV: reports\profiling\wikipedia_profile.csv
+2026-12-23T16:10:56 UTC | INFO | root | Wrote source profile CSV: reports\profiling\pageviews_profile.csv
+2026-12-23T16:10:57 UTC | INFO | root | Saved raw missingness figure: reports\figures\raw_missing_values.png
+2026-12-23T16:10:57 UTC | INFO | root | Saved raw release-year figure: reports\figures\raw_release_year.png
+2026-12-23T16:10:57 UTC | INFO | root | Updated source URLs without replacing judgments: reports\source_evaluation.md
+2026-12-23T16:10:57 UTC | INFO | root | Wrote data quality report: reports\data_quality_report.md
+2026-12-23T16:10:57 UTC | INFO | root | Files stage completed.
+2026-12-23T16:10:57 UTC | INFO | egyptian_cinema.pipeline | === Stage 3/8: Scraping & Text Features (Role 3) ===
+2026-12-23T16:10:57 UTC | INFO | src.scraping | robots_cache_hit file=2026-12-23_robots_en_wikipedia_org.txt
+2026-12-23T16:10:57 UTC | INFO | src.scraping | cache_hit year=1990 file=2026-12-23_list_of_egyptian_films_of_1990.html
+2026-12-23T16:10:58 UTC | INFO | src.scraping | cache_hit year=1991 file=2026-12-23_list_of_egyptian_films_of_1991.html
+2026-12-23T16:10:58 UTC | INFO | src.scraping | cache_hit year=1992 file=2026-12-23_list_of_egyptian_films_of_1992.html
+2026-12-23T16:10:58 UTC | INFO | src.scraping | cache_hit year=1993 file=2026-12-23_list_of_egyptian_films_of_1993.html
+2026-12-23T16:10:58 UTC | INFO | src.scraping | cache_hit year=1994 file=2026-12-23_list_of_egyptian_films_of_1994.html
+2026-12-23T16:10:58 UTC | INFO | src.scraping | cache_hit year=1995 file=2026-12-23_list_of_egyptian_films_of_1995.html
+2026-12-23T16:10:58 UTC | INFO | src.scraping | cache_hit year=1996 file=2026-12-23_list_of_egyptian_films_of_1996.html
+2026-12-23T16:10:58 UTC | INFO | src.scraping | cache_hit year=1997 file=2026-12-23_list_of_egyptian_films_of_1997.html
+2026-12-23T16:10:58 UTC | INFO | src.scraping | cache_hit year=1998 file=2026-12-23_list_of_egyptian_films_of_1998.html
+2026-12-23T16:10:58 UTC | INFO | src.scraping | cache_hit year=1999 file=2026-12-23_list_of_egyptian_films_of_1999.html
+2026-12-23T16:10:58 UTC | INFO | src.scraping | wrote wikipedia_parsed.csv rows=39 rejected=9
+2026-12-23T16:10:58 UTC | INFO | egyptian_cinema.pipeline | === Stage 4/8: Cleaning & Fuzzy Matching (Role 4) ===
+2026-12-23T16:11:00 UTC | INFO | egyptian_cinema.pipeline | === Stage 5/8: API & Integration (Role 2) ===
+2026-12-23T16:11:00 UTC | INFO | egyptian_cinema.role2_runner | Loading Wikidata raw CSV: data\raw\wikidata_films_2026-12-08.csv
+2026-12-23T16:11:02 UTC | INFO | egyptian_cinema.role2_runner | Loading cleaned films table: data\interim\films_cleaned.csv
+2026-12-23T16:11:02 UTC | INFO | egyptian_cinema.integration | Main Merge: Wikipedia Films <-> Wikidata Films | keys=['film_id'] | cardinality=one-to-one | both=33, left_only=6, right_only=3106
+2026-12-23T16:11:02 UTC | INFO | egyptian_cinema.api_pageviews | Wrote parsed page views table to data\final\page_views.csv (1782 rows)
+2026-12-23T16:11:02 UTC | INFO | egyptian_cinema.integration | Secondary Merge: Integrated Films <-> Wikimedia Pageviews | keys=['article_title'] | cardinality=one-to-one | both=16, left_only=3129, right_only=0
+2026-12-23T16:11:02 UTC | INFO | egyptian_cinema.integration | Wrote integration report to reports\integration_report.md
+2026-12-23T16:11:03 UTC | INFO | egyptian_cinema.integration | Saved Common Figure 3 to reports\figures\fig_merge_match_counts.png
+2026-12-23T16:11:03 UTC | INFO | egyptian_cinema.role2_runner | Role 2 API & Integration stage completed successfully.
+2026-12-23T16:11:03 UTC | INFO | egyptian_cinema.pipeline | === Stage 6/8: Dates, Reshaping & Figures (Role 5) ===
+2026-12-23T16:11:03 UTC | INFO | root | Starting the dates and transformation stage.
+2026-12-23T16:11:03 UTC | INFO | src.transform | Wrote films_dated.csv rows=3139
+2026-12-23T16:11:03 UTC | INFO | src.transform | Wrote film_genre.csv rows=1396
+2026-12-23T16:11:03 UTC | INFO | src.transform | Wrote film_director.csv rows=2492
+2026-12-23T16:11:03 UTC | INFO | src.transform | Wrote films_per_decade.csv rows=11
+2026-12-23T16:11:03 UTC | INFO | src.transform | Wrote films_per_decade_genre.csv rows=133
+2026-12-23T16:11:03 UTC | INFO | src.transform | Wrote top_directors.csv rows=15
+2026-12-23T16:11:03 UTC | INFO | src.transform | Wikidata rows=3840 films=3139 invalid_dates=0 films_without_year=299
+2026-12-23T16:11:03 UTC | INFO | src.figures | Saved figure fig1_films_per_decade.png
+2026-12-23T16:11:03 UTC | INFO | src.figures | Saved figure fig2_top_directors.png
+2026-12-23T16:11:05 UTC | INFO | src.figures | Saved figure fig3_monthly_pageviews.png
+2026-12-23T16:11:05 UTC | INFO | src.figures | Saved figure fig4_missing_before_after.png
+2026-12-23T16:11:06 UTC | INFO | src.figures | Saved figure fig5_release_year_before_after.png
+2026-12-23T16:11:08 UTC | INFO | egyptian_cinema.integration | Main Merge: Wikipedia Films <-> Wikidata Films | keys=['film_id'] | cardinality=one-to-one | both=33, left_only=6, right_only=3106
+2026-12-23T16:11:08 UTC | INFO | egyptian_cinema.integration | Saved Common Figure 3 to reports\figures\fig6_matched_vs_one_source.png
+2026-12-23T16:11:08 UTC | INFO | root | Dates and transformation stage completed.
+2026-12-23T16:11:08 UTC | INFO | egyptian_cinema.pipeline | === Stage 7/8: Final Dataset Publishing (Role 6) ===
+2026-12-23T16:11:09 UTC | INFO | egyptian_cinema.publish | Using populated page_views.csv (1782 rows) + appended 17 explicit status rows for unmatched/no-article films.
+2026-12-23T16:11:10 UTC | INFO | egyptian_cinema.publish | Published final dataset: films=3139, film_person=2562, page_views=1799, review=39, dict_cols=48
+2026-12-23T16:11:10 UTC | INFO | egyptian_cinema.pipeline | === Stage 8/8: Automated Validation (Role 6) ===
+2026-12-23T16:11:10 UTC | INFO | root | Hash verified: data\raw\wikidata_query.sparql
+2026-12-23T16:11:10 UTC | INFO | root | Hash verified: data\raw\wikidata_films_2026-12-08.csv
+2026-12-23T16:11:10 UTC | INFO | root | Hash verified: data\raw\pageviews_2026-12-23.json
+2026-12-23T16:11:10 UTC | INFO | root | Hash verified: data\raw\cache\2026-12-23_robots_en_wikipedia_org.txt
+2026-12-23T16:11:10 UTC | INFO | root | Hash verified: data\raw\cache\2026-12-23_list_of_egyptian_films_of_1990.html
+2026-12-23T16:11:10 UTC | INFO | root | Hash verified: data\raw\cache\2026-12-23_list_of_egyptian_films_of_1991.html
+2026-12-23T16:11:10 UTC | INFO | root | Hash verified: data\raw\cache\2026-12-23_list_of_egyptian_films_of_1992.html
+2026-12-23T16:11:10 UTC | INFO | root | Hash verified: data\raw\cache\2026-12-23_list_of_egyptian_films_of_1993.html
+2026-12-23T16:11:10 UTC | INFO | root | Hash verified: data\raw\cache\2026-12-23_list_of_egyptian_films_of_1994.html
+2026-12-23T16:11:10 UTC | INFO | root | Hash verified: data\raw\cache\2026-12-23_list_of_egyptian_films_of_1995.html
+2026-12-23T16:11:10 UTC | INFO | root | Hash verified: data\raw\cache\2026-12-23_list_of_egyptian_films_of_1996.html
+2026-12-23T16:11:10 UTC | INFO | root | Hash verified: data\raw\cache\2026-12-23_list_of_egyptian_films_of_1997.html
+2026-12-23T16:11:10 UTC | INFO | root | Hash verified: data\raw\cache\2026-12-23_list_of_egyptian_films_of_1998.html
+2026-12-23T16:11:10 UTC | INFO | root | Hash verified: data\raw\cache\2026-12-23_list_of_egyptian_films_of_1999.html
+2026-12-23T16:11:10 UTC | INFO | egyptian_cinema.validation | VALIDATION [PASS] manifest_sha256_integrity (failing_rows=0): Verified 14 raw snapshot entries in MANIFEST.csv (exact byte SHA-256 match).
+2026-12-23T16:11:10 UTC | INFO | egyptian_cinema.validation | VALIDATION [PASS] unique_film_ids (failing_rows=0): Checked 3,139 published films for non-null, unique Q-ID format (`^Q\d+$`).
+2026-12-23T16:11:10 UTC | INFO | egyptian_cinema.validation | VALIDATION [PASS] release_year_realistic_range (failing_rows=0): Verified all non-null release_year values fall within [1895, 2026].
+2026-12-23T16:11:10 UTC | INFO | egyptian_cinema.validation | VALIDATION [PASS] valid_date_precision_and_utc (failing_rows=0): Verified date_precision in ['day', 'unknown', 'year'] and all non-null release_date_utc parse in UTC.
+2026-12-23T16:11:10 UTC | INFO | egyptian_cinema.validation | VALIDATION [PASS] matched_films_pageview_or_reason (failing_rows=0): Verified all 33 matched films appear in page_views.csv with either views or an explicit status reason.
+2026-12-23T16:11:10 UTC | INFO | egyptian_cinema.validation | VALIDATION [PASS] raw_to_final_row_reconciliation (failing_rows=0): Wikidata unique films: raw=3139 vs final=3139 (diff=0); Wikipedia: cleaned(39) + rejected(0) vs review(39) (diff=0).
+2026-12-23T16:11:10 UTC | INFO | egyptian_cinema.validation | VALIDATION [PASS] film_person_referential_integrity (failing_rows=0): Verified all 2,562 film-person links reference valid film_id, role in {director, cast}, and non-empty names.
+2026-12-23T16:11:10 UTC | INFO | egyptian_cinema.validation | VALIDATION [PASS] title_match_review_validity (failing_rows=0): Verified 39 review rows have valid match_status, score in [0, 100], and unique accepted film_id.
+2026-12-23T16:11:10 UTC | INFO | egyptian_cinema.validation | VALIDATION [PASS] published_tables_and_data_dictionary (failing_rows=0): Verified all 4 published CSVs exist and all 48 columns are documented in data_dictionary.csv.
+2026-12-23T16:11:10 UTC | INFO | egyptian_cinema.validation | VALIDATION [PASS] required_reports_and_figures (failing_rows=0): Found 6 numbered pipeline figures (min=6) and 5/5 required reports.
+2026-12-23T16:11:10 UTC | INFO | egyptian_cinema.validation | VALIDATION [PASS] requirements_pinned_versions (failing_rows=0): Verified all 7 packages in requirements.txt use exact `==` version pins.
+2026-12-23T16:11:10 UTC | INFO | egyptian_cinema.validation | VALIDATION [PASS] pipeline_log_utc_timestamps (failing_rows=0): Verified all 99 entries in logs/pipeline.log follow the unified UTC timestamp format.
+2026-12-23T16:11:10 UTC | INFO | egyptian_cinema.validation | VALIDATION [PASS] readme_required_sections (failing_rows=0): Verified 8/8 required sections are present in README.md.
+2026-12-23T16:11:10 UTC | INFO | egyptian_cinema.validation | Wrote validation report to reports\validation_report.md (13/13 passed).
+2026-12-23T16:11:10 UTC | INFO | egyptian_cinema.pipeline | Pipeline finished (all_valid=True).

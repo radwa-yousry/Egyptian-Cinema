@@ -1,0 +1,9 @@
+source,row_count,column_count,duplicate_rows,id_column,duplicate_id_values,column,missing_count,missing_percent,unique_count,numeric_min,numeric_max,numeric_mean
+pageviews,1797,8,0,film_id,1781,film_id,0,0.0,16,,,
+pageviews,1797,8,0,film_id,1781,article_title,0,0.0,16,,,
+pageviews,1797,8,0,film_id,1781,resolved_title,0,0.0,16,,,
+pageviews,1797,8,0,film_id,1781,was_redirected,0,0.0,2,False,True,0.3144129104062326
+pageviews,1797,8,0,film_id,1781,status,0,0.0,2,,,
+pageviews,1797,8,0,film_id,1781,retrieved_at_utc,0,0.0,1,,,
+pageviews,1797,8,0,film_id,1781,timestamp,0,0.0,138,,,
+pageviews,1797,8,0,film_id,1781,views,0,0.0,665,3,2044,335.20255982192543

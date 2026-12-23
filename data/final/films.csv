@@ -717,7 +717,7 @@ Q116351495,الحب الحقيقي,1990-08-13 00:00:00+00:00,1990,1990,day,,0,Na
 Q116465543,Hamam Sokhon,2021-03-16 00:00:00+00:00,2021,2020,day,drama,1,,0,False,,,,,0,not_applicable_unmatched
 Q116736290,صائد الأحلام,,,,unknown,,0,,0,False,,,,,0,not_applicable_unmatched
 Q116979444,Ruby House,2023-06-21 00:00:00+00:00,2023,2020,day,comedy,1,Peter Mimi,1,False,,,,,0,not_applicable_unmatched
-Q1170237,Destiny,1997-01-01 00:00:00+00:00,1997,1990,year,biography,1,Youssef Chahine,1,True,wiki_1997_0_1,Al Massir (The Destiny),Destiny (1997 film),,0,pending_api_snapshot
+Q1170237,Destiny,1997-01-01 00:00:00+00:00,1997,1990,year,biography,1,Youssef Chahine,1,True,wiki_1997_0_1,Al Massir (The Destiny),Destiny (1997 film),122796,137,ok
 Q117451799,fi baitina rajul,1964-01-01 00:00:00+00:00,1964,1960,year,,0,,0,False,,,,,0,not_applicable_unmatched
 Q117504699,نساء ضائعات,1975-04-21 00:00:00+00:00,1975,1970,day,,0,Hosameldin Mostafa,1,False,,,,,0,not_applicable_unmatched
 Q117505185,كدابين الزفة,1986-10-06 00:00:00+00:00,1986,1980,day,,0,كمال صلاح الدين,1,False,,,,,0,not_applicable_unmatched
@@ -911,7 +911,7 @@ Q12183550,El academia,2009-09-20 00:00:00+00:00,2009,2000,day,,0,Ismail Farouk,1
 Q12183574,الألماني,2012-06-26 00:00:00+00:00,2012,2010,day,action | crime | drama,3,,0,False,,,,,0,not_applicable_unmatched
 Q12183675,Alawela fel Gharam,2007-10-13 00:00:00+00:00,2007,2000,day,comedy | romance,2,Mohamed Ali,1,False,,,,,0,not_applicable_unmatched
 Q12183679,الأونطجية,1987-01-01 00:00:00+00:00,1987,1980,year,,0,,0,False,,,,,0,not_applicable_unmatched
-Q12183747,The Terrorist,1994-01-01 00:00:00+00:00,1994,1990,year,,0,Nader Galal,1,True,wiki_1994_0_3,Al-Irhabi (The Terrorist),The Terrorist (1994 film),,0,pending_api_snapshot
+Q12183747,The Terrorist,1994-01-01 00:00:00+00:00,1994,1990,year,,0,Nader Galal,1,True,wiki_1994_0_3,Al-Irhabi (The Terrorist),The Terrorist (1994 film),42952,137,ok
 Q12183842,الإمبراطور,1990-01-01 00:00:00+00:00,1990,1990,year,crime,1,Tarek Alarian,1,False,,,,,0,not_applicable_unmatched
 Q12183865,الإنس والجن,1985-01-01 00:00:00+00:00,1985,1980,year,horror,1,Mohamed Rady,1,False,,,,,0,not_applicable_unmatched
 Q12183869,We Only Live Once,1981-08-04 00:00:00+00:00,1981,1980,day,,0,Simon Saleh,1,False,,,,,0,not_applicable_unmatched
@@ -1013,7 +1013,7 @@ Q12189404,The Cry,1991-01-01 00:00:00+00:00,1991,1990,year,drama,1,Mohammed El N
 Q12189419,Up the Precepice,1978-10-02 00:00:00+00:00,1978,1970,day,biography,1,Kamal El Sheikh,1,False,,,,,0,not_applicable_unmatched
 Q12189540,الصيت ولا الغنى,1948-04-19 00:00:00+00:00,1948,1940,day,,0,Hassan el-Imam,1,False,,,,,0,not_applicable_unmatched
 Q12189593,الضوء الخافت,1961-10-28 00:00:00+00:00,1961,1960,day,,0,Fatin Abdelwehab,1,False,,,,,0,not_applicable_unmatched
-Q12189684,Road to Eilat,1994-01-01 00:00:00+00:00,1994,1990,year,,0,Inaam Muhammad Ali | Inam Mohamed Ali,2,True,wiki_1994_0_1,Al Tareeq Ele Eilat (Road to Eilat),Road to Eilat,,0,pending_api_snapshot
+Q12189684,Road to Eilat,1994-01-01 00:00:00+00:00,1994,1990,year,,0,Inaam Muhammad Ali | Inam Mohamed Ali,2,True,wiki_1994_0_1,Al Tareeq Ele Eilat (Road to Eilat),Road to Eilat,17907,63,ok
 Q12189807,الطوفان,1985-01-01 00:00:00+00:00,1985,1980,year,,0,Bashir El Deek,1,False,,,,,0,not_applicable_unmatched
 Q12189809,The Collar and the Bracelet,1986-06-07 00:00:00+00:00,1986,1980,day,,0,Khairy Beshara,1,False,,,,,0,not_applicable_unmatched
 Q12189859,الظالم والمظلوم,1989-03-27 00:00:00+00:00,1989,1980,day,,0,Hosameldin Mostafa,1,False,,,,,0,not_applicable_unmatched
@@ -1056,7 +1056,7 @@ Q12191620,الكافير,1999-01-01 00:00:00+00:00,1999,1990,year,,0,Ali Abdel-K
 Q12191632,الكبار,2010-06-29 00:00:00+00:00,2010,2010,day,drama,1,,0,False,,,,,0,not_applicable_unmatched
 Q12191739,Karnak,1975-01-01 00:00:00+00:00,1975,1970,year,other,1,Ali Badrakhan,1,False,,,,,0,not_applicable_unmatched
 Q12191852,الكمساريات الفاتنات,1957-03-11 00:00:00+00:00,1957,1950,day,comedy,1,Hasan Elsifi,1,False,,,,,0,not_applicable_unmatched
-Q12191935,Al-Kit Kat,1991-01-01 00:00:00+00:00,1991,1990,year,comedy | drama,2,Daoud Abdel Sayed,1,True,wiki_1991_0_1,Al-Kit Kat,Al-Kit Kat,,0,pending_api_snapshot
+Q12191935,Al-Kit Kat,1991-01-01 00:00:00+00:00,1991,1990,year,comedy | drama,2,Daoud Abdel Sayed,1,True,wiki_1991_0_1,Al-Kit Kat,Al-Kit Kat,32685,110,ok
 Q12191939,الكيف,1985-01-01 00:00:00+00:00,1985,1980,year,,0,Ali Abdel-Khalek,1,False,,,,,0,not_applicable_unmatched
 Q12192009,Al-La'ib Ma'a Al-Kibar,1991-01-01 00:00:00+00:00,1991,1990,year,,0,Sherif Arafa,1,True,wiki_1991_0_4,Allaeb Ma'a Alkebar (Playing With the Great),,,0,missing_article_title
 Q12192014,اللعيبة,1987-01-01 00:00:00+00:00,1987,1980,year,,0,Omar Abdel Aziz,1,False,,,,,0,not_applicable_unmatched
@@ -1503,7 +1503,7 @@ Q12233492,Kolob el-Nas,1954-02-01 00:00:00+00:00,1954,1950,day,,0,Hassan el-Imam
 Q12233526,قمر الليل,1984-01-01 00:00:00+00:00,1984,1980,year,,0,,0,False,,,,,0,not_applicable_unmatched
 Q12233713,Kandil om Hashem,1968-11-04 00:00:00+00:00,1968,1960,day,drama | romance,2,Kamal Attia,1,False,,,,,0,not_applicable_unmatched
 Q12234124,كأس العذاب,,,,unknown,,0,,0,False,,,,,0,not_applicable_unmatched
-Q12234158,Kaboria,1990-01-01 00:00:00+00:00,1990,1990,year,other,1,Khairy Beshara,1,True,wiki_1990_0_5,Kaboria (Crab),Kaboria (film),,0,pending_api_snapshot
+Q12234158,Kaboria,1990-01-01 00:00:00+00:00,1990,1990,year,other,1,Khairy Beshara,1,True,wiki_1990_0_5,Kaboria (Crab),Kaboria (film),213,2,ok
 Q12234258,كاريوكي,2008-10-01 00:00:00+00:00,2008,2000,day,,0,,0,False,,,,,0,not_applicable_unmatched
 Q12234329,كامب,2008-03-26 00:00:00+00:00,2008,2000,day,horror,1,عبد العزيز حشاد,1,False,,,,,0,not_applicable_unmatched
 Q12234334,كامل الأوصاف,2006-10-23 00:00:00+00:00,2006,2000,day,,0,,0,False,,,,,0,not_applicable_unmatched
@@ -1541,7 +1541,7 @@ Q12237184,لخمة راس,2006-06-07 00:00:00+00:00,2006,2000,day,comedy | crime
 Q12237216,لست شيطانا ولا ملاكا,1980-01-01 00:00:00+00:00,1980,1980,year,,0,Henry Barakat,1,False,,,,,0,not_applicable_unmatched
 Q12237223,Lesus  laken Zorafaa,1968-01-01 00:00:00+00:00,1968,1960,year,comedy,1,,0,False,,,,,0,not_applicable_unmatched
 Q122372277,مندوب مبيعات,2023-08-16 00:00:00+00:00,2023,2020,day,,0,,0,False,,,,,0,not_applicable_unmatched
-Q12237264,Wicked Game,1991-01-01 00:00:00+00:00,1991,1990,year,,0,Henry Barakat,1,True,wiki_1991_0_2,Lu’bat Al-Ashrar (Wicked Game),Wicked Game (film),,0,pending_api_snapshot
+Q12237264,Wicked Game,1991-01-01 00:00:00+00:00,1991,1990,year,,0,Henry Barakat,1,True,wiki_1991_0_2,Lu’bat Al-Ashrar (Wicked Game),Wicked Game (film),11119,64,ok
 Q12237398,For Men Only,1964-11-16 00:00:00+00:00,1964,1960,day,comedy,1,Mahmoud Zulfikar,1,False,,,,,0,not_applicable_unmatched
 Q12237406,لماذا أعيش,1961-01-01 00:00:00+00:00,1961,1960,year,,0,,0,False,,,,,0,not_applicable_unmatched
 Q12237410,The Glimpse,2012-06-20 00:00:00+00:00,2012,2010,day,,0,,0,False,,,,,0,not_applicable_unmatched
@@ -1582,7 +1582,7 @@ Q12241931,Teen Diary,2001-01-23 00:00:00+00:00,2001,2000,day,drama,1,Inas El Dig
 Q12241952,"My Wife, the Director General",1966-01-20 00:00:00+00:00,1966,1960,day,comedy,1,Fatin Abdelwehab,1,False,,,,,0,not_applicable_unmatched
 Q12242061,Morgan Ahmed Morgan,2007-07-04 00:00:00+00:00,2007,2000,day,comedy,1,Ali Idrees,1,False,,,,,0,not_applicable_unmatched
 Q12242586,Mr.& Mrs. Ewis,2012-08-19 00:00:00+00:00,2012,2010,day,comedy,1,Khorm Farid,1,False,,,,,0,not_applicable_unmatched
-Q12242588,Mr Karate,1993-01-01 00:00:00+00:00,1993,1990,year,other,1,Mohamed Khan,1,True,wiki_1993_0_3,Mr. Karate (Mister Karate),Mr Karate,,0,pending_api_snapshot
+Q12242588,Mr Karate,1993-01-01 00:00:00+00:00,1993,1990,year,other,1,Mohamed Khan,1,True,wiki_1993_0_3,Mr. Karate (Mister Karate),Mr Karate,20600,137,ok
 Q12242871,Mosajal khatar,1991-01-01 00:00:00+00:00,1991,1990,year,comedy | crime,2,Samir Seif,1,True,wiki_1991_0_6,Mosajal Khatar (Registered Criminal),,,0,missing_article_title
 Q12242874,Transit Prisoner,2008-06-18 00:00:00+00:00,2008,2000,day,crime | drama | thriller,3,Sandra Nashaat,1,False,,,,,0,not_applicable_unmatched
 Q12243233,Omar's Journey,1986-01-01 00:00:00+00:00,1986,1980,year,,0,Mohamed Khan,1,False,,,,,0,not_applicable_unmatched
@@ -2443,7 +2443,7 @@ Q28222892,Monkey Talks,2017-01-25 00:00:00+00:00,2017,2010,day,thriller,1,Peter 
 Q2824411,Adieu Bonaparte,1985-01-01 00:00:00+00:00,1985,1980,year,drama | war,2,Youssef Chahine,1,False,,,,,0,not_applicable_unmatched
 Q282490,The Yacoubian Building,2006-01-01 00:00:00+00:00,2006,2000,year,drama | other,2,Marwan Hamed,1,False,,,,,0,not_applicable_unmatched
 Q2834252,Alexandria... New York,2004-01-01 00:00:00+00:00,2004,2000,year,drama,1,Youssef Chahine,1,False,,,,,0,not_applicable_unmatched
-Q2834256,Alexandria Again and Forever,1990-01-01 00:00:00+00:00,1990,1990,year,drama,1,Youssef Chahine,1,True,wiki_1990_0_3,Iskandariyah Kaman wa Kaman (Alexandria Again and Forever),Alexandria Again and Forever,,0,pending_api_snapshot
+Q2834256,Alexandria Again and Forever,1990-01-01 00:00:00+00:00,1990,1990,year,drama,1,Youssef Chahine,1,True,wiki_1990_0_3,Iskandariyah Kaman wa Kaman (Alexandria Again and Forever),Alexandria Again and Forever,50831,137,ok
 Q28468895,أصحاب السعادة,1946-01-01 00:00:00+00:00,1946,1940,year,,0,Mohammed Karim,1,False,,,,,0,not_applicable_unmatched
 Q28468896,النفخة الكدابة,1946-01-01 00:00:00+00:00,1946,1940,year,,0,Ahmed Badrakhan,1,False,,,,,0,not_applicable_unmatched
 Q28532724,The Nile Hilton Incident,2017-01-21 00:00:00+00:00,2017,2010,day,crime | thriller,2,Tarik Saleh,1,False,,,,,0,not_applicable_unmatched
@@ -2494,7 +2494,7 @@ Q28923534,أريد حبا وحنانا,1978-01-01 00:00:00+00:00,1978,1970,year,
 Q28923535,A Man Wanted,2017-01-01 00:00:00+00:00,2017,2010,year,comedy,1,Mohamed Ali,1,False,,,,,0,not_applicable_unmatched
 Q28923536,أبو حلموس,1947-01-01 00:00:00+00:00,1947,1940,year,comedy,1,,0,False,,,,,0,not_applicable_unmatched
 Q2893901,Behind the Rainbow,2009-01-01 00:00:00+00:00,2009,2000,year,documentary,1,Jihan El-Tahri,1,False,,,,,0,not_applicable_unmatched
-Q2903547,Terrorism and Barbeque,1992-06-11 00:00:00+00:00,1992,1990,day,comedy,1,Sherif Arafa,1,True,wiki_1992_0_1,Al-Irhab Wal Kabab (Terrorism and Kebab),Terrorism and Kebab,,0,pending_api_snapshot
+Q2903547,Terrorism and Barbeque,1992-06-11 00:00:00+00:00,1992,1990,day,comedy,1,Sherif Arafa,1,True,wiki_1992_0_1,Al-Irhab Wal Kabab (Terrorism and Kebab),Terrorism and Kebab,83796,137,ok
 Q29245629,El Achrar,1970-01-01 00:00:00+00:00,1970,1970,year,,0,Hosameldin Mostafa,1,False,,,,,0,not_applicable_unmatched
 Q29245636,Yom men el-Ayyam,2017-01-01 00:00:00+00:00,2017,2010,year,romance,1,,0,False,,,,,0,not_applicable_unmatched
 Q29245643,ياتهدي ياتعدي,2017-01-01 00:00:00+00:00,2017,2010,year,comedy,1,Khaled El Halafawy,1,False,,,,,0,not_applicable_unmatched
@@ -2538,8 +2538,8 @@ Q31077370,خادمة ولكن,1993-01-01 00:00:00+00:00,1993,1990,year,,0,Ali Ab
 Q31077602,شوق,1976-01-01 00:00:00+00:00,1976,1970,year,,0,Ashraf Fahmy,1,False,,,,,0,not_applicable_unmatched
 Q3109880,Le Chaos,2007-01-01 00:00:00+00:00,2007,2000,year,drama,1,Khaled Youssef | Youssef Chahine,2,False,,,,,0,not_applicable_unmatched
 Q3139919,Honayn's Shoe,2009-01-01 00:00:00+00:00,2009,2000,year,animation,1,Mohamed Ghazala,1,False,,,,,0,not_applicable_unmatched
-Q3202634,The Other,1999-01-01 00:00:00+00:00,1999,1990,year,drama,1,Youssef Chahine,1,True,wiki_1999_0_2,El Akhar (The Other),The Other (1999 film),,0,pending_api_snapshot
-Q3205314,Al-Mohager,1994-01-01 00:00:00+00:00,1994,1990,year,drama,1,Youssef Chahine,1,True,wiki_1994_0_4,Al-Mohager (The Emigrant),Al-Mohager,,0,pending_api_snapshot
+Q3202634,The Other,1999-01-01 00:00:00+00:00,1999,1990,year,drama,1,Youssef Chahine,1,True,wiki_1999_0_2,El Akhar (The Other),The Other (1999 film),35105,137,ok
+Q3205314,Al-Mohager,1994-01-01 00:00:00+00:00,1994,1990,year,drama,1,Youssef Chahine,1,True,wiki_1994_0_4,Al-Mohager (The Emigrant),Al-Mohager,37244,90,ok
 Q3213750,"The Virgin, the Copts and Me",2011-10-27 00:00:00+00:00,2011,2010,day,documentary,1,Namir Abdel Messeeh,1,False,,,,,0,not_applicable_unmatched
 Q3222551,Shaytan al-Sahra,1954-12-27 00:00:00+00:00,1954,1950,day,adventure,1,Youssef Chahine,1,False,,,,,0,not_applicable_unmatched
 Q3222820,Ibn el Nil,1951-01-01 00:00:00+00:00,1951,1950,year,drama,1,Youssef Chahine,1,False,,,,,0,not_applicable_unmatched
@@ -2746,7 +2746,7 @@ Q4702336,Al-Darga Al-Thalitha,1988-01-01 00:00:00+00:00,1988,1980,year,,0,Sherif
 Q4702789,Al-Malak al-Zalem,1954-01-01 00:00:00+00:00,1954,1950,year,drama,1,Hassan el-Imam,1,False,,,,,0,not_applicable_unmatched
 Q4702833,Al-Manzel Raqam 13,1952-01-01 00:00:00+00:00,1952,1950,year,,0,Kamal El Sheikh,1,False,,,,,0,not_applicable_unmatched
 Q4702897,Al-Millionairah al-Saghirah,1948-01-01 00:00:00+00:00,1948,1940,year,drama,1,,0,False,,,,,0,not_applicable_unmatched
-Q4703119,Al-Ra'i wal Nisaa,1991-01-01 00:00:00+00:00,1991,1990,year,,0,Ali Badrakhan,1,True,wiki_1991_0_3,Al-Ra'i wal Nisaa (The Shepherd and the Women),Al-Ra'i wal Nisaa,,0,pending_api_snapshot
+Q4703119,Al-Ra'i wal Nisaa,1991-01-01 00:00:00+00:00,1991,1990,year,,0,Ali Badrakhan,1,True,wiki_1991_0_3,Al-Ra'i wal Nisaa (The Shepherd and the Women),Al-Ra'i wal Nisaa,19462,110,ok
 Q4703359,Al-Yateematain,1948-01-01 00:00:00+00:00,1948,1940,year,drama,1,Hassan el-Imam,1,False,,,,,0,not_applicable_unmatched
 Q4703372,Al-Zawjah al-Azra',1958-01-01 00:00:00+00:00,1958,1950,year,,0,Elsayyed Bedeer,1,False,,,,,0,not_applicable_unmatched
 Q4703957,Al Halfout,1984-08-26 00:00:00+00:00,1984,1980,day,,0,Samir Seif,1,False,,,,,0,not_applicable_unmatched
@@ -2791,7 +2791,7 @@ Q5306626,Thieves in KG2,2001-02-21 00:00:00+00:00,2001,2000,day,,0,Sandra Nashaa
 Q5315284,Dunia,1946-01-01 00:00:00+00:00,1946,1940,year,drama,1,Mohammed Karim,1,False,,,,,0,not_applicable_unmatched
 Q53267047,Farce,2017-01-01 00:00:00+00:00,2017,2010,year,comedy,1,Shadi Ali,1,False,,,,,0,not_applicable_unmatched
 Q5350825,Les Misérables,1944-01-01 00:00:00+00:00,1944,1940,year,,0,Kamal Selim,1,False,,,,,0,not_applicable_unmatched
-Q5351536,El Madina,1999-08-01 00:00:00+00:00,1999,1990,day,drama,1,Yousry Nasrallah,1,True,wiki_1999_0_3,El Madina (The City),El Madina,,0,pending_api_snapshot
+Q5351536,El Madina,1999-08-01 00:00:00+00:00,1999,1990,day,drama,1,Yousry Nasrallah,1,True,wiki_1999_0_3,El Madina (The City),El Madina,19339,110,ok
 Q5374095,Empire M,1972-01-01 00:00:00+00:00,1972,1970,year,drama,1,Hussein Kamal,1,False,,,,,0,not_applicable_unmatched
 Q5396661,Esabet Al-Doctor Omar,2007-10-10 00:00:00+00:00,2007,2000,day,,0,Ali Idrees,1,False,,,,,0,not_applicable_unmatched
 Q5465614,The Great Chinese Beans,2004-08-08 00:00:00+00:00,2004,2000,day,comedy,1,Sherif Arafa,1,False,,,,,0,not_applicable_unmatched
@@ -2855,7 +2855,7 @@ Q5874818,My Only Love,1960-01-01 00:00:00+00:00,1960,1960,year,romance,1,Kamal E
 Q594236,Youm El-Ethneen,2005-01-01 00:00:00+00:00,2005,2000,year,,0,Tamer El Said,1,False,,,,,0,not_applicable_unmatched
 Q5979565,I Want a Solution,1975-01-01 00:00:00+00:00,1975,1970,year,drama,1,Said Marzouk,1,False,,,,,0,not_applicable_unmatched
 Q5979809,I Will Not Confess,1961-01-01 00:00:00+00:00,1961,1960,year,crime,1,Kamal El Sheikh,1,False,,,,,0,not_applicable_unmatched
-Q5989189,War in the Land of Egypt,1991-01-01 00:00:00+00:00,1991,1990,year,drama,1,Salah Abu Seif,1,True,wiki_1991_0_8,War in the Land of Egypt,War in the Land of Egypt,,0,pending_api_snapshot
+Q5989189,War in the Land of Egypt,1991-01-01 00:00:00+00:00,1991,1990,year,drama,1,Salah Abu Seif,1,True,wiki_1991_0_8,War in the Land of Egypt,War in the Land of Egypt,34000,137,ok
 Q6005363,Immortal Song,1952-01-01 00:00:00+00:00,1952,1950,year,drama | romance,2,Henry Barakat,1,False,,,,,0,not_applicable_unmatched
 Q60371602,Dreamaway,2018-07-01 00:00:00+00:00,2018,2010,day,documentary,1,Johanna Domke | Marouan Omara,2,False,,,,,0,not_applicable_unmatched
 Q603857,"11'09""01 September 11",2002-11-28 00:00:00+00:00,2002,2000,day,drama,1,Alejandro González Iñárritu | Amos Gitai | Claude Lelouch | Danis Tanović | Idrissa Ouédraogo | Ken Loach | Mira Nair | Samira Makhmalbaf | Sean Penn | Shohei Imamura | Youssef Chahine,11,False,,,,,0,not_applicable_unmatched
@@ -3034,7 +3034,7 @@ Q6845223,A Moment of Weakness,1981-01-01 00:00:00+00:00,1981,1980,year,drama,1,S
 Q6890293,همسات الليل,1977-01-01 00:00:00+00:00,1977,1970,year,,0,Hussein Helmy El Mohandes,1,False,,,,,0,not_applicable_unmatched
 Q6917504,Mother of the Bride,1963-01-01 00:00:00+00:00,1963,1960,year,comedy,1,Atef Salem,1,False,,,,,0,not_applicable_unmatched
 Q6946635,My Wife and the Dog,1971-01-01 00:00:00+00:00,1971,1970,year,drama,1,Said Marzouk,1,False,,,,,0,not_applicable_unmatched
-Q6967610,Nasser 56,1996-01-01 00:00:00+00:00,1996,1990,year,biography,1,Mohammed Fadel,1,True,wiki_1996_0_3,Nasser 56,Nasser 56,,0,pending_api_snapshot
+Q6967610,Nasser 56,1996-01-01 00:00:00+00:00,1996,1990,year,biography,1,Mohammed Fadel,1,True,wiki_1996_0_3,Nasser 56,Nasser 56,53061,137,ok
 Q70491721,Forbidden,2011-01-01 00:00:00+00:00,2011,2010,year,documentary,1,Amal Ramsis,1,False,,,,,0,not_applicable_unmatched
 Q7049810,Noor Eieny,2010-01-01 00:00:00+00:00,2010,2010,year,,0,Wael Ehsan,1,False,,,,,0,not_applicable_unmatched
 Q70636325,You Come From Far Away,2018-01-01 00:00:00+00:00,2018,2010,year,documentary,1,Amal Ramsis,1,False,,,,,0,not_applicable_unmatched
@@ -3057,7 +3057,7 @@ Q7712492,The Adventures of Antar and Abla,1948-01-01 00:00:00+00:00,1948,1940,ye
 Q7713768,The Angel of Mercy,1946-01-01 00:00:00+00:00,1946,1940,year,drama,1,Youssef Wahbi,1,False,,,,,0,not_applicable_unmatched
 Q7715170,The BabyDoll Night,2008-01-01 00:00:00+00:00,2008,2000,year,drama,1,Adel Adeeb | Adeladeeb,2,False,,,,,0,not_applicable_unmatched
 Q7716309,The Beggar,1983-01-01 00:00:00+00:00,1983,1980,year,,0,Ahmed El-Sabawy,1,False,,,,,0,not_applicable_unmatched
-Q7716477,The Belly Dancer and the Politician,1990-01-01 00:00:00+00:00,1990,1990,year,,0,Samir Seif,1,True,wiki_1990_0_1,Al-raqissa wa-l-siyasi (The Belly Dancer and the Politician),The Belly Dancer and the Politician (film),,0,pending_api_snapshot
+Q7716477,The Belly Dancer and the Politician,1990-01-01 00:00:00+00:00,1990,1990,year,,0,Samir Seif,1,True,wiki_1990_0_1,Al-raqissa wa-l-siyasi (The Belly Dancer and the Politician),The Belly Dancer and the Politician (film),21047,137,ok
 Q7719667,The Boy and the King,1992-01-01 00:00:00+00:00,1992,1990,year,,0,,0,False,,,,,0,not_applicable_unmatched
 Q7728871,The Danish Experiment,2003-01-01 00:00:00+00:00,2003,2000,year,comedy,1,Ali Idrees,1,False,,,,,0,not_applicable_unmatched
 Q7740990,The Hunger,1986-01-01 00:00:00+00:00,1986,1980,year,drama,1,Ali Badrakhan,1,False,,,,,0,not_applicable_unmatched

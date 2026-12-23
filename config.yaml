@@ -80,4 +80,4 @@ validation:                    # Role 6: validation thresholds and rules
     - accepted
     - review
     - unmatched
-  required_figures_min: 5      # 6 when pageviews snapshot is present; 5 offline without pageviews
+  required_figures_min: 6      # require all six generated figures
