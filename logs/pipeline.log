@@ -64,3 +64,92 @@
 2026-12-22T23:26:53 UTC | INFO | egyptian_cinema.validation | VALIDATION [PASS] readme_required_sections (failing_rows=0): Verified 8/8 required sections are present in README.md.
 2026-12-22T23:26:53 UTC | INFO | egyptian_cinema.validation | Wrote validation report to reports\validation_report.md (13/13 passed).
 2026-12-22T23:26:53 UTC | INFO | egyptian_cinema.pipeline | Pipeline finished (all_valid=True).
+2026-12-23T10:42:08 UTC INFO Loading Wikidata raw CSV: data\raw\wikidata_films_2026-12-08.csv
+2026-12-23T10:42:09 UTC INFO Loading cleaned films table: data\interim\films_cleaned.csv
+2026-12-23T10:42:09 UTC INFO Main Merge: Wikipedia Films <-> Wikidata Films | keys=['film_id'] | cardinality=one-to-one | both=33, left_only=6, right_only=3106
+2026-12-23T10:42:09 UTC WARNING No pageviews*.json files found in data\raw
+2026-12-23T10:42:09 UTC INFO Secondary Merge: Integrated Films <-> Wikimedia Pageviews | keys=['article_title'] | cardinality=many-to-one | both=0, left_only=3145, right_only=0
+2026-12-23T10:42:09 UTC INFO Wrote integration report to reports\integration_report.md
+2026-12-23T10:42:09 UTC INFO Saved Common Figure 3 to reports\figures\fig_merge_match_counts.png
+2026-12-23T10:42:09 UTC INFO Role 2 API & Integration stage completed successfully.
+2026-12-23T10:51:41 UTC INFO Loading Wikidata raw CSV: data\raw\wikidata_films_2026-12-08.csv
+2026-12-23T10:51:42 UTC INFO Loading cleaned films table: data\interim\films_cleaned.csv
+2026-12-23T10:51:42 UTC INFO Main Merge: Wikipedia Films <-> Wikidata Films | keys=['film_id'] | cardinality=one-to-one | both=33, left_only=6, right_only=3106
+2026-12-23T10:51:42 UTC INFO Fetching pageviews for 16 unique articles with real film_id values.
+2026-12-23T10:51:42 UTC INFO Resolving Wikipedia redirects for 16 unique article titles...
+2026-12-23T10:51:42 UTC INFO Redirect resolution batch 1/1 complete (16 titles)
+2026-12-23T10:51:45 UTC INFO 404 Not Found for https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/Road_to_Eilat/monthly/2015070100/2018123100
+2026-12-23T10:51:47 UTC INFO 404 Not Found for https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/Kaboria/monthly/2015070100/2018123100
+2026-12-23T10:51:47 UTC INFO 404 Not Found for https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/Kaboria/monthly/2019010100/2022123100
+2026-12-23T10:51:48 UTC INFO 404 Not Found for https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/Wicked_Game_%28film%29/monthly/2015070100/2018123100
+2026-12-23T10:51:54 UTC INFO 404 Not Found for https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/The_Emigrant_%281994_film%29/monthly/2015070100/2018123100
+2026-12-23T10:52:01 UTC INFO Pageviews progress: 16/16 articles fetched
+2026-12-23T10:52:01 UTC INFO Added pageviews_2026-12-23.json to the manifest
+2026-12-23T10:52:01 UTC INFO Saved raw pageviews snapshot to data\raw\pageviews_2026-12-23.json (16 articles)
+2026-12-23T10:52:01 UTC INFO Wrote parsed page views table to data\final\page_views.csv (1797 rows)
+2026-12-23T10:52:01 UTC INFO Secondary Merge: Integrated Films <-> Wikimedia Pageviews | keys=['article_title'] | cardinality=one-to-one | both=16, left_only=3129, right_only=0
+2026-12-23T10:52:01 UTC INFO Wrote integration report to reports\integration_report.md
+2026-12-23T10:52:01 UTC INFO Saved Common Figure 3 to reports\figures\fig_merge_match_counts.png
+2026-12-23T10:52:01 UTC INFO Role 2 API & Integration stage completed successfully.
+2026-12-23T10:52:12 UTC INFO Loading Wikidata raw CSV: data\raw\wikidata_films_2026-12-08.csv
+2026-12-23T10:52:13 UTC INFO Loading cleaned films table: data\interim\films_cleaned.csv
+2026-12-23T10:52:13 UTC INFO Main Merge: Wikipedia Films <-> Wikidata Films | keys=['film_id'] | cardinality=one-to-one | both=33, left_only=6, right_only=3106
+2026-12-23T10:52:13 UTC INFO Wrote parsed page views table to data\final\page_views.csv (1797 rows)
+2026-12-23T10:52:13 UTC INFO Secondary Merge: Integrated Films <-> Wikimedia Pageviews | keys=['article_title'] | cardinality=one-to-one | both=16, left_only=3129, right_only=0
+2026-12-23T10:52:13 UTC INFO Wrote integration report to reports\integration_report.md
+2026-12-23T10:52:13 UTC INFO Saved Common Figure 3 to reports\figures\fig_merge_match_counts.png
+2026-12-23T10:52:13 UTC INFO Role 2 API & Integration stage completed successfully.
+2026-12-23T10:56:07 UTC INFO Loading Wikidata raw CSV: data\raw\wikidata_films_2026-12-08.csv
+2026-12-23T10:56:07 UTC INFO Loading cleaned films table: data\interim\films_cleaned.csv
+2026-12-23T10:56:07 UTC INFO Main Merge: Wikipedia Films <-> Wikidata Films | keys=['film_id'] | cardinality=one-to-one | both=33, left_only=6, right_only=3106
+2026-12-23T10:56:07 UTC INFO Fetching pageviews for 16 unique articles with real film_id values.
+2026-12-23T10:56:07 UTC INFO Resolving Wikipedia redirects for 16 unique article titles...
+2026-12-23T10:56:08 UTC INFO Redirect resolution batch 1/1 complete (16 titles)
+2026-12-23T10:56:09 UTC INFO 404 Not Found for https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/Road_to_Eilat/monthly/2015070100/2018123100
+2026-12-23T10:56:11 UTC INFO 404 Not Found for https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/Kaboria/monthly/2015070100/2018123100
+2026-12-23T10:56:11 UTC INFO 404 Not Found for https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/Kaboria/monthly/2019010100/2022123100
+2026-12-23T10:56:12 UTC INFO 404 Not Found for https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/Wicked_Game_%28film%29/monthly/2015070100/2018123100
+2026-12-23T10:56:15 UTC INFO 404 Not Found for https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/The_Emigrant_%281994_film%29/monthly/2015070100/2018123100
+2026-12-23T10:56:20 UTC INFO Pageviews progress: 16/16 articles fetched
+2026-12-23T10:56:20 UTC INFO Added pageviews_2026-12-23_1.json to the manifest
+2026-12-23T10:56:20 UTC INFO Saved raw pageviews snapshot to data\raw\pageviews_2026-12-23_1.json (16 articles)
+2026-12-23T10:56:20 UTC INFO Wrote parsed page views table to data\final\page_views.csv (1797 rows)
+2026-12-23T10:56:20 UTC INFO Secondary Merge: Integrated Films <-> Wikimedia Pageviews | keys=['article_title'] | cardinality=one-to-one | both=16, left_only=3129, right_only=0
+2026-12-23T10:56:20 UTC INFO Wrote integration report to reports\integration_report.md
+2026-12-23T10:56:20 UTC INFO Saved Common Figure 3 to reports\figures\fig_merge_match_counts.png
+2026-12-23T10:56:20 UTC INFO Role 2 API & Integration stage completed successfully.
+2026-12-23T10:56:47 UTC INFO Loading Wikidata raw CSV: data\raw\wikidata_films_2026-12-08.csv
+2026-12-23T10:56:48 UTC INFO Loading cleaned films table: data\interim\films_cleaned.csv
+2026-12-23T10:56:48 UTC INFO Main Merge: Wikipedia Films <-> Wikidata Films | keys=['film_id'] | cardinality=one-to-one | both=33, left_only=6, right_only=3106
+2026-12-23T10:56:48 UTC INFO Wrote parsed page views table to data\final\page_views.csv (1797 rows)
+2026-12-23T10:56:48 UTC INFO Secondary Merge: Integrated Films <-> Wikimedia Pageviews | keys=['article_title'] | cardinality=one-to-one | both=16, left_only=3129, right_only=0
+2026-12-23T10:56:48 UTC INFO Wrote integration report to reports\integration_report.md
+2026-12-23T10:56:48 UTC INFO Saved Common Figure 3 to reports\figures\fig_merge_match_counts.png
+2026-12-23T10:56:48 UTC INFO Role 2 API & Integration stage completed successfully.
+2026-12-23T11:04:03 UTC INFO Loading Wikidata raw CSV: data\raw\wikidata_films_2026-12-08.csv
+2026-12-23T11:04:04 UTC INFO Loading cleaned films table: data\interim\films_cleaned.csv
+2026-12-23T11:04:04 UTC INFO Main Merge: Wikipedia Films <-> Wikidata Films | keys=['film_id'] | cardinality=one-to-one | both=33, left_only=6, right_only=3106
+2026-12-23T11:04:04 UTC INFO Fetching pageviews for 16 unique articles with real film_id values.
+2026-12-23T11:04:04 UTC INFO Resolving Wikipedia redirects for 16 unique article titles...
+2026-12-23T11:04:04 UTC INFO Redirect resolution batch 1/1 complete (16 titles)
+2026-12-23T11:04:06 UTC INFO 404 Not Found for https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/Road_to_Eilat/monthly/2015070100/2018123100
+2026-12-23T11:04:08 UTC INFO 404 Not Found for https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/Kaboria/monthly/2015070100/2018123100
+2026-12-23T11:04:08 UTC INFO 404 Not Found for https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/Kaboria/monthly/2019010100/2022123100
+2026-12-23T11:04:08 UTC INFO 404 Not Found for https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/Wicked_Game_%28film%29/monthly/2015070100/2018123100
+2026-12-23T11:04:12 UTC INFO 404 Not Found for https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/The_Emigrant_%281994_film%29/monthly/2015070100/2018123100
+2026-12-23T11:04:17 UTC INFO Pageviews progress: 16/16 articles fetched
+2026-12-23T11:04:17 UTC INFO Added pageviews_2026-12-23_2.json to the manifest
+2026-12-23T11:04:17 UTC INFO Saved raw pageviews snapshot to data\raw\pageviews_2026-12-23_2.json (16 articles)
+2026-12-23T11:04:17 UTC INFO Wrote parsed page views table to data\final\page_views.csv (1797 rows)
+2026-12-23T11:04:17 UTC INFO Secondary Merge: Integrated Films <-> Wikimedia Pageviews | keys=['article_title'] | cardinality=one-to-one | both=16, left_only=3129, right_only=0
+2026-12-23T11:04:17 UTC INFO Wrote integration report to reports\integration_report.md
+2026-12-23T11:04:17 UTC INFO Saved Common Figure 3 to reports\figures\fig_merge_match_counts.png
+2026-12-23T11:04:17 UTC INFO Role 2 API & Integration stage completed successfully.
+2026-12-23T11:08:45 UTC INFO Loading Wikidata raw CSV: data\raw\wikidata_films_2026-12-08.csv
+2026-12-23T11:08:46 UTC INFO Loading cleaned films table: data\interim\films_cleaned.csv
+2026-12-23T11:08:46 UTC INFO Main Merge: Wikipedia Films <-> Wikidata Films | keys=['film_id'] | cardinality=one-to-one | both=33, left_only=6, right_only=3106
+2026-12-23T11:08:46 UTC INFO Wrote parsed page views table to data\final\page_views.csv (1797 rows)
+2026-12-23T11:08:46 UTC INFO Secondary Merge: Integrated Films <-> Wikimedia Pageviews | keys=['article_title'] | cardinality=one-to-one | both=16, left_only=3129, right_only=0
+2026-12-23T11:08:46 UTC INFO Wrote integration report to reports\integration_report.md
+2026-12-23T11:08:46 UTC INFO Saved Common Figure 3 to reports\figures\fig_merge_match_counts.png
+2026-12-23T11:08:46 UTC INFO Role 2 API & Integration stage completed successfully.
