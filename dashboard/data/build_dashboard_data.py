@@ -302,9 +302,9 @@ def main() -> None:
     data = build()
     OUTPUT.mkdir(parents=True, exist_ok=True)
     serialized = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
-    (OUTPUT / "dashboard_data.json").write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (OUTPUT / "dashboard_data.json").write_text(serialized + "\n", encoding="utf-8", newline="\n")
     safe_js = serialized.replace("</", "<\\/")
-    (OUTPUT / "dashboard_data.js").write_text(f"window.CINEMA_DATA={safe_js};\n", encoding="utf-8")
+    (OUTPUT / "dashboard_data.js").write_text(f"window.CINEMA_DATA={safe_js};\n", encoding="utf-8", newline="\n")
     print(
         "Built dashboard data: "
         f"{data['summary']['films']:,} films, "

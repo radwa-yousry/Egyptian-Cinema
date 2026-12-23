@@ -68,7 +68,7 @@
   }
 
   function cellText(text, autoDir) {
-    const cell = el("td", "", text === null || text === undefined || text === "" ? "Not recorded" : text);
+    const cell = el("td", "", text === null || text === undefined || text === "" || text === "Not recorded" ? "—" : text);
     if (autoDir) cell.dir = "auto";
     return cell;
   }
@@ -167,7 +167,7 @@
     if (id === "interest") return [
       ["Monthly observations", summary.view_rows_ok, "Status = ok", colors[0]],
       ["Films with views", summary.films_with_views, "Not all linked films have data", colors[1]],
-      ["Films in the 1990s sample", summary.wiki_rows, "Wikipedia list coverage", colors[2]],
+      ["Films in the Wikipedia sample", summary.wiki_rows, `Year lists ${wikiRange}`, colors[2]],
     ];
     if (id === "explorer") return [
       ["Film records", summary.films, "Filterable local index", colors[0]],
@@ -183,6 +183,7 @@
 
   function renderKpis(id, data, target) {
     target.replaceChildren();
+    target.style.setProperty("--kpi-count", computeKpis(id, data).length);
     computeKpis(id, data).forEach(([label, value, note, color]) => {
       const card = el("article", "kpi-card");
       card.style.setProperty("--accent", color);
@@ -306,7 +307,7 @@
     previous.addEventListener("click", () => { page -= 1; redraw(); });
     next.addEventListener("click", () => { page += 1; redraw(); });
     redraw();
-    searchPanel.body.replaceWith(el("div"));
+    searchPanel.body.remove();
     searchPanel.card.append(toolbar, holder, pager);
     insight(target, `${countValue(data.summary.films_without_year)} films have no known year; they remain in director totals but do not enter the decade chart.`);
   }
@@ -333,7 +334,7 @@
       const rows = chosen === "all" ? data.genre_by_decade : data.genre_by_decade.filter((row) => String(row.decade) === chosen);
       charts.stackedBars(chart, rows, data.genres.slice(0, 7).map((row) => row.genre), {
         title: chosen === "all" ? "Genre counts by release decade" : `Recorded genre counts in the ${chosen}s`,
-        axis: "Distinct film records", dimension: "Release decade",
+        height: 430, axis: "Film–genre pairs", dimension: "Release decade",
       });
       const decade = chosen === "all" ? null : Number(chosen);
       const missing = data.films.filter((film) => {
@@ -346,8 +347,9 @@
         : `${countValue(missing)} films in the selected decade have no recorded genre.`;
     };
     select.addEventListener("change", draw);
-    draw();
+    heatPanel.body.remove();
     heatPanel.card.append(controls, chart, note);
+    draw();
     insight(target, `There are ${nf.format(data.genres.length)} recorded genre labels. Multi-genre films are counted once in every distinct genre they list; ${nf.format(data.summary.films_without_genre)} films have no genre.`);
   }
 
@@ -380,8 +382,9 @@
       charts.lineSeries(chart, series, { title: "Monthly English Wikipedia page views", axis: "Views / month", dimension: "Month (UTC)" });
     };
     select.addEventListener("change", draw);
-    draw();
+    linePanel.body.remove();
     linePanel.card.append(controls, chart);
+    draw();
     const totals = panel(target, "Total page views per film", "Each row shows total recorded views and the number of months available.", 4);
     compactBars(totals.body, data.pageview_films, {
       label: (film) => film.title, value: (film) => film.total_views,
@@ -408,7 +411,7 @@
   }
 
   function renderExplorer(target, data) {
-    const searchPanel = panel(target, "Film index", "Search title or director; missing values stay blank, never zero.", 12);
+    const searchPanel = panel(target, "Film index", "Search title or director; “—” means not recorded, never zero.", 12);
     const controls = el("div", "filter-row");
     const search = el("input", "control-input control-search");
     search.type = "search";
@@ -519,19 +522,20 @@
     previous.addEventListener("click", () => { page -= 1; draw(); });
     next.addEventListener("click", () => { page += 1; draw(); });
     download.addEventListener("click", exportCsv);
+    searchPanel.body.remove();
     searchPanel.card.append(controls, resultLabel, tableHolder, pager);
     draw();
     insight(target, `${nf.format(data.summary.films_without_genre)} films have no genre and ${nf.format(data.summary.films_without_year)} have no release year. Unknown years can be selected explicitly; no missing value is imputed.`);
   }
 
   function renderQuality(target, data) {
-    const missing = panel(target, "Missing values by film column", "Missing is measured as blank in films.csv; missing values are never converted to zero.", 7);
+    const missing = panel(target, "Missing values by film column", "Blank cells in films.csv. Wikipedia and page-view columns are filled only for matched films, so their high share is expected.", 7);
     charts.horizontalBars(missing.body, data.missing_columns, {
       title: "Missing-value percentage by films.csv column", axis: "Missing (%)", dimension: "Column",
       label: (row) => row.column, value: (row) => row.percent, max: 100,
       format: (value) => `${Number(value).toFixed(0)}%`, color: COLORS[3], maxRows: 17, unit: "% missing",
     });
-    const source = panel(target, "Wikipedia match coverage", "The list sample is 1990–1999; Wikidata contains many films outside that window.", 5);
+    const source = panel(target, "Wikipedia match coverage", `The list sample is ${data.summary.wiki_year_min}–${data.summary.wiki_year_max}; Wikidata contains many films outside that window.`, 5);
     compactBars(source.body, [
       { label: "Matched to Wikipedia", value: data.summary.wiki_matched },
       { label: "Wikidata only", value: data.summary.wikidata_only },
@@ -549,7 +553,7 @@
       `${countValue(data.summary.films_without_genre)} films (${percent(data.summary.films_without_genre, data.summary.films)}) have no recorded genre; genre charts exclude them.`,
       `${countValue(data.summary.films_without_year)} films have no known year; decade charts exclude them.`,
       `${countValue(ambiguous)} dates marked “day” fall on the first of a non-January month; the CSV has no month-precision flag, so none are relabelled.${example ? ` Example: ${example.title} (${example.date}).` : ""}`,
-      "The 2020s are incomplete, and decade counts measure Wikidata coverage rather than total film production.",
+      `The ${data.summary.latest_decade}s are incomplete, and decade counts measure Wikidata coverage rather than total film production.`,
       `Cast links exist only for the matched ${data.summary.wiki_year_min}–${data.summary.wiki_year_max} sample; actors are not ranked.`,
     ].forEach((text) => list.append(el("li", "", text)));
     notes.body.replaceWith(list);

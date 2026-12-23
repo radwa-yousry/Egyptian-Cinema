@@ -92,5 +92,17 @@
       location.hash = pages[(index + pages.length - 1) % pages.length];
     }
   });
+  // Charts are drawn at panel width: redraw when the width changes, but never
+  // while a search box or filter is in use.
+  let lastWidth = window.innerWidth;
+  let resizeTimer;
+  window.addEventListener("resize", () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(() => {
+      if (window.innerWidth === lastWidth || document.activeElement?.closest("input, select")) return;
+      lastWidth = window.innerWidth;
+      if (currentPage() !== "explorer") window.CinemaPages.render(currentPage(), panels, data);
+    }, 200);
+  });
   draw();
 })();
