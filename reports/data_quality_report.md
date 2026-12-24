@@ -7,7 +7,7 @@ This report is generated from local saved files. No live source is queried.
 | Source | Measured rows | Manifest rows | Units |
 | --- | ---: | ---: | --- |
 | wikidata | 3840 | 3840 | records |
-| wikipedia | 48 | 0 (or empty; not recorded) | HTML table rows |
+| wikipedia | 48 | 48 | HTML table rows |
 | pageviews | 1797 | 16 | article-month rows; manifest counts articles |
 
 ## Profiles
